@@ -42,5 +42,8 @@ dist/
 /Peyda/
 index.backup.html
 sources/audio/
+data/temp_audio/
+data/temp_chunks/
+
 
 
