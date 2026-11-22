@@ -438,6 +438,7 @@ def print_dashboard():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Parallel Transcription Engine for Hamjahat Course")
     parser.add_argument("--session", type=int, help="Single session number (1 to 24)")
+    parser.add_argument("--range", nargs=2, type=int, metavar=("START", "END"), help="Process a range of sessions (e.g. --range 1 10)")
     parser.add_argument("--all", action="store_true", help="Process all sessions 1 through 24")
     parser.add_argument("--workers", type=int, default=3, help="Concurrent worker threads (default: 3)")
     parser.add_argument("--status", action="store_true", help="Display progress dashboard and key pool")
@@ -447,13 +448,26 @@ if __name__ == "__main__":
 
     if args.status:
         print_dashboard()
+    elif args.range:
+        start_s, end_s = args.range
+        print_dashboard()
+        print(f"\n🚀 شروع پردازش بازه جلسات {start_s} تا {end_s}...")
+        t_batch_start = time.time()
+        for s in range(start_s, end_s + 1):
+            process_session(s, max_workers=args.workers, force=args.force)
+        elapsed_total = time.time() - t_batch_start
+        print(f"\n🏁 پردازش بازه جلسات {start_s} تا {end_s} در زمان {elapsed_total / 60:.1f} دقیقه تکمیل شد!")
+        print_dashboard()
     elif args.session:
         process_session(args.session, max_workers=args.workers, force=args.force)
     elif args.all:
         print_dashboard()
+        t_batch_start = time.time()
         for s in range(1, 25):
             process_session(s, max_workers=args.workers, force=args.force)
+        elapsed_total = time.time() - t_batch_start
+        print(f"\n🏁 پردازش کل دوره در زمان {elapsed_total / 60:.1f} دقیقه تکمیل شد!")
         print_dashboard()
     else:
         print_dashboard()
-        print("💡 راهنما: برای پردازش یک جلسه از --session N و برای کل جلسات از --all استفاده کنید.")
+        print("💡 راهنما: برای پردازش یک جلسه از --session N، برای بازه جلسات از --range START END و برای کل جلسات از --all استفاده کنید.")
