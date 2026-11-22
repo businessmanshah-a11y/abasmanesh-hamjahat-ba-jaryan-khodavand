@@ -1,0 +1,2858 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>کتابخوان اختصاصی معجزه‌گر خاموش | مطالعه اسکرولی پیوسته با فونت ایران‌سنس</title>
+  <meta name="description" content="کتابخوان پیشرفته و نفیس کتاب معجزه‌گر خاموش اثر سید رضا حیات‌الغیب. مطالعه اسکرولی پیوسته، تنظیم عرض صفحه، کنترل قلم و نشانک‌گذاری با فونت اصیل ایران‌سنس.">
+  <meta name="theme-color" content="#F5F1E8">
+
+  <!-- ================= استایل و بارگذاری مستقیم فونت رسمی ایران‌سنس ================= -->
+  <style>
+    @font-face {
+      font-family: 'IRANSans';
+      font-style: normal;
+      font-weight: 200;
+      src: url('assets/fonts/iransans/woff2/IRANSansWeb_UltraLight.woff2') format('woff2'),
+           url('assets/fonts/iransans/woff/IRANSansWeb_UltraLight.woff') format('woff'),
+           url('assets/fonts/iransans/ttf/IRANSansWeb_UltraLight.ttf') format('truetype');
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'IRANSans';
+      font-style: normal;
+      font-weight: 300;
+      src: url('assets/fonts/iransans/woff2/IRANSansWeb_Light.woff2') format('woff2'),
+           url('assets/fonts/iransans/woff/IRANSansWeb_Light.woff') format('woff'),
+           url('assets/fonts/iransans/ttf/IRANSansWeb_Light.ttf') format('truetype');
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'IRANSans';
+      font-style: normal;
+      font-weight: 400;
+      font-weight: normal;
+      src: url('assets/fonts/iransans/woff2/IRANSansWeb.woff2') format('woff2'),
+           url('assets/fonts/iransans/woff/IRANSansWeb.woff') format('woff'),
+           url('assets/fonts/iransans/ttf/IRANSansWeb.ttf') format('truetype');
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'IRANSans';
+      font-style: normal;
+      font-weight: 500;
+      src: url('assets/fonts/iransans/woff2/IRANSansWeb_Medium.woff2') format('woff2'),
+           url('assets/fonts/iransans/woff/IRANSansWeb_Medium.woff') format('woff'),
+           url('assets/fonts/iransans/ttf/IRANSansWeb_Medium.ttf') format('truetype');
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'IRANSans';
+      font-style: normal;
+      font-weight: 700;
+      font-weight: bold;
+      src: url('assets/fonts/iransans/woff2/IRANSansWeb_Bold.woff2') format('woff2'),
+           url('assets/fonts/iransans/woff/IRANSansWeb_Bold.woff') format('woff'),
+           url('assets/fonts/iransans/ttf/IRANSansWeb_Bold.ttf') format('truetype');
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'IRANSans';
+      font-style: normal;
+      font-weight: 900;
+      src: url('assets/fonts/iransans/woff2/IRANSansWeb_Black.woff2') format('woff2'),
+           url('assets/fonts/iransans/woff/IRANSansWeb_Black.woff') format('woff'),
+           url('assets/fonts/iransans/ttf/IRANSansWeb_Black.ttf') format('truetype');
+      font-display: swap;
+    }
+
+    /* ================= بارگذاری فونت رسمی پیدا (Peyda) ================= */
+    @font-face {
+      font-family: 'PeydaWebFaNum';
+      font-style: normal;
+      font-weight: 300;
+      src: url('assets/fonts/peyda/PeydaWebFaNum-Light.woff2') format('woff2');
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'PeydaWebFaNum';
+      font-style: normal;
+      font-weight: 400;
+      font-weight: normal;
+      src: url('assets/fonts/peyda/PeydaWebFaNum-Regular.woff2') format('woff2');
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'PeydaWebFaNum';
+      font-style: normal;
+      font-weight: 500;
+      src: url('assets/fonts/peyda/PeydaWebFaNum-Medium.woff2') format('woff2');
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'PeydaWebFaNum';
+      font-style: normal;
+      font-weight: 600;
+      src: url('assets/fonts/peyda/PeydaWebFaNum-SemiBold.woff2') format('woff2');
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'PeydaWebFaNum';
+      font-style: normal;
+      font-weight: 700;
+      font-weight: bold;
+      src: url('assets/fonts/peyda/PeydaWebFaNum-Bold.woff2') format('woff2');
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'PeydaWebFaNum';
+      font-style: normal;
+      font-weight: 800;
+      src: url('assets/fonts/peyda/PeydaWebFaNum-ExtraBold.woff2') format('woff2');
+      font-display: swap;
+    }
+
+    /* اعمال سراسری متغیر فونت مطالعه */
+    :root {
+      --font-reading-family: 'PeydaWebFaNum', 'IRANSans', system-ui, -apple-system, sans-serif;
+      --font-family-main: var(--font-reading-family);
+    }
+    * {
+      font-family: var(--font-reading-family);
+    }
+    html.font-peyda, html.font-peyda *, body.font-peyda, body.font-peyda * {
+      font-family: 'PeydaWebFaNum', 'IRANSans', system-ui, -apple-system, sans-serif !important;
+    }
+    html.font-iransans, html.font-iransans *, body.font-iransans, body.font-iransans * {
+      font-family: 'IRANSans', -apple-system, BlinkMacSystemFont, system-ui, sans-serif !important;
+    }
+  </style>
+
+  <link rel="stylesheet" href="assets/css/reader.css?v=iransans_v6">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23D4AF37' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z'/><path d='M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z'/></svg>">
+</head>
+<body data-theme="cream">
+
+  <!-- ================= TOP HEADER (Clean Glass Minimalist) ================= -->
+  <header class="reader-header" id="readerHeader">
+    <!-- Right: Back & Book Meta Info -->
+    <div class="header-right">
+      <a href="index.html" class="back-to-home-btn" title="بازگشت به درگاه اصلی کتاب">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+        <span class="btn-text">صفحه اصلی</span>
+      </a>
+
+      <div class="book-meta-info">
+        <span class="book-title-heading">معجزه‌گر خاموش</span>
+        <span class="book-chapter-indicator" id="headerChapterIndicator">۲۴۱ صفحه کامل • پاراگراف‌های زندگی‌ساز</span>
+      </div>
+    </div>
+
+    <!-- Center: Theme Selector & Progress Bar -->
+    <div class="header-center">
+      <!-- 4 Curated Palettes -->
+      <div class="theme-pill-group">
+        <button class="theme-pill-btn active" data-theme-val="cream">کاغذ کرم</button>
+        <button class="theme-pill-btn" data-theme-val="sepia">سپیا</button>
+        <button class="theme-pill-btn" data-theme-val="dark">شب کیهانی</button>
+        <button class="theme-pill-btn" data-theme-val="light">روز سفید</button>
+      </div>
+
+      <!-- Reading Progress -->
+      <div class="reading-progress-pill" title="میزان پیشرفت در مطالعه کتاب کامل (۲۴۱ صفحه)">
+        <div class="progress-track-mini">
+          <div class="progress-fill-mini" id="headerProgressFill" style="width: 1%;"></div>
+        </div>
+        <span id="headerProgressText" style="font-weight: 700; color: var(--accent-teal);">صفحه ۱ از ۲۴۱</span>
+      </div>
+    </div>
+
+    <!-- Left: Ambient Studio Pill & Preference Modals -->
+    <div class="header-left">
+      <!-- Ambient Zen Music Studio Pill -->
+      <button class="ambient-pill-btn" id="openAudioStudioBtn" title="نوای آرامش مراقبه و خوانش صوتی کتاب">
+        <span class="ambient-dot" id="headerAmbientDot"></span>
+        <svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+          <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+        </svg>
+        <span id="headerAmbientLabel" class="btn-text">نوای آرامش</span>
+      </button>
+
+      <!-- Search in Book Pages -->
+      <button class="header-action-btn" id="openSearchModalBtn" title="جستجو در کل متن کتاب">
+        <svg class="premium-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+
+      <!-- Table of Contents & Bookmarks Drawer Trigger -->
+      <button class="header-action-btn" id="openTocDrawerBtn" title="فهرست فصول و نشانک‌های من">
+        <svg class="premium-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        <span class="btn-text">فهرست و نشانک‌ها</span>
+      </button>
+
+      <!-- Spiritual Oracle & AI Companion -->
+      <button class="header-action-btn active" id="openOracleDrawerBtn" title="کاوشگر خرد و استخاره روزانه">
+        <svg class="premium-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+        </svg>
+        <span class="btn-text">الهام روز</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= SUB-BAR: Quick Interactive Reading Controls ================= -->
+  <div class="reader-subbar" id="readerSubbar">
+    <!-- Subbar Right: Mode Switcher (اسکرولی پیوسته vs ورق‌زن) -->
+    <div class="subbar-right">
+      <div class="width-control-group">
+        <button class="width-btn active" id="btnScrollMode" title="مطالعه اسکرولی پیوسته و روان به سمت پایین">
+          <svg class="premium-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="8" y1="6" x2="21" y2="6"></line>
+            <line x1="8" y1="12" x2="21" y2="12"></line>
+            <line x1="8" y1="18" x2="21" y2="18"></line>
+            <line x1="3" y1="6" x2="3.01" y2="6"></line>
+            <line x1="3" y1="12" x2="3.01" y2="12"></line>
+            <line x1="3" y1="18" x2="3.01" y2="18"></line>
+          </svg>
+          <span class="subbar-btn-text">اسکرول پیوسته</span>
+        </button>
+        <button class="width-btn" id="btnPaginatedMode" title="مطالعه برگه به برگه (ورق‌زن)">
+          <svg class="premium-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+          </svg>
+          <span class="subbar-btn-text">ورق‌زن صفحه‌ای</span>
+        </button>
+      </div>
+
+      <span class="subbar-sep" style="color: var(--border-color);">|</span>
+
+      <!-- Font Family Switcher (Peyda / IranSans) -->
+      <div class="font-family-control" style="display: inline-flex; align-items: center; gap: 4px;">
+        <button class="font-family-toggle-btn" id="btnFontFamilyToggle" style="background: var(--card-bg); border: 1px solid var(--border-color); color: var(--ink-primary); font-size: 0.73rem; padding: 3px 8px; border-radius: 6px; cursor: pointer; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;" title="تغییر فونت مطالعه (پیدا / ایران‌سنس)">
+          <span id="fontFamilyBadgeText">فونت: پیدا (Peyda)</span>
+        </button>
+      </div>
+
+      <span class="subbar-sep" style="color: var(--border-color);">|</span>
+
+      <!-- Font Sizer (A- / A+) -->
+      <div class="font-sizer-control" title="تنظیم آنی اندازه قلم">
+        <span class="font-sizer-label" style="font-size: 0.72rem; color: var(--ink-muted); margin-left: 2px;">اندازه:</span>
+        <button class="font-size-step-btn" id="btnFontDecr" title="کوچک‌تر کردن قلم">A−</button>
+        <span class="font-size-value-badge" id="fontSizeBadge">18px</span>
+        <button class="font-size-step-btn" id="btnFontIncr" title="بزرگ‌تر کردن قلم">A+</button>
+      </div>
+    </div>
+
+    <!-- Subbar Center: Direct Reading Width Controller (تنظیم عرض صفحه) -->
+    <div class="subbar-center">
+      <span style="font-size: 0.72rem; color: var(--ink-muted);">عرض صفحه:</span>
+      <div class="width-control-group">
+        <button class="width-btn" data-width="680px" title="عرض فشرده و متمرکز (۶۸۰ پیکسل)">فشرده</button>
+        <button class="width-btn active" data-width="840px" title="عرض متناسب استاندارد (۸۴۰ پیکسل)">متناسب</button>
+        <button class="width-btn" data-width="1040px" title="عرض عریض و باز (۱۰۴۰ پیکسل)">عریض</button>
+        <button class="width-btn" data-width="1220px" title="عرض حداکثر مانیتور (۱۲۲۰ پیکسل)">حداکثر</button>
+      </div>
+    </div>
+
+    <!-- Subbar Left: Quick Audio Toggle -->
+    <div class="subbar-left">
+      <button style="background: none; border: none; color: var(--accent-teal); cursor: pointer; display: flex; align-items: center; gap: 0.35rem; font-size: 0.781rem; font-weight: 600;" id="quickAudioToggleBtn">
+        <span id="quickAudioIcon" style="display: inline-flex; align-items: center;">
+          <svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+          </svg>
+        </span>
+        <span id="quickAudioStatus">پخش نوای فرکانس ۴۳۲ هرتز</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ================= MAIN READING STAGE ================= -->
+  <main class="reader-main-stage" id="mainReadingStage">
+    <!-- Continuous Adaptive Reading Leaves Container -->
+    <div class="book-codex-container" id="bookScrollContainer">
+      <!-- 30 Pages populated dynamically in continuous scroll stream -->
+    </div>
+  </main>
+
+  <!-- ================= SUBTLE BOTTOM READER STATUS BAR ================= -->
+  <footer class="reader-bottom-status">
+    <div class="status-right">
+      <span id="statusCurrentChapter">فصل اول: پرواز</span>
+      <span class="status-dot-sep">·</span>
+      <span id="statusPageCounter">صفحه ۱ از ۲۴۱</span>
+      <span class="status-dot-sep">·</span>
+      <span id="statusBookmarksCount">نشانک‌ها: ۰</span>
+    </div>
+
+    <div class="status-left">
+      <span style="font-weight: 700; color: var(--accent-teal);">فونت فعال: ایران‌سنس (IRANSans)</span>
+      <span class="status-dot-sep">·</span>
+      <span id="statusCurrentWidthLabel">عرض: متناسب (۸۴۰px)</span>
+      <span class="status-dot-sep">·</span>
+      <span>فاصله سطرها: ۲.۲۵</span>
+    </div>
+  </footer>
+
+  <!-- ================= MOBILE FLOATING ACTION BUTTON (FAB) ================= -->
+  <button class="mobile-tools-fab" id="mobileToolsFabBtn" title="جعبه ابزار مطالعه" aria-label="ابزارها">
+    <span id="mobileFabIcon" style="display:inline-flex; align-items:center; justify-content:center;">
+      <svg class="premium-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="4" y1="21" x2="4" y2="14"></line>
+        <line x1="4" y1="10" x2="4" y2="3"></line>
+        <line x1="12" y1="21" x2="12" y2="12"></line>
+        <line x1="12" y1="8" x2="12" y2="3"></line>
+        <line x1="20" y1="21" x2="20" y2="16"></line>
+        <line x1="20" y1="12" x2="20" y2="3"></line>
+        <line x1="1" y1="14" x2="7" y2="14"></line>
+        <line x1="9" y1="8" x2="15" y2="8"></line>
+        <line x1="17" y1="16" x2="23" y2="16"></line>
+      </svg>
+    </span>
+  </button>
+
+  <!-- ================= MOBILE TOOLS BOTTOM SHEET DRAWER ================= -->
+  <div class="mobile-tools-sheet" id="mobileToolsSheet">
+    <!-- Sheet Header -->
+    <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 0.65rem;">
+      <div style="display: flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 0.85rem; color: var(--accent-gold);">
+        <svg class="premium-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="4" y1="21" x2="4" y2="14"></line>
+          <line x1="4" y1="10" x2="4" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="12"></line>
+          <line x1="12" y1="8" x2="12" y2="3"></line>
+          <line x1="20" y1="21" x2="20" y2="16"></line>
+          <line x1="20" y1="12" x2="20" y2="3"></line>
+          <line x1="1" y1="14" x2="7" y2="14"></line>
+          <line x1="9" y1="8" x2="15" y2="8"></line>
+          <line x1="17" y1="16" x2="23" y2="16"></line>
+        </svg>
+        <span>جعبه ابزار و تنظیمات مطالعه</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 0.5rem;">
+        <span id="mSheetPageBadge" style="font-size: 0.72rem; color: var(--accent-teal); font-weight: 700; font-family: monospace;">صفحه ۱ از ۲۴۱</span>
+        <button id="closeMobileSheetBtn" style="background: none; border: none; color: var(--ink-muted); cursor: pointer; padding: 0.2rem 0.4rem; display: flex; align-items: center;" aria-label="بستن">
+          <svg class="premium-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 1. Fast Scrubber Slider Row -->
+    <div class="mobile-scrubber-row" style="display: flex; align-items: center; gap: 0.75rem;">
+      <button style="background: var(--sub-surface); border: 1px solid var(--border-color); border-radius: 0.5rem; width: 44px; height: 44px; min-width: 44px; display: flex; align-items: center; justify-content: center; cursor: pointer; color: var(--ink-primary);" id="mPrevPageBtn" title="صفحه قبل" aria-label="صفحه قبل">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+      
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 4px;">
+        <div style="display: flex; justify-content: space-between; font-size: 0.72rem; color: var(--ink-muted);">
+          <span id="mPageIndicatorLabel">صفحه ۱</span>
+          <span id="mTotalPagesLabel" style="color: var(--accent-teal); font-weight: 700;">۲۴۱ صفحه</span>
+        </div>
+        <input type="range" id="mPageSlider" min="1" max="241" value="1" style="width: 100%; accent-color: var(--accent-teal); height: 6px; border-radius: 9999px; cursor: pointer; touch-action: none;">
+      </div>
+
+      <button style="background: var(--sub-surface); border: 1px solid var(--border-color); border-radius: 0.5rem; width: 44px; height: 44px; min-width: 44px; display: flex; align-items: center; justify-content: center; cursor: pointer; color: var(--ink-primary);" id="mNextPageBtn" title="صفحه بعد" aria-label="صفحه بعد">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </div>
+
+    <!-- 2. Primary Tool Actions Grid -->
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.4rem;">
+      <button class="m-action-btn" id="mTocTrigger" title="فهرست کامل فصول و بخش‌ها">
+        <span class="m-action-icon">
+          <svg class="premium-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+        </span>
+        <span style="font-size: 0.68rem; font-weight: 600;">فهرست فصول</span>
+      </button>
+
+      <button class="m-action-btn" id="mOracleTrigger" title="الهام روز و استخاره">
+        <span class="m-action-icon">
+          <svg class="premium-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+          </svg>
+        </span>
+        <span style="font-size: 0.68rem; font-weight: 600;">الهام روز</span>
+      </button>
+
+      <button class="m-action-btn" id="mSearchTrigger" title="جستجو در متن ۲۴۱ صفحه">
+        <span class="m-action-icon">
+          <svg class="premium-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </span>
+        <span style="font-size: 0.68rem; font-weight: 600;">جستجو</span>
+      </button>
+
+      <button class="m-action-btn" id="mZenAudioTrigger" title="استودیو نوای آرامش">
+        <span class="m-action-icon">
+          <svg class="premium-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+            <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+          </svg>
+        </span>
+        <span style="font-size: 0.68rem; font-weight: 600;">نوای آرامش</span>
+      </button>
+
+      <button class="m-action-btn" id="mNarrationTrigger" title="خوانش صوتی هوشمند">
+        <span class="m-action-icon">
+          <svg class="premium-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+        </span>
+        <span style="font-size: 0.68rem; font-weight: 600;">خوانش صوتی</span>
+      </button>
+
+      <button class="m-action-btn" id="mBookmarkTrigger" title="نشانک‌گذاری این صفحه">
+        <span class="m-action-icon">
+          <svg class="premium-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m19 21-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </span>
+        <span style="font-size: 0.68rem; font-weight: 600;">ثبت نشانک</span>
+      </button>
+    </div>
+
+    <!-- 3. Reading Typography & Theme Settings -->
+    <div style="background: var(--sub-surface); border: 1px solid var(--border-color); border-radius: 0.75rem; padding: 0.65rem 0.85rem; display: flex; flex-direction: column; gap: 0.5rem;">
+      <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.45rem;">
+        <span style="font-size: 0.72rem; color: var(--ink-muted); font-weight: 600;">فونت مطالعه:</span>
+        <div style="display: flex; gap: 0.4rem;">
+          <button id="mBtnFontPeyda" style="padding: 6px 12px; border-radius: 6px; font-size: 0.8rem; font-weight: 700; cursor: pointer; border: 1px solid var(--accent-teal); background: var(--card-bg); color: var(--ink-primary);">پیدا (Peyda)</button>
+          <button id="mBtnFontIransans" style="padding: 6px 12px; border-radius: 6px; font-size: 0.8rem; font-weight: 700; cursor: pointer; border: 1px solid var(--border-color); background: var(--card-bg); color: var(--ink-primary);">ایران‌سنس</button>
+        </div>
+      </div>
+
+      <div style="display: flex; align-items: center; justify-content: space-between;">
+        <span style="font-size: 0.72rem; color: var(--ink-muted); font-weight: 600;">اندازه قلم:</span>
+        <div style="display: flex; align-items: center; gap: 0.6rem;">
+          <button id="mBtnFontDecr" style="min-width: 44px; min-height: 44px; border-radius: 0.5rem; background: var(--card-bg); border: 1px solid var(--border-color); color: var(--ink-primary); font-size: 0.95rem; cursor: pointer; font-weight: 700; display: inline-flex; align-items: center; justify-content: center;" aria-label="کاهش اندازه قلم">A-</button>
+          <span id="mFontSizeBadge" style="font-size: 0.85rem; font-weight: 700; color: var(--accent-teal); font-family: monospace; min-width: 42px; text-align: center;">۱۸px</span>
+          <button id="mBtnFontIncr" style="min-width: 44px; min-height: 44px; border-radius: 0.5rem; background: var(--card-bg); border: 1px solid var(--border-color); color: var(--ink-primary); font-size: 0.95rem; cursor: pointer; font-weight: 700; display: inline-flex; align-items: center; justify-content: center;" aria-label="افزایش اندازه قلم">A+</button>
+        </div>
+      </div>
+
+      <div style="display: flex; align-items: center; justify-content: space-between; border-top: 1px dashed var(--border-color); padding-top: 0.45rem;">
+        <span style="font-size: 0.72rem; color: var(--ink-muted); font-weight: 600;">سرعت خوانش صوت:</span>
+        <div class="speed-chips-group" id="mAudioSpeedChips">
+          <button class="speed-chip active" data-speed="1.0">۱.۰x</button>
+          <button class="speed-chip" data-speed="1.2">۱.۲x</button>
+          <button class="speed-chip" data-speed="1.5">۱.۵x</button>
+          <button class="speed-chip" data-speed="2.0">۲.۰x</button>
+        </div>
+      </div>
+
+      <div style="display: flex; align-items: center; justify-content: space-between; border-top: 1px dashed var(--border-color); padding-top: 0.45rem;">
+        <span style="font-size: 0.72rem; color: var(--ink-muted); font-weight: 600;">پالت رنگی:</span>
+        <div style="display: flex; gap: 0.3rem;" id="mThemeButtons">
+          <button class="m-theme-btn active" data-theme="cream" style="padding: 0.25rem 0.55rem; border-radius: 0.4rem; font-size: 0.68rem; border: 1px solid var(--border-color); background: #FAF7F0; color: #2D2314; cursor: pointer;">کرم</button>
+          <button class="m-theme-btn" data-theme="sepia" style="padding: 0.25rem 0.55rem; border-radius: 0.4rem; font-size: 0.68rem; border: 1px solid var(--border-color); background: #F4ECD8; color: #433422; cursor: pointer;">سپیا</button>
+          <button class="m-theme-btn" data-theme="dark" style="padding: 0.25rem 0.55rem; border-radius: 0.4rem; font-size: 0.68rem; border: 1px solid var(--border-color); background: #161B22; color: #E6EDF3; cursor: pointer;">شب</button>
+          <button class="m-theme-btn" data-theme="light" style="padding: 0.25rem 0.55rem; border-radius: 0.4rem; font-size: 0.68rem; border: 1px solid var(--border-color); background: #FFFFFF; color: #1F2937; cursor: pointer;">روز</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FLOATING ZEN AUDIO & NARRATION STUDIO ================= -->
+  <div class="audio-modal-backdrop" id="audioModalBackdrop"></div>
+
+  <div class="zen-audio-modal" id="zenAudioModal">
+    <div class="audio-modal-header">
+      <div class="audio-header-title">
+        <svg class="premium-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+          <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+        </svg>
+        <span>استودیو نوای آرامش و صوت</span>
+      </div>
+      <button class="audio-close-btn" id="closeAudioModalBtn" aria-label="بستن">
+        <svg class="premium-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Ambient Sound Mode Selection -->
+    <div style="font-size: 0.72rem; color: var(--ink-muted); margin-top: 0.75rem; font-weight: 600;">
+      انتخاب موسیقی پس‌زمینه (Web Audio API):
+    </div>
+    <div class="ambient-sound-selector">
+      <button class="sound-type-chip active" data-sound="432hz">
+        <svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M2 12h2l3-7 4 14 3-10 3 6 2-3h3"></path>
+        </svg>
+        <span>فرکانس ۴۳۲Hz</span>
+      </button>
+      <button class="sound-type-chip" data-sound="bowl">
+        <svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path>
+          <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path>
+        </svg>
+        <span>کاسه تبتی</span>
+      </button>
+      <button class="sound-type-chip" data-sound="rain">
+        <svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"></path>
+          <path d="M16 14v6"></path>
+          <path d="M8 14v6"></path>
+          <path d="M12 16v6"></path>
+        </svg>
+        <span>باران آرام</span>
+      </button>
+      <button class="sound-type-chip" data-sound="ocean">
+        <svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M2 12c1.5-1.5 3-1.5 4.5 0s3 1.5 4.5 0 3-1.5 4.5 0 3 1.5 4.5 0"></path>
+          <path d="M2 18c1.5-1.5 3-1.5 4.5 0s3 1.5 4.5 0 3 1.5 4.5 0 3 1.5 4.5 0"></path>
+        </svg>
+        <span>امواج دریا</span>
+      </button>
+    </div>
+
+    <!-- Dedicated AI Audiobook Player Card -->
+    <div class="audiobook-player-card">
+      <div class="audiobook-status-row">
+        <span class="audio-now-badge">
+          <svg class="premium-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+            <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+          </svg>
+          <span id="audiobookNowPlaying">خوانش با صدای Bodi (Gemini AI)</span>
+        </span>
+        <span id="audioPageNumberBadge" style="font-family: monospace; color: var(--accent-teal); font-weight: 700;">صفحه ۱</span>
+      </div>
+
+      <!-- Scrubber Track -->
+      <div class="audio-progress-track" id="audioProgressTrack" title="کلیک برای پرش به زمان مشخص">
+        <div class="audio-progress-fill" id="audioProgressFill" style="width: 0%;"></div>
+      </div>
+
+      <!-- Time Row -->
+      <div class="audio-time-row">
+        <span id="audioCurrentTime">۰۰:۰۰</span>
+        <span id="audioTotalDuration">۰۰:۰۰</span>
+      </div>
+
+      <!-- Modal Transport Toolbar (-10s, Play/Pause, +10s) -->
+      <div class="modal-transport-row">
+        <button class="modal-seek-btn" id="modalRewind10Btn" title="۱۰ ثانیه به عقب" aria-label="۱۰ ثانیه به عقب">
+          <svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M1 4v6h6"></path>
+            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+          </svg>
+          <span>۱۰-</span>
+        </button>
+
+        <button class="modal-main-play-btn" id="modalMainPlayBtn" title="پخش / توقف راوی" aria-label="پخش یا توقف راوی">
+          <span id="modalPlayIcon" style="display:inline-flex; align-items:center;">
+            <svg class="premium-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+              <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+          </span>
+          <span id="modalPlayText">پخش صوت این صفحه</span>
+        </button>
+
+        <button class="modal-seek-btn" id="modalForward10Btn" title="۱۰ ثانیه به جلو" aria-label="۱۰ ثانیه به جلو">
+          <span>۱۰+</span>
+          <svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M23 4v6h-6"></path>
+            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Variable Playback Speed Selector (1.0x to 2.0x) -->
+      <div class="speed-controller-row">
+        <span style="font-size: 0.68rem; color: var(--ink-muted); font-weight: 600;">سرعت پخش راوی:</span>
+        <div class="speed-chips-group" id="audioSpeedChips">
+          <button class="speed-chip active" data-speed="1.0">۱.۰x</button>
+          <button class="speed-chip" data-speed="1.1">۱.۱x</button>
+          <button class="speed-chip" data-speed="1.2">۱.۲x</button>
+          <button class="speed-chip" data-speed="1.5">۱.۵x</button>
+          <button class="speed-chip" data-speed="1.7">۱.۷x</button>
+          <button class="speed-chip" data-speed="2.0">۲.۰x</button>
+        </div>
+      </div>
+
+      <!-- Auto Advance Toggle -->
+      <label class="auto-advance-label">
+        <input type="checkbox" id="autoAdvanceCheckbox" checked>
+        <span>پخش خودکار صفحه بعدی همراه با اسکرول نرم</span>
+      </label>
+    </div>
+
+    <!-- Sliders -->
+    <div class="audio-control-sliders">
+      <div class="audio-slider-row">
+        <div class="audio-slider-label">
+          <span>بلندی صدای موسیقی پس‌زمینه</span>
+          <span id="ambientVolumeVal">۴۰٪</span>
+        </div>
+        <input type="range" class="audio-range-input" id="ambientVolumeSlider" min="0" max="100" value="40">
+      </div>
+    </div>
+
+    <!-- Narration Controls -->
+    <div class="narration-action-row">
+      <button class="narration-play-btn" id="toggleAmbientPlayBtn">
+        <span id="ambientPlayIcon" style="display:inline-flex; align-items:center;">
+          <svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+          </svg>
+        </span>
+        <span id="ambientPlayText">موسیقی زمینه</span>
+      </button>
+
+      <button class="narration-play-btn" style="background: var(--accent-gold);" id="toggleSpeechBtn">
+        <span id="speechIcon" style="display:inline-flex; align-items:center;">
+          <svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+        </span>
+        <span id="speechText">پخش صدای راوی</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ================= DRAWER 1: Table of Contents & Bookmarks ================= -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  
+  <aside class="drawer-panel right-drawer" id="tocDrawer">
+    <div style="display: flex; flex-direction: column; height: 100%; min-height: 0;">
+      <div class="drawer-header">
+        <div class="drawer-title-group">
+          <svg class="premium-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          <h3>فهرست فصول و نشانک‌ها</h3>
+        </div>
+        <button class="drawer-close-btn" id="closeTocDrawerBtn" aria-label="بستن">
+          <svg class="premium-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Bookmarks Section -->
+      <div style="padding: 0.85rem 0 0.5rem; border-bottom: 1px solid var(--border-color);">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.4rem;">
+          <span style="font-size: 0.75rem; font-weight: 700; color: var(--accent-gold); display: inline-flex; align-items: center; gap: 0.3rem;">
+            <svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+              <path d="m19 21-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span>نشانک‌های من:</span>
+          </span>
+          <button style="background: none; border: none; font-size: 0.68rem; color: var(--ink-muted); cursor: pointer;" id="clearAllBookmarksBtn">پاک کردن همه</button>
+        </div>
+        <div id="savedBookmarksList" style="display: flex; flex-direction: column; gap: 0.35rem; max-height: 105px; overflow-y: auto;">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+
+      <!-- TOC Search & Fast Filter -->
+      <div style="margin: 0.65rem 0 0.45rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+          <span style="font-size: 0.75rem; font-weight: 700; color: var(--ink-muted);">سرفصل‌های کامل کتاب (۲۴۱ صفحه):</span>
+        </div>
+        <input type="text" id="tocSearchInput" placeholder="جستجوی عنوان، موضوع یا فصل..." style="width: 100%; padding: 0.5rem 0.75rem; border-radius: 0.5rem; background: var(--sub-surface); border: 1px solid var(--border-color); color: var(--ink-primary); font-size: 0.75rem; outline: none;">
+      </div>
+
+      <!-- TOC Chapters List Scroll -->
+      <div class="drawer-content-scroll" id="tocListContainer" style="flex: 1; overflow-y: auto;">
+        <!-- Dynamically injected -->
+      </div>
+    </div>
+
+    <div style="padding-top: 0.75rem; border-top: 1px solid var(--border-color); text-align: center; font-size: 0.72rem; color: var(--ink-muted);">
+      نسخه پژوهشی و دیجیتال «معجزه‌گر خاموش» • ۲۴۱ صفحه کامل
+    </div>
+  </aside>
+
+  <!-- ================= DRAWER 2: Spiritual Oracle & AI Companion ================= -->
+  <aside class="drawer-panel left-drawer" id="oracleDrawer">
+    <div style="display: flex; flex-direction: column; height: 100%; min-height: 0;">
+      <div class="drawer-header">
+        <div class="drawer-title-group">
+          <svg class="premium-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+          </svg>
+          <div>
+            <h3>الهام روز و کاوشگر خرد</h3>
+            <span style="font-size: 0.68rem; color: var(--accent-gold);">حکمت‌های دگرگون‌ساز از متن فصول کتاب</span>
+          </div>
+        </div>
+        <button class="drawer-close-btn" id="closeOracleDrawerBtn" aria-label="بستن">
+          <svg class="premium-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Oracle Insights Body -->
+      <div class="drawer-content-scroll" style="display: flex; flex-direction: column; gap: 0.85rem; flex: 1; overflow-y: auto;">
+        
+        <!-- Daily Oracle Card (استخاره و الهام روز) -->
+        <div id="oracleCardContainer" style="background: var(--card-bg); border: 1px solid var(--accent-gold); border-radius: 0.85rem; padding: 0.95rem; box-shadow: 0 4px 15px rgba(212, 175, 55, 0.08); transition: transform 0.2s ease, filter 0.2s ease;">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.5rem;">
+            <span style="font-size: 0.813rem; font-weight: 700; color: var(--accent-gold); display: flex; align-items: center; gap: 0.35rem;">
+              <svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+              </svg>
+              <span>تَفَأُل به معجزه‌گر خاموش (الهام روز)</span>
+            </span>
+            <span id="oracleBadgeCat" style="font-size: 0.68rem; padding: 0.15rem 0.55rem; background: var(--accent-gold-subtle); color: var(--accent-gold); border-radius: 1rem; font-weight: 600;">پرواز و رهایی</span>
+          </div>
+
+          <!-- Oracle Category Filter Chips -->
+          <div style="display: flex; gap: 0.3rem; overflow-x: auto; padding-bottom: 0.4rem; margin-bottom: 0.5rem; scrollbar-width: none;" id="readerOracleChips">
+            <button class="reader-chip active" data-cat="all">✨ تفأل آزاد (۲۴۱ صفحه)</button>
+            <button class="reader-chip" data-cat="freedom">🕊️ پرواز</button>
+            <button class="reader-chip" data-cat="destiny">🧭 رسالت</button>
+            <button class="reader-chip" data-cat="wealth">💎 تجلی</button>
+            <button class="reader-chip" data-cat="heart">🫀 قلب</button>
+            <button class="reader-chip" data-cat="peace">🤫 سکوت</button>
+            <button class="reader-chip" data-cat="presence">🔥 اکنون</button>
+            <button class="reader-chip" data-cat="love">🤍 عشق</button>
+            <button class="reader-chip" data-cat="wisdom">🌊 آگاهی</button>
+          </div>
+
+          <!-- Oracle Quote Text -->
+          <blockquote id="oracleCardQuote" style="font-size: 0.813rem; line-height: 1.85; color: var(--ink-primary); margin: 0.5rem 0; font-style: normal; border-right: 3px solid var(--accent-gold); padding-right: 0.65rem; min-height: 65px; transition: opacity 0.2s ease;">
+            «می‌توانیم به فراسوی جهالت گام بگذاریم. می‌توانیم خود را موجوداتی هوشمند ببینیم و پرواز را بیاموزیم...»
+          </blockquote>
+
+          <!-- Oracle Cosmic Revelation Box -->
+          <div id="oracleRevelationBox" style="background: rgba(212, 175, 55, 0.08); border: 1px dashed var(--accent-gold); border-radius: 0.65rem; padding: 0.65rem 0.75rem; margin: 0.6rem 0; font-size: 0.76rem; line-height: 1.7; color: var(--accent-gold); display: flex; align-items: flex-start; gap: 0.45rem;">
+            <span style="font-size: 1.1rem; line-height: 1;">👁️</span>
+            <div style="flex: 1;">
+              <strong style="display: block; font-size: 0.72rem; margin-bottom: 0.25rem; opacity: 0.95; color: var(--accent-gold);">پیام شهودی برای اکنون شما:</strong>
+              <span id="oracleCardRevelation" style="color: var(--ink-primary); font-weight: 500; transition: opacity 0.2s;">در حال دریافت الهام...</span>
+            </div>
+          </div>
+
+          <div id="oracleCardMeta" style="font-size: 0.7rem; color: var(--ink-muted); margin-bottom: 0.75rem; display: flex; justify-content: space-between; align-items: center;">
+            <span id="oracleCardChapter" style="display: flex; align-items: center; gap: 0.3rem;">
+              <svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              <span>فصل اول: پرواز</span>
+            </span>
+            <span id="oracleCardPage" style="font-family: monospace; font-weight: 700; color: var(--accent-teal);">صفحه ۸</span>
+          </div>
+
+          <!-- Oracle Actions -->
+          <div style="display: flex; flex-direction: column; gap: 0.45rem;">
+            <button id="oracleJumpPageBtn" style="width: 100%; padding: 0.6rem; background: var(--accent-gold); color: #fff; border: none; border-radius: 0.5rem; font-size: 0.781rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 0.4rem; transition: opacity 0.2s;">
+              <span>مطالعه این بخش در کتاب (صفحه ۸)</span>
+              <svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </button>
+            <button id="oraclePlayAudioBtn" style="width: 100%; padding: 0.55rem; background: var(--sub-surface); color: var(--accent-gold); border: 1px solid var(--accent-gold); border-radius: 0.5rem; font-size: 0.75rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 0.45rem; transition: all 0.2s;">
+              <svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+              </svg>
+              <span>شنیدن خوانش صوتی این صفحه (Gemini AI)</span>
+            </button>
+            <div style="display: flex; gap: 0.45rem;">
+              <button id="triggerRandomOracleBtn" style="flex: 1; padding: 0.5rem; background: var(--sub-surface); color: var(--ink-primary); border: 1px solid var(--border-color); border-radius: 0.5rem; font-size: 0.72rem; font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 0.35rem;">
+                <svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path></svg>
+                <span>تفأل مجدد (شانسی)</span>
+              </button>
+              <button id="copyOracleQuoteBtn" style="padding: 0.5rem 0.75rem; background: var(--sub-surface); color: var(--ink-primary); border: 1px solid var(--border-color); border-radius: 0.5rem; font-size: 0.72rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 0.35rem;" title="کپی متن">
+                <svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                <span>کپی پیام</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Current Page Essence Card -->
+        <div style="background: var(--accent-teal-subtle); border: 1px solid var(--accent-teal); border-radius: 0.85rem; padding: 0.85rem;">
+          <div style="display: flex; align-items: center; gap: 0.4rem; color: var(--accent-teal); font-weight: 700; font-size: 0.781rem; margin-bottom: 0.4rem;">
+            <svg class="premium-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path></svg>
+            <span>عصاره فلسفی بخش در حال مطالعه:</span>
+          </div>
+          <p id="oraclePageEssence" style="font-size: 0.75rem; line-height: 1.85; color: var(--ink-primary); margin: 0;">
+            «در خاموشی معجزه رخ می‌دهد...»
+          </p>
+        </div>
+
+        <!-- Psychological Energy Spectrum -->
+        <div style="background: var(--sub-surface); border: 1px solid var(--border-color); border-radius: 0.85rem; padding: 0.85rem;">
+          <div style="display: flex; justify-content: space-between; font-size: 0.75rem; font-weight: 700; margin-bottom: 0.45rem;">
+            <span>طیف ارتعاشی این بخش</span>
+            <span style="color: var(--accent-gold);" id="oracleVibeScore">رهایی و آرامش ۹۲٪</span>
+          </div>
+          <div style="height: 6px; width: 100%; background: var(--border-color); border-radius: 9999px; overflow: hidden; display: flex;">
+            <div id="vibeBar1" style="width: 50%; background: var(--accent-teal);" title="آرامش"></div>
+            <div id="vibeBar2" style="width: 30%; background: var(--accent-gold);" title="شجاعت"></div>
+            <div id="vibeBar3" style="width: 20%; background: var(--ink-muted);" title="سکوت"></div>
+          </div>
+          <div style="display: flex; justify-content: space-between; font-size: 0.65rem; color: var(--ink-muted); margin-top: 0.35rem;" id="vibeLabels">
+            <span>آرامش ۵۰٪</span>
+            <span>شجاعت ۳۰٪</span>
+            <span>سکوت ۲۰٪</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </aside>
+
+  <!-- ================= MODAL: Search within 241 Pages ================= -->
+  <div class="modal-overlay" id="searchModal">
+    <div class="modal-card" style="max-width: 520px;">
+      <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border-color);">
+        <h3 style="font-size: 0.938rem; font-weight: 700; color: var(--accent-teal);" id="searchModalTitle">جستجو در متن کامل کتاب (۲۴۱ صفحه)</h3>
+        <button style="background: none; border: none; cursor: pointer; color: var(--ink-muted); display: flex; align-items: center;" id="closeSearchModalBtn" aria-label="بستن">
+          <svg class="premium-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div style="position: relative;">
+        <input type="text" id="liveSearchInput" placeholder="کلمه یا عبارت را جستجو کنید (مثل: پرواز، رهایی، آزادی، تصمیم، سکوت...)" style="width: 100%; padding: 0.65rem 0.85rem; border-radius: 0.65rem; background: var(--sub-surface); border: 1px solid var(--border-color); color: var(--ink-primary); font-size: 0.813rem; outline: none;">
+      </div>
+
+      <div id="searchResultsArea" style="max-height: 280px; overflow-y: auto; display: flex; flex-direction: column; gap: 0.5rem;">
+        <div style="text-align: center; color: var(--ink-muted); font-size: 0.75rem; padding: 2rem 0;">
+          برای جستجو تایپ کنید تا بلافاصله پاراگراف‌های مرتبط نمایش داده شوند.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FLOATING AUDIOBOOK PLAYER DOCK ================= -->
+  <aside class="floating-audio-dock" id="floatingAudioDock" aria-label="جعبه‌ابزار پخش صوت کتاب" role="region">
+    <div class="dock-inner-container">
+      
+      <!-- Top Row: Track Metadata & Window Actions -->
+      <div class="dock-meta-row">
+        <div class="dock-track-info">
+          <div class="dock-pulse-indicator" id="dockPulseIndicator">
+            <span class="dock-bar bar-1"></span>
+            <span class="dock-bar bar-2"></span>
+            <span class="dock-bar bar-3"></span>
+          </div>
+          <div class="dock-title-group">
+            <div class="dock-title-text" id="dockTitleText">معجزه‌گر خاموش • صفحه ۱: روی جلد و شناسنامه</div>
+            <div class="dock-subtitle-text" id="dockSubtitleText">خوانش اختصاصی با هوش مصنوعی Gemini 3.8 Flash • صدای Bodi</div>
+          </div>
+        </div>
+
+        <div class="dock-meta-actions">
+          <span class="dock-page-badge" id="dockPageBadge">صفحه ۱</span>
+          <button class="dock-btn-icon" id="dockCloseBtn" title="بستن جعبه‌ابزار پخش صوت" aria-label="بستن پخش‌کننده">
+            <svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Scrubber Timeline Row -->
+      <div class="dock-scrubber-row">
+        <span class="dock-time-label" id="dockCurrentTime">۰۰:۰۰</span>
+        <div class="dock-progress-track" id="dockProgressTrack" title="کلیک برای پرش به زمان مشخص">
+          <div class="dock-progress-fill" id="dockProgressFill" style="width: 0%;"></div>
+        </div>
+        <span class="dock-time-label" id="dockTotalDuration">۰۰:۰۰</span>
+      </div>
+
+      <!-- Controls & Variable Speed Toolbar Row -->
+      <div class="dock-controls-row">
+        
+        <!-- Playback Navigation Controls -->
+        <div class="dock-transport-controls">
+          <button class="dock-btn-icon" id="dockPrevPageBtn" title="صفحه صوتی قبلی" aria-label="صفحه صوتی قبلی">
+            <svg class="premium-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="19 20 9 12 19 4 19 20"></polygon>
+              <line x1="5" y1="19" x2="5" y2="5"></line>
+            </svg>
+          </button>
+
+          <button class="dock-btn-icon" id="dockRewind10Btn" title="۱۰ ثانیه به عقب" aria-label="۱۰ ثانیه به عقب">
+            <svg class="premium-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 4v6h6"></path>
+              <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+            </svg>
+          </button>
+
+          <button class="dock-main-play-btn" id="dockMainPlayBtn" title="پخش / توقف" aria-label="پخش یا توقف">
+            <span id="dockPlayIcon" style="display:inline-flex; align-items:center;">
+              <svg class="premium-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+            </span>
+          </button>
+
+          <button class="dock-btn-icon" id="dockForward10Btn" title="۱۰ ثانیه به جلو" aria-label="۱۰ ثانیه به جلو">
+            <svg class="premium-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 4v6h-6"></path>
+              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+            </svg>
+          </button>
+
+          <button class="dock-btn-icon" id="dockNextPageBtn" title="صفحه صوتی بعدی" aria-label="صفحه صوتی بعدی">
+            <svg class="premium-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="5 4 15 12 5 20 5 4"></polygon>
+              <line x1="19" y1="5" x2="19" y2="19"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Variable Playback Speed Chips Toolbar -->
+        <div class="dock-speed-section">
+          <span class="dock-speed-label">تنظیم سرعت:</span>
+          <div class="dock-speed-chips" id="dockSpeedChips">
+            <button class="speed-chip active" data-speed="1.0">۱.۰x</button>
+            <button class="speed-chip" data-speed="1.1">۱.۱x</button>
+            <button class="speed-chip" data-speed="1.2">۱.۲x</button>
+            <button class="speed-chip" data-speed="1.5">۱.۵x</button>
+            <button class="speed-chip" data-speed="1.7">۱.۷x</button>
+            <button class="speed-chip" data-speed="2.0">۲.۰x</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </aside>
+
+  <!-- ================= READER TOAST NOTIFICATION ================= -->
+  <div class="reader-toast" id="readerToast" role="status" aria-live="polite">
+    <svg class="premium-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent-gold); flex-shrink: 0;">
+      <circle cx="12" cy="12" r="10"></circle>
+      <line x1="12" y1="16" x2="12" y2="12"></line>
+      <line x1="12" y1="8" x2="12.01" y2="8"></line>
+    </svg>
+    <div id="readerToastText" style="flex: 1; line-height: 1.6;">پیام اعلان</div>
+  </div>
+
+  <!-- Load 241 Pages & Oracle Datasets -->
+  <script src="assets/js/oracle-quotes-data.js?v=241-oracle-v2"></script>
+  <script src="assets/js/book-pages-data.js?v=pages_v5_verified10"></script>
+
+  <!-- ================= ADVANCED READER JAVASCRIPT ================= -->
+  <script>
+    (function initContinuousReader() {
+      // 1. Data & State Initialization
+      const pagesData = window.BOOK_PAGES_DATA || [];
+      const TOTAL_PAGES = pagesData.length > 0 ? pagesData.length : 241;
+
+      const mPageSliderEl = document.getElementById('mPageSlider');
+      if (mPageSliderEl) mPageSliderEl.max = TOTAL_PAGES;
+      const mTotalPagesLabelEl = document.getElementById('mTotalPagesLabel');
+      if (mTotalPagesLabelEl) mTotalPagesLabelEl.innerText = `${TOTAL_PAGES} صفحه`;
+
+      // Check URL parameters for direct deep-link (e.g. reader.html?page=95)
+      const urlParams = new URLSearchParams(window.location.search);
+      const urlPage = parseInt(urlParams.get('page') || window.location.hash.replace(/\D/g, ''), 10);
+      let currentPage = (urlPage && urlPage >= 1 && urlPage <= TOTAL_PAGES)
+        ? urlPage
+        : parseInt(localStorage.getItem('mojeze_reader_page') || '1', 10);
+      if (currentPage < 1 || currentPage > TOTAL_PAGES) currentPage = 1;
+
+      let currentTheme = localStorage.getItem('mojeze_reader_theme') || 'cream';
+      let currentWidth = localStorage.getItem('mojeze_reader_width') || '840px';
+      let currentFontSize = parseFloat(localStorage.getItem('mojeze_reader_size') || '18');
+      let currentViewMode = localStorage.getItem('mojeze_reader_view_mode') || 'scroll'; // 'scroll' (default) vs 'paginated'
+
+      // Bookmarks stored as array of page indices: [1, 5, 12, ...]
+      let bookmarks = JSON.parse(localStorage.getItem('mojeze_reader_bookmarks') || '[]');
+
+      // 2. Web Audio Synthesizer Engine
+      class ZenAudioEngine {
+        constructor() {
+          this.ctx = null;
+          this.ambientGain = null;
+          this.ambientSource = null;
+          this.isPlaying = false;
+          this.currentSound = '432hz';
+          this.volume = 0.4;
+        }
+
+        init() {
+          if (!this.ctx) {
+            const AudioContext = window.AudioContext || window.webkitAudioContext;
+            this.ctx = new AudioContext();
+          }
+          if (this.ctx.state === 'suspended') {
+            this.ctx.resume();
+          }
+        }
+
+        playPageTurn() {
+          try {
+            this.init();
+            const now = this.ctx.currentTime;
+            const dur = 0.16;
+            const bufferSize = Math.floor(this.ctx.sampleRate * dur);
+            const noiseBuffer = this.ctx.createBuffer(1, bufferSize, this.ctx.sampleRate);
+            const output = noiseBuffer.getChannelData(0);
+            for (let i = 0; i < bufferSize; i++) {
+              output[i] = (Math.random() * 2 - 1) * Math.exp(-i / (bufferSize * 0.3));
+            }
+            const noise = this.ctx.createBufferSource();
+            noise.buffer = noiseBuffer;
+            const filter = this.ctx.createBiquadFilter();
+            filter.type = 'bandpass';
+            filter.frequency.setValueAtTime(1400, now);
+            filter.Q.setValueAtTime(1.8, now);
+            const gain = this.ctx.createGain();
+            gain.gain.setValueAtTime(0.06, now);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+            noise.connect(filter);
+            filter.connect(gain);
+            gain.connect(this.ctx.destination);
+            noise.start(now);
+          } catch(e) {}
+        }
+
+        setVolume(val) {
+          this.volume = val;
+          if (this.ambientGain && this.ctx) {
+            this.ambientGain.gain.setValueAtTime(val * 0.35, this.ctx.currentTime);
+          }
+        }
+
+        stopAmbient() {
+          if (this.ambientSource) {
+            if (Array.isArray(this.ambientSource)) {
+              this.ambientSource.forEach(s => { try { s.stop(); } catch(e){} });
+            } else {
+              try { this.ambientSource.stop(); } catch(e){}
+            }
+            this.ambientSource = null;
+          }
+          this.isPlaying = false;
+        }
+
+        startAmbient(type = '432hz') {
+          this.init();
+          this.stopAmbient();
+          this.currentSound = type;
+          const now = this.ctx.currentTime;
+
+          this.ambientGain = this.ctx.createGain();
+          this.ambientGain.gain.setValueAtTime(0.01, now);
+          this.ambientGain.gain.linearRampToValueAtTime(this.volume * 0.35, now + 1.5);
+          this.ambientGain.connect(this.ctx.destination);
+
+          if (type === '432hz') {
+            const o1 = this.ctx.createOscillator();
+            const o2 = this.ctx.createOscillator();
+            o1.type = 'sine'; o2.type = 'sine';
+            o1.frequency.setValueAtTime(432, now);
+            o2.frequency.setValueAtTime(436.5, now);
+            o1.connect(this.ambientGain);
+            o2.connect(this.ambientGain);
+            o1.start(now); o2.start(now);
+            this.ambientSource = [o1, o2];
+          } else if (type === 'bowl') {
+            const partials = [
+              { r: 1.0, g: 0.6, f: 216 },
+              { r: 2.76, g: 0.25, f: 216 },
+              { r: 5.4, g: 0.12, f: 216 }
+            ];
+            const oscs = partials.map(p => {
+              const osc = this.ctx.createOscillator();
+              const gain = this.ctx.createGain();
+              osc.type = 'sine';
+              osc.frequency.setValueAtTime(p.f * p.r, now);
+              gain.gain.setValueAtTime(p.g * this.volume * 0.25, now);
+              osc.connect(gain);
+              gain.connect(this.ambientGain);
+              osc.start(now);
+              return osc;
+            });
+            this.ambientSource = oscs;
+          } else if (type === 'rain') {
+            const dur = 2.0;
+            const bSize = this.ctx.sampleRate * dur;
+            const nBuffer = this.ctx.createBuffer(1, bSize, this.ctx.sampleRate);
+            const out = nBuffer.getChannelData(0);
+            let b0=0, b1=0, b2=0;
+            for(let i=0; i<bSize; i++){
+              const w = Math.random()*2-1;
+              b0 = 0.99886*b0 + w*0.0555;
+              b1 = 0.99332*b1 + w*0.0750;
+              b2 = 0.96900*b2 + w*0.1538;
+              out[i] = (b0+b1+b2)*0.09;
+            }
+            const source = this.ctx.createBufferSource();
+            source.buffer = nBuffer;
+            source.loop = true;
+            source.connect(this.ambientGain);
+            source.start(now);
+            this.ambientSource = source;
+          } else if (type === 'ocean') {
+            const osc = this.ctx.createOscillator();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(0.12, now);
+            const lfoGain = this.ctx.createGain();
+            lfoGain.gain.setValueAtTime(0.2, now);
+            osc.connect(lfoGain.gain);
+            const carrier = this.ctx.createOscillator();
+            carrier.type = 'triangle';
+            carrier.frequency.setValueAtTime(120, now);
+            carrier.connect(this.ambientGain);
+            osc.start(now); carrier.start(now);
+            this.ambientSource = [osc, carrier];
+          }
+
+          this.isPlaying = true;
+        }
+      }
+
+      const audioZen = new ZenAudioEngine();
+
+      // آیکون‌های وکتور پریمیوم سازگار با تم (بدون ایموجی)
+      const ICONS = {
+        fabTools: `<svg class="premium-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line></svg>`,
+        close: `<svg class="premium-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>`,
+        play: `<svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>`,
+        pause: `<svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>`,
+        speaker: `<svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>`,
+        sparkleAudio: `<svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>`,
+        mutedAudio: `<svg class="premium-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="1" y1="1" x2="23" y2="23"></line><path d="M9 9v3a3 3 0 0 0 5.12 2.12M15 9.34V4a3 3 0 0 0-5.94-.6"></path><path d="M17 16.95A7 7 0 0 1 5 12v-2m14 0v2a7 7 0 0 1-.11 1.23"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>`,
+        prevTrack: `<svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg>`,
+        nextTrack: `<svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>`,
+        bookmarkFill: `<svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="m19 21-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>`,
+        bookmarkOutline: `<svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m19 21-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>`,
+        book: `<svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>`
+      };
+
+      // 3. AI Audiobook & Narration Player Engine (Google Gemini TTS + Floating Dock)
+      const bookAudio = new Audio();
+      bookAudio.preload = 'auto';
+      bookAudio.preservesPitch = true;
+
+      // Available AI audio pages metadata
+      const AUDIO_MANIFEST = {
+        1: { page: 1, duration: 8.1, label: "8 ثانیه" },
+        2: { page: 2, duration: 41.2, label: "41 ثانیه" },
+        3: { page: 3, duration: 6.4, label: "6 ثانیه" },
+        4: { page: 4, duration: 163.5, label: "2:43 دقیقه" },
+        5: { page: 5, duration: 157.9, label: "2:37 دقیقه" },
+        6: { page: 6, duration: 55.6, label: "55 ثانیه" },
+        7: { page: 7, duration: 28.2, label: "28 ثانیه" },
+        8: { page: 8, duration: 4.4, label: "4 ثانیه" },
+        9: { page: 9, duration: 108.8, label: "1:48 دقیقه" },
+        10: { page: 10, duration: 100.6, label: "1:40 دقیقه" },
+        11: { page: 11, duration: 79.4, label: "1:19 دقیقه" },
+        12: { page: 12, duration: 125.5, label: "2:05 دقیقه" },
+        13: { page: 13, duration: 146.9, label: "2:26 دقیقه" },
+        14: { page: 14, duration: 40.1, label: "40 ثانیه" },
+        15: { page: 15, duration: 110.6, label: "1:50 دقیقه" },
+        16: { page: 16, duration: 91.0, label: "1:31 دقیقه" },
+        17: { page: 17, duration: 89.0, label: "1:29 دقیقه" },
+        18: { page: 18, duration: 107.0, label: "1:47 دقیقه" },
+        19: { page: 19, duration: 149.3, label: "2:29 دقیقه" },
+        20: { page: 20, duration: 115.8, label: "1:55 دقیقه" },
+        21: { page: 21, duration: 44.4, label: "44 ثانیه" },
+        22: { page: 22, duration: 140.2, label: "2:20 دقیقه" },
+        23: { page: 23, duration: 168.1, label: "2:48 دقیقه" },
+        24: { page: 24, duration: 164.9, label: "2:44 دقیقه" },
+        25: { page: 25, duration: 159.9, label: "2:39 دقیقه" },
+        26: { page: 26, duration: 78.9, label: "1:18 دقیقه" },
+        27: { page: 27, duration: 65.0, label: "1:05 دقیقه" },
+        28: { page: 28, duration: 117.8, label: "1:57 دقیقه" },
+        29: { page: 29, duration: 117.2, label: "1:57 دقیقه" },
+        30: { page: 30, duration: 193.7, label: "3:13 دقیقه" },
+        31: { page: 31, duration: 150.1, label: "2:30 دقیقه" },
+        32: { page: 32, duration: 113.7, label: "1:53 دقیقه" },
+        33: { page: 33, duration: 140.3, label: "2:20 دقیقه" },
+        34: { page: 34, duration: 109.9, label: "1:49 دقیقه" },
+        35: { page: 35, duration: 18.6, label: "18 ثانیه" },
+        36: { page: 36, duration: 169.1, label: "2:49 دقیقه" },
+        37: { page: 37, duration: 155.3, label: "2:35 دقیقه" },
+        38: { page: 38, duration: 142.4, label: "2:22 دقیقه" },
+        39: { page: 39, duration: 112.8, label: "1:52 دقیقه" },
+        40: { page: 40, duration: 109.2, label: "1:49 دقیقه" },
+        41: { page: 41, duration: 143.2, label: "2:23 دقیقه" },
+        42: { page: 42, duration: 110.1, label: "1:50 دقیقه" },
+        43: { page: 43, duration: 19.0, label: "19 ثانیه" },
+        44: { page: 44, duration: 177.6, label: "2:57 دقیقه" },
+        45: { page: 45, duration: 162.3, label: "2:42 دقیقه" },
+        46: { page: 46, duration: 131.0, label: "2:11 دقیقه" },
+        47: { page: 47, duration: 125.7, label: "2:05 دقیقه" },
+        48: { page: 48, duration: 106.3, label: "1:46 دقیقه" },
+        49: { page: 49, duration: 166.0, label: "2:46 دقیقه" },
+        50: { page: 50, duration: 172.6, label: "2:52 دقیقه" },
+        51: { page: 51, duration: 152.8, label: "2:32 دقیقه" },
+        52: { page: 52, duration: 124.4, label: "2:04 دقیقه" },
+        53: { page: 53, duration: 181.2, label: "3:01 دقیقه" },
+        54: { page: 54, duration: 136.3, label: "2:16 دقیقه" },
+        55: { page: 55, duration: 159.9, label: "2:39 دقیقه" },
+        56: { page: 56, duration: 174.1, label: "2:54 دقیقه" },
+        57: { page: 57, duration: 100.3, label: "1:40 دقیقه" },
+        58: { page: 58, duration: 118.2, label: "1:58 دقیقه" },
+        59: { page: 59, duration: 163.3, label: "2:43 دقیقه" },
+        60: { page: 60, duration: 182.6, label: "3:02 دقیقه" },
+        61: { page: 61, duration: 148.3, label: "2:28 دقیقه" },
+        62: { page: 62, duration: 181.0, label: "3:01 دقیقه" },
+        63: { page: 63, duration: 162.3, label: "2:42 دقیقه" },
+        64: { page: 64, duration: 121.3, label: "2:01 دقیقه" },
+        65: { page: 65, duration: 161.9, label: "2:41 دقیقه" },
+        66: { page: 66, duration: 162.5, label: "2:42 دقیقه" },
+        67: { page: 67, duration: 129.5, label: "2:09 دقیقه" },
+        68: { page: 68, duration: 146.6, label: "2:26 دقیقه" },
+        69: { page: 69, duration: 196.3, label: "3:16 دقیقه" },
+        70: { page: 70, duration: 159.9, label: "2:39 دقیقه" },
+        71: { page: 71, duration: 216.0, label: "3:36 دقیقه" },
+        72: { page: 72, duration: 174.8, label: "2:54 دقیقه" },
+        73: { page: 73, duration: 192.9, label: "3:12 دقیقه" },
+        74: { page: 74, duration: 183.5, label: "3:03 دقیقه" },
+        75: { page: 75, duration: 182.2, label: "3:02 دقیقه" },
+        76: { page: 76, duration: 123.7, label: "2:03 دقیقه" },
+        77: { page: 77, duration: 199.0, label: "3:19 دقیقه" },
+        78: { page: 78, duration: 162.1, label: "2:42 دقیقه" },
+        79: { page: 79, duration: 113.8, label: "1:53 دقیقه" },
+        80: { page: 80, duration: 163.5, label: "2:43 دقیقه" },
+        81: { page: 81, duration: 160.8, label: "2:40 دقیقه" },
+        82: { page: 82, duration: 212.5, label: "3:32 دقیقه" },
+        83: { page: 83, duration: 163.3, label: "2:43 دقیقه" },
+        84: { page: 84, duration: 158.0, label: "2:38 دقیقه" },
+        85: { page: 85, duration: 197.4, label: "3:17 دقیقه" },
+        86: { page: 86, duration: 189.2, label: "3:09 دقیقه" },
+        87: { page: 87, duration: 188.8, label: "3:08 دقیقه" },
+        88: { page: 88, duration: 191.5, label: "3:11 دقیقه" },
+        89: { page: 89, duration: 199.4, label: "3:19 دقیقه" },
+        90: { page: 90, duration: 157.1, label: "2:37 دقیقه" },
+        91: { page: 91, duration: 42.3, label: "42 ثانیه" },
+        92: { page: 92, duration: 14.6, label: "14 ثانیه" },
+        93: { page: 93, duration: 198.2, label: "3:18 دقیقه" },
+        94: { page: 94, duration: 168.5, label: "2:48 دقیقه" },
+        95: { page: 95, duration: 198.6, label: "3:18 دقیقه" },
+        96: { page: 96, duration: 121.8, label: "2:01 دقیقه" },
+        97: { page: 97, duration: 156.6, label: "2:36 دقیقه" },
+        98: { page: 98, duration: 168.6, label: "2:48 دقیقه" },
+        99: { page: 99, duration: 171.6, label: "2:51 دقیقه" },
+        100: { page: 100, duration: 155.1, label: "2:35 دقیقه" },
+        101: { page: 101, duration: 24.2, label: "24 ثانیه" },
+        102: { page: 102, duration: 192.6, label: "3:12 دقیقه" },
+        103: { page: 103, duration: 168.5, label: "2:48 دقیقه" },
+        104: { page: 104, duration: 178.0, label: "2:58 دقیقه" },
+        105: { page: 105, duration: 173.2, label: "2:53 دقیقه" },
+        106: { page: 106, duration: 180.1, label: "3:00 دقیقه" },
+        107: { page: 107, duration: 107.4, label: "1:47 دقیقه" },
+        108: { page: 108, duration: 144.4, label: "2:24 دقیقه" },
+        109: { page: 109, duration: 156.0, label: "2:36 دقیقه" },
+        110: { page: 110, duration: 148.3, label: "2:28 دقیقه" },
+        111: { page: 111, duration: 159.6, label: "2:39 دقیقه" },
+        112: { page: 112, duration: 105.6, label: "1:45 دقیقه" },
+        113: { page: 113, duration: 140.7, label: "2:20 دقیقه" },
+        114: { page: 114, duration: 97.0, label: "1:37 دقیقه" },
+        115: { page: 115, duration: 180.0, label: "3:00 دقیقه" },
+        116: { page: 116, duration: 162.6, label: "2:42 دقیقه" },
+        117: { page: 117, duration: 159.2, label: "2:39 دقیقه" },
+        118: { page: 118, duration: 49.9, label: "49 ثانیه" },
+        119: { page: 119, duration: 26.9, label: "26 ثانیه" },
+        120: { page: 120, duration: 169.6, label: "2:49 دقیقه" },
+        121: { page: 121, duration: 86.2, label: "1:26 دقیقه" },
+        122: { page: 122, duration: 191.7, label: "3:11 دقیقه" },
+        123: { page: 123, duration: 194.0, label: "3:14 دقیقه" },
+        124: { page: 124, duration: 188.7, label: "3:08 دقیقه" },
+        125: { page: 125, duration: 148.9, label: "2:28 دقیقه" },
+        126: { page: 126, duration: 172.0, label: "2:52 دقیقه" },
+        127: { page: 127, duration: 102.7, label: "1:42 دقیقه" },
+        128: { page: 128, duration: 162.9, label: "2:42 دقیقه" },
+        129: { page: 129, duration: 99.3, label: "1:39 دقیقه" },
+        130: { page: 130, duration: 159.8, label: "2:39 دقیقه" },
+        131: { page: 131, duration: 161.2, label: "2:41 دقیقه" },
+        132: { page: 132, duration: 138.2, label: "2:18 دقیقه" },
+        133: { page: 133, duration: 181.6, label: "3:01 دقیقه" },
+        134: { page: 134, duration: 156.7, label: "2:36 دقیقه" },
+        135: { page: 135, duration: 163.5, label: "2:43 دقیقه" },
+        136: { page: 136, duration: 178.8, label: "2:58 دقیقه" },
+        137: { page: 137, duration: 130.3, label: "2:10 دقیقه" },
+        138: { page: 138, duration: 148.2, label: "2:28 دقیقه" },
+        139: { page: 139, duration: 195.2, label: "3:15 دقیقه" },
+        140: { page: 140, duration: 178.4, label: "2:58 دقیقه" },
+        141: { page: 141, duration: 156.8, label: "2:36 دقیقه" },
+        142: { page: 142, duration: 145.9, label: "2:25 دقیقه" },
+        143: { page: 143, duration: 179.3, label: "2:59 دقیقه" },
+        144: { page: 144, duration: 163.7, label: "2:43 دقیقه" },
+        145: { page: 145, duration: 174.1, label: "2:54 دقیقه" },
+        146: { page: 146, duration: 178.1, label: "2:58 دقیقه" },
+        147: { page: 147, duration: 154.9, label: "2:34 دقیقه" },
+        148: { page: 148, duration: 173.9, label: "2:53 دقیقه" },
+        149: { page: 149, duration: 126.7, label: "2:06 دقیقه" },
+        150: { page: 150, duration: 121.8, label: "2:01 دقیقه" },
+        151: { page: 151, duration: 135.2, label: "2:15 دقیقه" },
+        152: { page: 152, duration: 184.0, label: "3:04 دقیقه" },
+        153: { page: 153, duration: 26.7, label: "26 ثانیه" },
+        154: { page: 154, duration: 115.7, label: "1:55 دقیقه" },
+        155: { page: 155, duration: 138.6, label: "2:18 دقیقه" },
+        156: { page: 156, duration: 160.8, label: "2:40 دقیقه" },
+        157: { page: 157, duration: 163.2, label: "2:43 دقیقه" },
+        158: { page: 158, duration: 169.5, label: "2:49 دقیقه" },
+        159: { page: 159, duration: 138.7, label: "2:18 دقیقه" },
+        160: { page: 160, duration: 175.8, label: "2:55 دقیقه" },
+        161: { page: 161, duration: 138.8, label: "2:18 دقیقه" },
+        162: { page: 162, duration: 154.7, label: "2:34 دقیقه" },
+        163: { page: 163, duration: 175.3, label: "2:55 دقیقه" },
+        164: { page: 164, duration: 184.6, label: "3:04 دقیقه" },
+        165: { page: 165, duration: 171.2, label: "2:51 دقیقه" },
+        166: { page: 166, duration: 187.6, label: "3:07 دقیقه" },
+        167: { page: 167, duration: 113.2, label: "1:53 دقیقه" },
+        168: { page: 168, duration: 184.9, label: "3:04 دقیقه" },
+        169: { page: 169, duration: 184.7, label: "3:04 دقیقه" },
+        170: { page: 170, duration: 196.3, label: "3:16 دقیقه" },
+        171: { page: 171, duration: 134.5, label: "2:14 دقیقه" },
+        172: { page: 172, duration: 162.1, label: "2:42 دقیقه" },
+        173: { page: 173, duration: 163.0, label: "2:43 دقیقه" },
+        174: { page: 174, duration: 139.5, label: "2:19 دقیقه" },
+        175: { page: 175, duration: 152.5, label: "2:32 دقیقه" },
+        176: { page: 176, duration: 116.0, label: "1:56 دقیقه" },
+        177: { page: 177, duration: 12.8, label: "12 ثانیه" },
+        178: { page: 178, duration: 173.4, label: "2:53 دقیقه" },
+        179: { page: 179, duration: 188.6, label: "3:08 دقیقه" },
+        180: { page: 180, duration: 131.4, label: "2:11 دقیقه" },
+        181: { page: 181, duration: 137.3, label: "2:17 دقیقه" },
+        182: { page: 182, duration: 180.5, label: "3:00 دقیقه" },
+        183: { page: 183, duration: 173.2, label: "2:53 دقیقه" },
+        184: { page: 184, duration: 138.1, label: "2:18 دقیقه" },
+        185: { page: 185, duration: 217.4, label: "3:37 دقیقه" },
+        186: { page: 186, duration: 145.7, label: "2:25 دقیقه" },
+        187: { page: 187, duration: 214.8, label: "3:34 دقیقه" },
+        188: { page: 188, duration: 180.4, label: "3:00 دقیقه" },
+        189: { page: 189, duration: 130.4, label: "2:10 دقیقه" },
+        190: { page: 190, duration: 199.7, label: "3:19 دقیقه" },
+        191: { page: 191, duration: 144.4, label: "2:24 دقیقه" },
+        192: { page: 192, duration: 195.7, label: "3:15 دقیقه" },
+        193: { page: 193, duration: 176.1, label: "2:56 دقیقه" },
+        194: { page: 194, duration: 185.0, label: "3:05 دقیقه" },
+        195: { page: 195, duration: 157.5, label: "2:37 دقیقه" },
+        196: { page: 196, duration: 213.8, label: "3:33 دقیقه" },
+        197: { page: 197, duration: 180.6, label: "3:00 دقیقه" },
+        198: { page: 198, duration: 196.4, label: "3:16 دقیقه" },
+        199: { page: 199, duration: 175.1, label: "2:55 دقیقه" },
+        200: { page: 200, duration: 156.3, label: "2:36 دقیقه" },
+        201: { page: 201, duration: 203.2, label: "3:23 دقیقه" },
+        202: { page: 202, duration: 161.7, label: "2:41 دقیقه" },
+        203: { page: 203, duration: 216.1, label: "3:36 دقیقه" },
+        204: { page: 204, duration: 74.7, label: "1:14 دقیقه" },
+        205: { page: 205, duration: 194.7, label: "3:14 دقیقه" },
+        206: { page: 206, duration: 150.6, label: "2:30 دقیقه" },
+        207: { page: 207, duration: 194.8, label: "3:14 دقیقه" },
+        208: { page: 208, duration: 38.6, label: "38 ثانیه" },
+        209: { page: 209, duration: 13.2, label: "13 ثانیه" },
+        210: { page: 210, duration: 121.0, label: "2:01 دقیقه" },
+        211: { page: 211, duration: 105.1, label: "1:45 دقیقه" },
+        212: { page: 212, duration: 171.9, label: "2:51 دقیقه" },
+        213: { page: 213, duration: 102.6, label: "1:42 دقیقه" },
+        214: { page: 214, duration: 187.5, label: "3:07 دقیقه" },
+        215: { page: 215, duration: 172.0, label: "2:52 دقیقه" },
+        216: { page: 216, duration: 124.4, label: "2:04 دقیقه" },
+        217: { page: 217, duration: 120.8, label: "2:00 دقیقه" },
+        218: { page: 218, duration: 168.3, label: "2:48 دقیقه" },
+        219: { page: 219, duration: 204.7, label: "3:24 دقیقه" },
+        220: { page: 220, duration: 117.1, label: "1:57 دقیقه" },
+        221: { page: 221, duration: 132.0, label: "2:12 دقیقه" },
+        222: { page: 222, duration: 143.0, label: "2:23 دقیقه" },
+        223: { page: 223, duration: 93.3, label: "1:33 دقیقه" },
+        224: { page: 224, duration: 67.2, label: "1:07 دقیقه" },
+        225: { page: 225, duration: 134.5, label: "2:14 دقیقه" },
+        226: { page: 226, duration: 157.1, label: "2:37 دقیقه" },
+        227: { page: 227, duration: 114.8, label: "1:54 دقیقه" },
+        228: { page: 228, duration: 153.2, label: "2:33 دقیقه" },
+        229: { page: 229, duration: 165.1, label: "2:45 دقیقه" },
+        230: { page: 230, duration: 163.6, label: "2:43 دقیقه" },
+        231: { page: 231, duration: 84.6, label: "1:24 دقیقه" },
+        232: { page: 232, duration: 67.4, label: "1:07 دقیقه" },
+        233: { page: 233, duration: 146.6, label: "2:26 دقیقه" },
+        234: { page: 234, duration: 154.8, label: "2:34 دقیقه" },
+        235: { page: 235, duration: 191.6, label: "3:11 دقیقه" },
+        236: { page: 236, duration: 163.2, label: "2:43 دقیقه" },
+        237: { page: 237, duration: 163.4, label: "2:43 دقیقه" },
+        238: { page: 238, duration: 123.8, label: "2:03 دقیقه" },
+        239: { page: 239, duration: 149.0, label: "2:29 دقیقه" },
+        240: { page: 240, duration: 96.2, label: "1:36 دقیقه" },
+        241: { page: 241, duration: 25.0, label: "25 ثانیه" }
+      };
+
+      const AUDIO_AVAILABLE_PAGES = new Set(Object.keys(AUDIO_MANIFEST).map(Number));
+
+      // Attempt to load and merge dynamic manifest if available
+      try {
+        fetch('assets/audio/pages/manifest.json')
+          .then(res => res.json())
+          .then(data => {
+            Object.keys(data).forEach(pStr => {
+              const p = parseInt(pStr, 10);
+              const item = data[pStr];
+              const dur = Math.round(item.duration || 0);
+              const m = Math.floor(dur / 60);
+              const s = dur % 60;
+              const lbl = m > 0 ? `${m}:${String(s).padStart(2, '0')} دقیقه` : `${s} ثانیه`;
+              AUDIO_MANIFEST[p] = {
+                page: p,
+                duration: item.duration,
+                label: lbl,
+                title: (pagesData[p - 1]?.title) || `صفحه ${p}`
+              };
+              AUDIO_AVAILABLE_PAGES.add(p);
+            });
+            updateAllLeafAudioStates();
+            buildTocList();
+          })
+          .catch(() => {});
+      } catch (e) {}
+
+      let currentAudioPage = 1;
+      let isAudioPlaying = false;
+      let currentPlaybackRate = parseFloat(localStorage.getItem('mojeze_audio_speed') || '1.0');
+      let isSpeechFallback = false;
+      let speechUtterance = null;
+      let toastTimeout = null;
+
+      function showToast(message, duration = 4000) {
+        const toastEl = document.getElementById('readerToast');
+        const textEl = document.getElementById('readerToastText');
+        if (!toastEl || !textEl) return;
+        textEl.innerHTML = message;
+        toastEl.classList.add('active');
+        if (toastTimeout) clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          toastEl.classList.remove('active');
+        }, duration);
+      }
+
+      window.handleNoAudioClick = function(pageNum) {
+        const availableArr = Array.from(AUDIO_AVAILABLE_PAGES).sort((a,b) => a - b);
+        const pagesListStr = availableArr.join('، ');
+        showToast(`صوت صفحه ${pageNum} هنوز با هوش مصنوعی Gemini ساخته نشده است.<br><span style="font-size:0.72rem; color:var(--accent-gold); font-weight:600;">صفحات دارای صوت آماده: ${pagesListStr}</span>`, 4500);
+      };
+
+      function formatAudioTime(sec) {
+        if (!sec || isNaN(sec) || !isFinite(sec)) return '۰۰:۰۰';
+        const m = Math.floor(sec / 60);
+        const s = Math.floor(sec % 60);
+        const pad = (n) => String(n).padStart(2, '0');
+        return `${pad(m)}:${pad(s)}`;
+      }
+
+      function updateAllLeafAudioStates() {
+        document.querySelectorAll('.leaf-audio-btn').forEach(btn => {
+          const p = parseInt(btn.getAttribute('data-page-index'), 10);
+          const has = AUDIO_AVAILABLE_PAGES.has(p);
+          const info = AUDIO_MANIFEST[p];
+          btn.classList.toggle('has-audio', has);
+          btn.classList.toggle('no-audio', !has);
+          const iconSpan = document.getElementById(`leafAudioIcon-${p}`);
+          const tagSpan = document.getElementById(`leafAudioTag-${p}`);
+
+          const isCurrentPlaying = (has && currentAudioPage === p && isAudioPlaying && !bookAudio.paused);
+          btn.classList.toggle('playing', isCurrentPlaying);
+          if (has) {
+            btn.setAttribute('onclick', `playPageAudio(${p})`);
+            btn.setAttribute('title', `پخش / توقف صوت صفحه ${p} (${info?.label || ''})`);
+            if (iconSpan) {
+              iconSpan.innerHTML = isCurrentPlaying ? ICONS.pause : ICONS.play;
+            }
+            if (tagSpan) tagSpan.innerText = info?.label || '';
+          } else {
+            btn.setAttribute('onclick', `handleNoAudioClick(${p})`);
+            btn.setAttribute('title', `صوت هوش مصنوعی این صفحه هنوز تولید نشده است`);
+            if (iconSpan) iconSpan.innerHTML = ICONS.mutedAudio;
+            if (tagSpan) tagSpan.innerText = 'بدون صوت';
+          }
+        });
+      }
+
+      function updateAudioUI(playing) {
+        isAudioPlaying = playing;
+
+        // Modal Speech UI
+        const speechIcon = document.getElementById('speechIcon');
+        const speechText = document.getElementById('speechText');
+        if (speechIcon) speechIcon.innerHTML = playing ? ICONS.pause : ICONS.speaker;
+        if (speechText) speechText.innerText = playing ? 'توقف خوانش' : 'پخش صدای راوی';
+
+        // Modal Transport Play/Pause
+        const modalPlayIcon = document.getElementById('modalPlayIcon');
+        const modalPlayText = document.getElementById('modalPlayText');
+        if (modalPlayIcon) modalPlayIcon.innerHTML = playing ? ICONS.pause : ICONS.play;
+        if (modalPlayText) modalPlayText.innerText = playing ? 'توقف موقت خوانش' : 'پخش صوت این صفحه';
+
+        // Studio Audio Ducking: automatically lower ambient music while narrator speaks
+        if (audioZen && audioZen.isPlaying) {
+          const userVol = (parseInt(document.getElementById('ambientVolumeSlider')?.value || '40', 10) / 100);
+          if (playing) {
+            audioZen.setVolume(userVol * 0.35);
+          } else {
+            audioZen.setVolume(userVol);
+          }
+        }
+
+        const nowPlayingEl = document.getElementById('audiobookNowPlaying');
+        const badgeEl = document.getElementById('audioPageNumberBadge');
+        if (badgeEl) badgeEl.innerText = `صفحه ${currentAudioPage}`;
+        if (nowPlayingEl) {
+          if (playing) {
+            nowPlayingEl.innerText = isSpeechFallback
+              ? `در حال خوانش صوتی (صفحه ${currentAudioPage})`
+              : `در حال خوانش با صدای Bodi (صفحه ${currentAudioPage})`;
+          } else {
+            nowPlayingEl.innerText = `خوانش با صدای Bodi (Gemini AI)`;
+          }
+        }
+
+        // Floating Dock UI
+        const dock = document.getElementById('floatingAudioDock');
+        const dockPlayIcon = document.getElementById('dockPlayIcon');
+        const dockTitleText = document.getElementById('dockTitleText');
+        const dockSubtitleText = document.getElementById('dockSubtitleText');
+        const dockPageBadge = document.getElementById('dockPageBadge');
+
+        const pData = pagesData[currentAudioPage - 1];
+        const pageTitle = pData?.title ? `: ${pData.title}` : (pData?.chapter ? `: ${pData.chapter}` : '');
+
+        if (dock) {
+          dock.classList.toggle('playing', playing);
+          if (playing) {
+            dock.classList.add('active');
+            document.body.classList.add('audio-dock-active');
+          }
+        }
+        if (dockPlayIcon) dockPlayIcon.innerHTML = playing ? ICONS.pause : ICONS.play;
+        if (dockTitleText) dockTitleText.innerText = `معجزه‌گر خاموش • صفحه ${currentAudioPage}${pageTitle}`;
+        if (dockSubtitleText) {
+          if (playing) {
+            dockSubtitleText.innerText = isSpeechFallback
+              ? 'خوانش گفتار مرورگر (صفحه بدون فایل صوتی اختصاصی)'
+              : 'خوانش اختصاصی با هوش مصنوعی Gemini 3.8 Flash • صدای Bodi';
+          } else {
+            dockSubtitleText.innerText = 'متوقف شده • برای ادامه پخش کلیک کنید';
+          }
+        }
+        if (dockPageBadge) dockPageBadge.innerText = `صفحه ${currentAudioPage}`;
+
+        // Reset all leaf audio buttons to Play icon (▶)
+        document.querySelectorAll('.leaf-audio-btn.has-audio').forEach(btn => {
+          btn.classList.remove('playing');
+          const p = btn.getAttribute('data-page-index');
+          const iconSpan = document.getElementById(`leafAudioIcon-${p}`);
+          if (iconSpan) iconSpan.innerHTML = ICONS.play;
+        });
+
+        // Reset all active leaf borders
+        document.querySelectorAll('.scroll-page-leaf').forEach(leaf => {
+          leaf.classList.remove('audio-active-leaf');
+        });
+
+        // If playing, switch active page button to Pause/Stop icon (⏸)
+        if (playing) {
+          const currentBtn = document.getElementById(`leafAudioBtn-${currentAudioPage}`);
+          if (currentBtn) {
+            currentBtn.classList.add('playing');
+            const iconSpan = document.getElementById(`leafAudioIcon-${currentAudioPage}`);
+            if (iconSpan) iconSpan.innerHTML = ICONS.pause;
+          }
+          const currentLeaf = document.getElementById(`page-leaf-${currentAudioPage}`);
+          if (currentLeaf) {
+            currentLeaf.classList.add('audio-active-leaf');
+          }
+        }
+      }
+
+      function setAudioSpeed(newSpeed) {
+        currentPlaybackRate = parseFloat(newSpeed) || 1.0;
+        localStorage.setItem('mojeze_audio_speed', currentPlaybackRate);
+        bookAudio.playbackRate = currentPlaybackRate;
+        bookAudio.preservesPitch = true;
+
+        if (isSpeechFallback && speechUtterance) {
+          fallbackToSpeechSynthesis(currentAudioPage);
+        }
+
+        document.querySelectorAll('.speed-chip').forEach(chip => {
+          const s = parseFloat(chip.getAttribute('data-speed'));
+          chip.classList.toggle('active', Math.abs(s - currentPlaybackRate) < 0.05);
+        });
+      }
+
+      function stopAudioNarration() {
+        if (bookAudio) {
+          bookAudio.pause();
+        }
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+        }
+        isSpeechFallback = false;
+        updateAudioUI(false);
+      }
+
+      function fallbackToSpeechSynthesis(pageNum) {
+        if (!('speechSynthesis' in window)) {
+          alert('فایل صوتی این صفحه هنوز آماده نشده و مرورگر شما نیز از گفتار صوتی پشتیبانی نمی‌کند.');
+          stopAudioNarration();
+          return;
+        }
+
+        const pageData = pagesData[pageNum - 1];
+        if (!pageData) return;
+
+        isSpeechFallback = true;
+        window.speechSynthesis.cancel();
+
+        const textToRead = [
+          pageData.title || '',
+          pageData.subtitle || '',
+          ...(pageData.paragraphs || []),
+          pageData.callout || ''
+        ].join(' . ').replace(/<[^>]*>/g, '');
+
+        speechUtterance = new SpeechSynthesisUtterance(textToRead);
+        speechUtterance.lang = 'fa-IR';
+        speechUtterance.rate = currentPlaybackRate;
+
+        speechUtterance.onstart = () => {
+          updateAudioUI(true);
+        };
+
+        speechUtterance.onend = () => {
+          handleAudioEnded();
+        };
+
+        speechUtterance.onerror = () => {
+          stopAudioNarration();
+        };
+
+        window.speechSynthesis.speak(speechUtterance);
+      }
+
+      function loadAndPlayAudio(pageNum, audioPath) {
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+        }
+        isSpeechFallback = false;
+        currentAudioPage = pageNum;
+
+        const badgeEl = document.getElementById('audioPageNumberBadge');
+        if (badgeEl) badgeEl.innerText = `صفحه ${pageNum}`;
+        const nowPlayingEl = document.getElementById('audiobookNowPlaying');
+        if (nowPlayingEl) nowPlayingEl.innerText = `در حال بارگذاری صوت صفحه ${pageNum}...`;
+
+        // Reset progress bars
+        const fillEl = document.getElementById('audioProgressFill');
+        const dockFillEl = document.getElementById('dockProgressFill');
+        if (fillEl) fillEl.style.width = '0%';
+        if (dockFillEl) dockFillEl.style.width = '0%';
+        const timeCur = document.getElementById('audioCurrentTime');
+        const dockTimeCur = document.getElementById('dockCurrentTime');
+        if (timeCur) timeCur.innerText = '۰۰:۰۰';
+        if (dockTimeCur) dockTimeCur.innerText = '۰۰:۰۰';
+
+        // Show floating dock immediately
+        const dock = document.getElementById('floatingAudioDock');
+        if (dock) {
+          dock.classList.add('active');
+          document.body.classList.add('audio-dock-active');
+        }
+
+        bookAudio.src = audioPath;
+        bookAudio.playbackRate = currentPlaybackRate;
+        bookAudio.preservesPitch = true;
+
+        bookAudio.play().then(() => {
+          updateAudioUI(true);
+        }).catch(err => {
+          console.info(`Audio file ${audioPath} not found, falling back to speech synthesis:`, err);
+          fallbackToSpeechSynthesis(pageNum);
+        });
+      }
+
+      function playPageAudio(pageNum) {
+        pageNum = parseInt(pageNum, 10) || currentPage;
+        const padNum = String(pageNum).padStart(3, '0');
+        const targetSrc = `assets/audio/pages/page-${padNum}.mp3`;
+
+        // If this page's audio is already loaded: toggle play / pause seamlessly
+        if (currentAudioPage === pageNum && bookAudio.src && bookAudio.src.includes(`page-${padNum}.mp3`)) {
+          if (!bookAudio.paused && !bookAudio.ended) {
+            bookAudio.pause();
+          } else {
+            bookAudio.play().catch(err => {
+              console.warn('Resume error, reloading page audio:', err);
+              loadAndPlayAudio(pageNum, targetSrc);
+            });
+          }
+          return;
+        }
+
+        // If speech fallback was active on this page, toggle it
+        if (isSpeechFallback && currentAudioPage === pageNum) {
+          if ('speechSynthesis' in window && window.speechSynthesis.speaking) {
+            window.speechSynthesis.cancel();
+            updateAudioUI(false);
+          } else {
+            fallbackToSpeechSynthesis(pageNum);
+          }
+          return;
+        }
+
+        // Otherwise load and play the newly requested page
+        loadAndPlayAudio(pageNum, targetSrc);
+      }
+
+      function toggleAudioNarration() {
+        if (isSpeechFallback) {
+          if ('speechSynthesis' in window && window.speechSynthesis.speaking) {
+            window.speechSynthesis.cancel();
+            updateAudioUI(false);
+          } else {
+            fallbackToSpeechSynthesis(currentAudioPage || currentPage);
+          }
+          return;
+        }
+
+        if (!bookAudio.paused && !bookAudio.ended && isAudioPlaying) {
+          bookAudio.pause();
+        } else {
+          if (bookAudio.src) {
+            bookAudio.play().catch(() => playPageAudio(currentAudioPage || currentPage));
+          } else {
+            playPageAudio(currentAudioPage || currentPage);
+          }
+        }
+      }
+
+      function handleAudioEnded() {
+        updateAudioUI(false);
+        const fillEl = document.getElementById('audioProgressFill');
+        const dockFillEl = document.getElementById('dockProgressFill');
+        if (fillEl) fillEl.style.width = '100%';
+        if (dockFillEl) dockFillEl.style.width = '100%';
+
+        const autoAdvanceEl = document.getElementById('autoAdvanceCheckbox');
+        const shouldAutoAdvance = autoAdvanceEl ? autoAdvanceEl.checked : true;
+
+        if (shouldAutoAdvance) {
+          const sorted = Array.from(AUDIO_AVAILABLE_PAGES).sort((a,b) => a - b);
+          const next = sorted.find(p => p > currentAudioPage);
+          if (next) {
+            scrollToPage(next);
+            setTimeout(() => {
+              playPageAudio(next);
+            }, 600);
+          }
+        }
+      }
+
+      // Audio Event Listeners (Single Source of Truth)
+      bookAudio.addEventListener('play', () => {
+        updateAudioUI(true);
+      });
+
+      bookAudio.addEventListener('pause', () => {
+        updateAudioUI(false);
+      });
+      bookAudio.addEventListener('timeupdate', () => {
+        if (!bookAudio.duration || !isFinite(bookAudio.duration)) return;
+        const pct = (bookAudio.currentTime / bookAudio.duration) * 100;
+        
+        const fillEl = document.getElementById('audioProgressFill');
+        const dockFillEl = document.getElementById('dockProgressFill');
+        if (fillEl) fillEl.style.width = `${pct}%`;
+        if (dockFillEl) dockFillEl.style.width = `${pct}%`;
+
+        const curTimeStr = formatAudioTime(bookAudio.currentTime);
+        const totTimeStr = formatAudioTime(bookAudio.duration);
+
+        const curTimeEl = document.getElementById('audioCurrentTime');
+        const totTimeEl = document.getElementById('audioTotalDuration');
+        const dockCurEl = document.getElementById('dockCurrentTime');
+        const dockTotEl = document.getElementById('dockTotalDuration');
+
+        if (curTimeEl) curTimeEl.innerText = curTimeStr;
+        if (totTimeEl) totTimeEl.innerText = totTimeStr;
+        if (dockCurEl) dockCurEl.innerText = curTimeStr;
+        if (dockTotEl) dockTotEl.innerText = totTimeStr;
+      });
+
+      bookAudio.addEventListener('loadedmetadata', () => {
+        const totTimeStr = formatAudioTime(bookAudio.duration);
+        const totTimeEl = document.getElementById('audioTotalDuration');
+        const dockTotEl = document.getElementById('dockTotalDuration');
+        if (totTimeEl && bookAudio.duration) totTimeEl.innerText = totTimeStr;
+        if (dockTotEl && bookAudio.duration) dockTotEl.innerText = totTimeStr;
+      });
+
+      bookAudio.addEventListener('ended', handleAudioEnded);
+
+      bookAudio.addEventListener('error', (e) => {
+        if (bookAudio.src && !isSpeechFallback) {
+          console.warn('Audio element error, falling back to speech synthesis for page', currentAudioPage);
+          fallbackToSpeechSynthesis(currentAudioPage);
+        }
+      });
+
+      // Expose to window for inline onclick handlers
+      window.playPageAudio = playPageAudio;
+      window.stopAudioNarration = stopAudioNarration;
+      window.toggleAudioNarration = toggleAudioNarration;
+      window.setAudioSpeed = setAudioSpeed;
+
+      // 4. DOM Elements Cache
+      const body = document.body;
+      const themePills = document.querySelectorAll('.theme-pill-btn');
+      const headerProgressFill = document.getElementById('headerProgressFill');
+      const headerProgressText = document.getElementById('headerProgressText');
+      const headerChapterIndicator = document.getElementById('headerChapterIndicator');
+      const bookScrollContainer = document.getElementById('bookScrollContainer');
+      const statusCurrentChapter = document.getElementById('statusCurrentChapter');
+      const statusPageCounter = document.getElementById('statusPageCounter');
+      const statusBookmarksCount = document.getElementById('statusBookmarksCount');
+      const statusCurrentWidthLabel = document.getElementById('statusCurrentWidthLabel');
+
+      const widthBtns = document.querySelectorAll('.subbar-center .width-btn');
+      const btnFontDecr = document.getElementById('btnFontDecr');
+      const btnFontIncr = document.getElementById('btnFontIncr');
+      const fontSizeBadge = document.getElementById('fontSizeBadge');
+
+      const btnScrollMode = document.getElementById('btnScrollMode');
+      const btnPaginatedMode = document.getElementById('btnPaginatedMode');
+
+      // Modals and Drawers
+      const drawerBackdrop = document.getElementById('drawerBackdrop');
+      const tocDrawer = document.getElementById('tocDrawer');
+      const openTocDrawerBtn = document.getElementById('openTocDrawerBtn');
+      const closeTocDrawerBtn = document.getElementById('closeTocDrawerBtn');
+      const tocListContainer = document.getElementById('tocListContainer');
+      const savedBookmarksList = document.getElementById('savedBookmarksList');
+      const clearAllBookmarksBtn = document.getElementById('clearAllBookmarksBtn');
+
+      const oracleDrawer = document.getElementById('oracleDrawer');
+      const openOracleDrawerBtn = document.getElementById('openOracleDrawerBtn');
+      const closeOracleDrawerBtn = document.getElementById('closeOracleDrawerBtn');
+      const oraclePageEssence = document.getElementById('oraclePageEssence');
+      const oracleVibeScore = document.getElementById('oracleVibeScore');
+      const triggerRandomOracleBtn = document.getElementById('triggerRandomOracleBtn');
+
+      const zenAudioModal = document.getElementById('zenAudioModal');
+      const openAudioStudioBtn = document.getElementById('openAudioStudioBtn');
+      const closeAudioModalBtn = document.getElementById('closeAudioModalBtn');
+      const headerAmbientDot = document.getElementById('headerAmbientDot');
+      const toggleAmbientPlayBtn = document.getElementById('toggleAmbientPlayBtn');
+      const ambientPlayIcon = document.getElementById('ambientPlayIcon');
+      const ambientPlayText = document.getElementById('ambientPlayText');
+      const toggleSpeechBtn = document.getElementById('toggleSpeechBtn');
+      const ambientVolumeSlider = document.getElementById('ambientVolumeSlider');
+      const ambientVolumeVal = document.getElementById('ambientVolumeVal');
+      const speechRateSlider = document.getElementById('speechRateSlider');
+      const speechRateVal = document.getElementById('speechRateVal');
+      const soundTypeChips = document.querySelectorAll('.sound-type-chip');
+      const quickAudioToggleBtn = document.getElementById('quickAudioToggleBtn');
+      const quickAudioIcon = document.getElementById('quickAudioIcon');
+      const quickAudioStatus = document.getElementById('quickAudioStatus');
+
+      const searchModal = document.getElementById('searchModal');
+      const openSearchModalBtn = document.getElementById('openSearchModalBtn');
+      const closeSearchModalBtn = document.getElementById('closeSearchModalBtn');
+      const liveSearchInput = document.getElementById('liveSearchInput');
+      const searchResultsArea = document.getElementById('searchResultsArea');
+
+      // Mobile Tools & Sheet Elements
+      const mobileToolsFabBtn = document.getElementById('mobileToolsFabBtn');
+      const mobileFabIcon = document.getElementById('mobileFabIcon');
+      const mobileToolsSheet = document.getElementById('mobileToolsSheet');
+      const closeMobileSheetBtn = document.getElementById('closeMobileSheetBtn');
+      const mSheetPageBadge = document.getElementById('mSheetPageBadge');
+      const mTocTrigger = document.getElementById('mTocTrigger');
+      const mSearchTrigger = document.getElementById('mSearchTrigger');
+      const mBookmarkTrigger = document.getElementById('mBookmarkTrigger');
+      const mBtnFontDecr = document.getElementById('mBtnFontDecr');
+      const mBtnFontIncr = document.getElementById('mBtnFontIncr');
+      const mFontSizeBadge = document.getElementById('mFontSizeBadge');
+      const mPageSlider = document.getElementById('mPageSlider');
+      const mPageIndicatorLabel = document.getElementById('mPageIndicatorLabel');
+      const mPrevPageBtn = document.getElementById('mPrevPageBtn');
+      const mNextPageBtn = document.getElementById('mNextPageBtn');
+      const mZenAudioTrigger = document.getElementById('mZenAudioTrigger');
+      const mNarrationTrigger = document.getElementById('mNarrationTrigger');
+      const mOracleTrigger = document.getElementById('mOracleTrigger');
+
+      // 5. Theme Application
+      function applyTheme(themeName) {
+        currentTheme = themeName;
+        body.setAttribute('data-theme', themeName);
+        localStorage.setItem('mojeze_reader_theme', themeName);
+        themePills.forEach(pill => {
+          pill.classList.toggle('active', pill.getAttribute('data-theme-val') === themeName);
+        });
+        document.querySelectorAll('#mThemeButtons .m-theme-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.getAttribute('data-theme') === themeName);
+        });
+      }
+
+      themePills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          applyTheme(pill.getAttribute('data-theme-val'));
+        });
+      });
+
+      // 6. Direct Width Controller Logic (تنظیم عرض صفحه)
+      function applyWidth(widthVal) {
+        currentWidth = widthVal;
+        document.documentElement.style.setProperty('--book-content-width', widthVal);
+        localStorage.setItem('mojeze_reader_width', widthVal);
+        
+        widthBtns.forEach(btn => {
+          btn.classList.toggle('active', btn.getAttribute('data-width') === widthVal);
+        });
+
+        if (statusCurrentWidthLabel) {
+          const labelMap = { '680px': 'فشرده (۶۸۰px)', '840px': 'متناسب (۸۴۰px)', '1040px': 'عریض (۱۰۴۰px)', '1220px': 'حداکثر (۱۲۲۰px)' };
+          statusCurrentWidthLabel.innerText = 'عرض: ' + (labelMap[widthVal] || widthVal);
+        }
+      }
+
+      widthBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          applyWidth(btn.getAttribute('data-width'));
+        });
+      });
+
+      // 7.0 Font Family Switcher (Peyda / IranSans)
+      let currentFontFamily = localStorage.getItem('mojeze_reader_font') || 'PeydaWebFaNum';
+      function setFontFamily(font) {
+        currentFontFamily = font;
+        const isIransans = font === 'IRANSans';
+        const fontCss = isIransans 
+          ? "'IRANSans', system-ui, -apple-system, sans-serif" 
+          : "'PeydaWebFaNum', 'IRANSans', system-ui, -apple-system, sans-serif";
+        
+        document.documentElement.style.setProperty('--font-reading-family', fontCss);
+        document.documentElement.style.setProperty('--font-family-main', fontCss);
+        if (document.body) {
+          document.body.style.setProperty('font-family', fontCss, 'important');
+        }
+        
+        if (isIransans) {
+          document.documentElement.classList.remove('font-peyda');
+          document.documentElement.classList.add('font-iransans');
+          if (document.body) {
+            document.body.classList.remove('font-peyda');
+            document.body.classList.add('font-iransans');
+          }
+        } else {
+          document.documentElement.classList.remove('font-iransans');
+          document.documentElement.classList.add('font-peyda');
+          if (document.body) {
+            document.body.classList.remove('font-iransans');
+            document.body.classList.add('font-peyda');
+          }
+        }
+
+        localStorage.setItem('mojeze_reader_font', font);
+
+        const badge = document.getElementById('fontFamilyBadgeText');
+        if (badge) badge.innerText = isIransans ? 'فونت: ایران‌سنس' : 'فونت: پیدا (Peyda)';
+
+        const mPeyda = document.getElementById('mBtnFontPeyda');
+        const mIransans = document.getElementById('mBtnFontIransans');
+        if (mPeyda) mPeyda.style.borderColor = !isIransans ? 'var(--accent-teal)' : 'var(--border-color)';
+        if (mIransans) mIransans.style.borderColor = isIransans ? 'var(--accent-teal)' : 'var(--border-color)';
+      }
+      setFontFamily(currentFontFamily);
+
+      document.getElementById('btnFontFamilyToggle')?.addEventListener('click', () => {
+        setFontFamily(currentFontFamily === 'PeydaWebFaNum' ? 'IRANSans' : 'PeydaWebFaNum');
+      });
+      document.getElementById('mBtnFontPeyda')?.addEventListener('click', () => setFontFamily('PeydaWebFaNum'));
+      document.getElementById('mBtnFontIransans')?.addEventListener('click', () => setFontFamily('IRANSans'));
+
+      // 7. Direct Font Sizer Logic (کنترل مستقیم اندازه قلم)
+      function setFontSize(newSize) {
+        currentFontSize = Math.min(26, Math.max(14, newSize));
+        document.documentElement.style.setProperty('--font-reading-size', currentFontSize + 'px');
+        localStorage.setItem('mojeze_reader_size', currentFontSize);
+        if (fontSizeBadge) fontSizeBadge.innerText = currentFontSize + 'px';
+        if (mFontSizeBadge) mFontSizeBadge.innerText = currentFontSize + 'px';
+      }
+
+      btnFontDecr?.addEventListener('click', () => setFontSize(currentFontSize - 1));
+      btnFontIncr?.addEventListener('click', () => setFontSize(currentFontSize + 1));
+      mBtnFontDecr?.addEventListener('click', () => setFontSize(currentFontSize - 1));
+      mBtnFontIncr?.addEventListener('click', () => setFontSize(currentFontSize + 1));
+
+      // 8. Bookmark Per-Page System
+      function toggleBookmark(pageIdx) {
+        const idx = bookmarks.indexOf(pageIdx);
+        if (idx > -1) {
+          bookmarks.splice(idx, 1);
+        } else {
+          bookmarks.push(pageIdx);
+          bookmarks.sort((a, b) => a - b);
+        }
+        localStorage.setItem('mojeze_reader_bookmarks', JSON.stringify(bookmarks));
+        updateBookmarkUI();
+      }
+
+      function updateBookmarkUI() {
+        // Update all leaf tabs
+        document.querySelectorAll('.leaf-bookmark-tab').forEach(tab => {
+          const p = parseInt(tab.getAttribute('data-page-index'), 10);
+          const isB = bookmarks.includes(p);
+          tab.classList.toggle('bookmarked', isB);
+          tab.innerHTML = isB ? `${ICONS.bookmarkFill}<span>نشانک‌شده</span>` : `${ICONS.bookmarkOutline}<span>نشانک</span>`;
+        });
+
+        // Update status count
+        if (statusBookmarksCount) statusBookmarksCount.innerText = `نشانک‌ها: ${bookmarks.length}`;
+
+        // Update drawer bookmarks list
+        if (savedBookmarksList) {
+          if (bookmarks.length === 0) {
+            savedBookmarksList.innerHTML = `<span style="font-size: 0.72rem; color: var(--ink-muted);">هنوز صفحه‌ای نشانک‌گذاری نشده است.</span>`;
+          } else {
+            savedBookmarksList.innerHTML = bookmarks.map(pNum => {
+              const p = pagesData[pNum - 1];
+              const title = p?.title || p?.chapter || `صفحه ${pNum}`;
+              return `
+                <div style="display: flex; align-items: center; justify-content: space-between; padding: 0.35rem 0.5rem; background: var(--sub-surface); border-radius: 0.4rem; font-size: 0.72rem;">
+                  <span style="cursor: pointer; font-weight: 600; color: var(--ink-primary); display: flex; align-items: center; gap: 0.35rem;" onclick="scrollToPage(${pNum})">
+                    ${ICONS.bookmarkFill}
+                    <span>صفحه ${pNum}: ${title}</span>
+                  </span>
+                  <button style="background: none; border: none; color: var(--accent-gold); cursor: pointer; display: flex; align-items: center;" onclick="event.stopPropagation(); removeBookmark(${pNum})" aria-label="حذف نشانک">
+                    <svg class="premium-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                  </button>
+                </div>
+              `;
+            }).join('');
+          }
+        }
+      }
+
+      window.removeBookmark = function(pNum) {
+        toggleBookmark(pNum);
+      };
+
+      clearAllBookmarksBtn?.addEventListener('click', () => {
+        bookmarks = [];
+        localStorage.setItem('mojeze_reader_bookmarks', '[]');
+        updateBookmarkUI();
+      });
+
+      // 9. Continuous Scroll Leaves Builder
+      function renderScrollPages() {
+        if (!bookScrollContainer) return;
+
+        bookScrollContainer.innerHTML = pagesData.map(pData => {
+          const pNum = pData.pageIndex;
+          const isBookmarked = bookmarks.includes(pNum);
+
+          let paragraphsHtml = '';
+          const pageParas = (pData.paragraphs && pData.paragraphs.length > 0)
+            ? pData.paragraphs
+            : (pData.content ? pData.content.split(/\n\s*\n/).filter(Boolean) : []);
+
+          if (pData.type === 'toc') {
+            paragraphsHtml = pageParas.map(p => {
+              const parts = p.split(/\s*\.{2,}\s*/);
+              if (parts.length === 2) {
+                return `
+                  <div class="toc-dotted-row">
+                    <span class="toc-dotted-title">${parts[0]}</span>
+                    <span class="toc-dotted-leader"></span>
+                    <span class="toc-dotted-num">${parts[1]}</span>
+                  </div>
+                `;
+              }
+              return `<p>${p}</p>`;
+            }).join('');
+          } else {
+            paragraphsHtml = pageParas.map(p => `<p>${p}</p>`).join('');
+          }
+
+          const calloutHtml = pData.callout ? `
+            <div class="book-callout-quote">
+              ${pData.callout}
+            </div>
+          ` : '';
+
+          const marginBadge = pData.sectionBadge ? `<span class="page-chapter-badge">${pData.sectionBadge}</span>` : '';
+          const titleHtml = pData.title ? `<h2 class="page-chapter-title">${pData.title}</h2>` : '';
+          const subtitleHtml = pData.subtitle ? `<div class="page-chapter-subtitle" style="display:inline-block; margin-top:0.45rem; padding:0.25rem 0.85rem; background:var(--sub-surface); border:1px solid var(--border-soft); border-radius:999px; font-size:0.85rem; color:var(--ink-secondary); font-weight:600;">${pData.subtitle}</div>` : '';
+          const lineHtml = (pData.sectionBadge || pData.title || pData.subtitle) ? `<div class="page-motif-line"></div>` : '';
+
+          const footnoteHtml = pData.marginQuote ? `
+            <div style="display: flex; align-items: flex-start; gap: 0.4rem; line-height: 1.6; font-size: 0.75rem;">
+              <svg class="premium-icon" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" stroke="none" style="color: var(--accent-teal); margin-top: 3px;"><path d="m12 2 2.4 7.4h7.6l-6.2 4.5 2.4 7.4-6.2-4.5-6.2 4.5 2.4-7.4-6.2-4.5h7.6z"/></svg>
+              <span>${pData.marginQuote}</span>
+            </div>
+          ` : '';
+
+          const printedNumText = pData.bookPageNum ? `— صفحه چاپی ${pData.bookPageNum} —` : `— نسخه دیجیتال —`;
+
+          const hasAudio = AUDIO_AVAILABLE_PAGES.has(pNum);
+          const audioInfo = AUDIO_MANIFEST[pNum];
+          const isCurrentActivePlaying = (hasAudio && currentAudioPage === pNum && isAudioPlaying && !bookAudio.paused);
+          const audioBtnHtml = hasAudio ? `
+            <button class="leaf-audio-btn has-audio ${isCurrentActivePlaying ? 'playing' : ''}" id="leafAudioBtn-${pNum}" data-page-index="${pNum}" onclick="playPageAudio(${pNum})" title="پخش / توقف صوت صفحه ${pNum} (${audioInfo?.label || ''})" aria-label="پخش صوت صفحه ${pNum}">
+              <span class="leaf-audio-play-icon" id="leafAudioIcon-${pNum}">${isCurrentActivePlaying ? ICONS.pause : ICONS.play}</span>
+              <span class="leaf-audio-duration-tag" id="leafAudioTag-${pNum}">${audioInfo?.label || ''}</span>
+            </button>
+          ` : `
+            <button class="leaf-audio-btn no-audio" id="leafAudioBtn-${pNum}" data-page-index="${pNum}" onclick="handleNoAudioClick(${pNum})" title="صوت هوش مصنوعی این صفحه هنوز آماده نشده است" aria-label="فاقد صوت صفحه ${pNum}">
+              <span class="leaf-audio-play-icon" id="leafAudioIcon-${pNum}">${ICONS.mutedAudio}</span>
+              <span class="leaf-audio-duration-tag" id="leafAudioTag-${pNum}">بدون صوت</span>
+            </button>
+          `;
+
+          return `
+            <article class="scroll-page-leaf" id="page-leaf-${pNum}" data-page="${pNum}" data-chapter="${pData.chapter || 'معجزه‌گر خاموش'}">
+              <!-- Leaf Top Meta Row -->
+              <div class="leaf-top-meta-row">
+                <div class="leaf-chapter-tag" style="display: flex; align-items: center; gap: 0.35rem;">
+                  ${ICONS.book}
+                  <span>${pData.chapter || 'معجزه‌گر خاموش'}</span>
+                  <span style="color: var(--ink-muted); font-weight: normal;">• صفحه ${pNum}</span>
+                </div>
+
+                <div class="leaf-meta-actions">
+                  <!-- Audio Playback Button for this leaf -->
+                  ${audioBtnHtml}
+
+                  <!-- Per-Page Bookmark Ribbon Tab -->
+                  <button class="leaf-bookmark-tab ${isBookmarked ? 'bookmarked' : ''}" data-page-index="${pNum}" onclick="handleLeafBookmarkClick(${pNum})">
+                    ${isBookmarked ? ICONS.bookmarkFill : ICONS.bookmarkOutline}
+                    <span>${isBookmarked ? 'نشانک‌شده' : 'نشانک'}</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Chapter Motif -->
+              <div class="page-chapter-motif">
+                ${marginBadge}
+                ${titleHtml}
+                ${subtitleHtml}
+                ${lineHtml}
+              </div>
+
+              <!-- Paragraphs -->
+              <div class="book-page-content">
+                ${paragraphsHtml}
+                ${calloutHtml}
+              </div>
+
+              <!-- Leaf Bottom Row -->
+              <div class="leaf-bottom-row">
+                ${footnoteHtml}
+                <div class="leaf-printed-number">${printedNumText}</div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        setupIntersectionObserver();
+        updateBookmarkUI();
+      }
+
+      window.handleLeafBookmarkClick = function(pNum) {
+        toggleBookmark(pNum);
+      };
+
+      window.scrollToPage = function(pageNumber) {
+        const target = document.getElementById(`page-leaf-${pageNumber}`);
+        if (target) {
+          audioZen.playPageTurn();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          currentPage = pageNumber;
+          updateMetaHeaders(pageNumber);
+          closeAllDrawers();
+        }
+      };
+
+      // 10. Scroll Observer: Automatically update headers & progress as user scrolls!
+      function setupIntersectionObserver() {
+        const leaves = document.querySelectorAll('.scroll-page-leaf');
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const pNum = parseInt(entry.target.getAttribute('data-page'), 10);
+              currentPage = pNum;
+              updateMetaHeaders(pNum);
+            }
+          });
+        }, {
+          rootMargin: '-20% 0px -60% 0px'
+        });
+
+        leaves.forEach(leaf => observer.observe(leaf));
+      }
+
+      function updateMetaHeaders(pNum) {
+        const pData = pagesData[pNum - 1];
+        const chapter = pData?.chapter || 'معجزه‌گر خاموش';
+        
+        if (headerChapterIndicator) headerChapterIndicator.innerText = `${chapter} • صفحه ${pNum}`;
+        if (statusCurrentChapter) statusCurrentChapter.innerText = chapter;
+        if (statusPageCounter) statusPageCounter.innerText = `صفحه ${pNum} از ${TOTAL_PAGES}`;
+
+        const pct = Math.round((pNum / TOTAL_PAGES) * 100);
+        if (headerProgressFill) headerProgressFill.style.width = pct + '%';
+        if (headerProgressText) headerProgressText.innerText = `صفحه ${pNum} از ${TOTAL_PAGES} (${pct}٪)`;
+
+        if (mPageSlider) mPageSlider.value = pNum;
+        if (mPageIndicatorLabel) mPageIndicatorLabel.innerText = `صفحه ${pNum}`;
+        if (mSheetPageBadge) mSheetPageBadge.innerText = `صفحه ${pNum} از ${TOTAL_PAGES}`;
+
+        localStorage.setItem('mojeze_reader_page', pNum);
+
+        // Update Oracle Drawer (Essence & Vibe)
+        if (pData) {
+          if (pNum < 8) {
+            if (oraclePageEssence) {
+              oraclePageEssence.innerHTML = `«معجزه‌گر خاموش؛ راهنمای رهایی از قید باورهای شرطی‌شده و اوج گرفتن در آسمان آگاهی ناب.»`;
+            }
+          } else {
+            const callout = pData.callout || (pData.paragraphs && pData.paragraphs[0]) || 'در خاموشی معجزه رخ می‌دهد...';
+            if (oraclePageEssence) {
+              oraclePageEssence.innerHTML = `«${callout.replace(/<[^>]*>/g, '').trim()}»`;
+            }
+          }
+
+          // Dynamic Vibe Spectrum
+          const vibeScore = document.getElementById('oracleVibeScore');
+          const vibeBar1 = document.getElementById('vibeBar1');
+          const vibeBar2 = document.getElementById('vibeBar2');
+          const vibeBar3 = document.getElementById('vibeBar3');
+          const vibeLabels = document.getElementById('vibeLabels');
+
+          if (vibeScore) {
+            if (chapter.includes('سکوت') || chapter.includes('مراقبه')) {
+              vibeScore.innerText = 'سکوت و تسلیم ۹۶٪';
+              if (vibeBar1) vibeBar1.style.width = '70%';
+              if (vibeBar2) vibeBar2.style.width = '20%';
+              if (vibeBar3) vibeBar3.style.width = '10%';
+              if (vibeLabels) vibeLabels.innerHTML = '<span>سکوت ۷۰٪</span><span>حضور ۲۰٪</span><span>آرامش ۱۰٪</span>';
+            } else if (chapter.includes('پرواز')) {
+              vibeScore.innerText = 'رهایی و شجاعت ۹۴٪';
+              if (vibeBar1) vibeBar1.style.width = '60%';
+              if (vibeBar2) vibeBar2.style.width = '30%';
+              if (vibeBar3) vibeBar3.style.width = '10%';
+              if (vibeLabels) vibeLabels.innerHTML = '<span>رهایی ۶۰٪</span><span>شجاعت ۳۰٪</span><span>آگاهی ۱۰٪</span>';
+            } else if (chapter.includes('روابط') || chapter.includes('عشق')) {
+              vibeScore.innerText = 'عشق و پذیرش ۹۵٪';
+              if (vibeBar1) vibeBar1.style.width = '55%';
+              if (vibeBar2) vibeBar2.style.width = '30%';
+              if (vibeBar3) vibeBar3.style.width = '15%';
+              if (vibeLabels) vibeLabels.innerHTML = '<span>پذیرش ۵۵٪</span><span>شفقت ۳۰٪</span><span>صلح ۱۵٪</span>';
+            } else if (chapter.includes('اکنون')) {
+              vibeScore.innerText = 'حضور و رهایی از ذهن ۹۸٪';
+              if (vibeBar1) vibeBar1.style.width = '65%';
+              if (vibeBar2) vibeBar2.style.width = '25%';
+              if (vibeBar3) vibeBar3.style.width = '10%';
+              if (vibeLabels) vibeLabels.innerHTML = '<span>حضور ۶۵٪</span><span>بصیرت ۲۵٪</span><span>آزادی ۱۰٪</span>';
+            } else if (chapter.includes('طلب') || chapter.includes('آفرینش')) {
+              vibeScore.innerText = 'تجلی و شکرگزاری ۹۳٪';
+              if (vibeBar1) vibeBar1.style.width = '60%';
+              if (vibeBar2) vibeBar2.style.width = '25%';
+              if (vibeBar3) vibeBar3.style.width = '15%';
+              if (vibeLabels) vibeLabels.innerHTML = '<span>شکرگزاری ۶۰٪</span><span>ایمان ۲۵٪</span><span>برکت ۱۵٪</span>';
+            } else {
+              vibeScore.innerText = 'آگاهی و سرور ۹۲٪';
+              if (vibeBar1) vibeBar1.style.width = '50%';
+              if (vibeBar2) vibeBar2.style.width = '30%';
+              if (vibeBar3) vibeBar3.style.width = '20%';
+              if (vibeLabels) vibeLabels.innerHTML = '<span>آرامش ۵۰٪</span><span>شجاعت ۳۰٪</span><span>سکوت ۲۰٪</span>';
+            }
+          }
+        }
+      }
+
+      // 11. Mode Toggle (Scroll vs Paginated)
+      btnScrollMode?.addEventListener('click', () => {
+        btnScrollMode.classList.add('active');
+        btnPaginatedMode.classList.remove('active');
+        document.querySelectorAll('.scroll-page-leaf').forEach(leaf => leaf.style.display = 'block');
+        scrollToPage(currentPage);
+      });
+
+      btnPaginatedMode?.addEventListener('click', () => {
+        btnPaginatedMode.classList.add('active');
+        btnScrollMode.classList.remove('active');
+        showOnlyCurrentPage(currentPage);
+      });
+
+      function showOnlyCurrentPage(pNum) {
+        document.querySelectorAll('.scroll-page-leaf').forEach(leaf => {
+          const num = parseInt(leaf.getAttribute('data-page'), 10);
+          leaf.style.display = (num === pNum) ? 'block' : 'none';
+        });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // Mobile Page Jumper
+      mPrevPageBtn?.addEventListener('click', () => {
+        if (currentPage > 1) scrollToPage(currentPage - 1);
+      });
+      mNextPageBtn?.addEventListener('click', () => {
+        if (currentPage < TOTAL_PAGES) scrollToPage(currentPage + 1);
+      });
+      mPageSlider?.addEventListener('input', (e) => {
+        const val = parseInt(e.target.value, 10);
+        scrollToPage(val);
+      });
+
+      // 12. Drawers Management
+      const audioModalBackdrop = document.getElementById('audioModalBackdrop');
+
+      function openDrawer(drawer) {
+        closeAllDrawers();
+        drawerBackdrop.classList.add('active');
+        drawer.classList.add('active');
+      }
+
+      function openAudioModal() {
+        const wasOpen = zenAudioModal.classList.contains('active');
+        closeAllDrawers();
+        if (!wasOpen) {
+          if (audioModalBackdrop) audioModalBackdrop.classList.add('active');
+          zenAudioModal.classList.add('active');
+        }
+      }
+
+      function closeAllDrawers() {
+        drawerBackdrop.classList.remove('active');
+        if (audioModalBackdrop) audioModalBackdrop.classList.remove('active');
+        tocDrawer.classList.remove('active');
+        oracleDrawer.classList.remove('active');
+        zenAudioModal.classList.remove('active');
+        searchModal.classList.remove('active');
+        mobileToolsSheet?.classList.remove('active');
+        if (mobileToolsFabBtn) {
+          mobileToolsFabBtn.classList.remove('active');
+          if (mobileFabIcon) mobileFabIcon.innerHTML = ICONS.fabTools;
+        }
+      }
+
+      openTocDrawerBtn?.addEventListener('click', () => openDrawer(tocDrawer));
+      closeTocDrawerBtn?.addEventListener('click', closeAllDrawers);
+
+      openOracleDrawerBtn?.addEventListener('click', () => openDrawer(oracleDrawer));
+      closeOracleDrawerBtn?.addEventListener('click', closeAllDrawers);
+      mOracleTrigger?.addEventListener('click', () => openDrawer(oracleDrawer));
+
+      drawerBackdrop?.addEventListener('click', closeAllDrawers);
+      audioModalBackdrop?.addEventListener('click', closeAllDrawers);
+
+      // Mobile FAB & Tools Sheet Controller
+      function toggleMobileToolsSheet() {
+        const isOpen = mobileToolsSheet?.classList.contains('active');
+        if (isOpen) {
+          closeAllDrawers();
+        } else {
+          closeAllDrawers();
+          drawerBackdrop.classList.add('active');
+          mobileToolsSheet?.classList.add('active');
+          mobileToolsFabBtn?.classList.add('active');
+          if (mobileFabIcon) mobileFabIcon.innerHTML = ICONS.close;
+        }
+      }
+
+      mobileToolsFabBtn?.addEventListener('click', toggleMobileToolsSheet);
+      closeMobileSheetBtn?.addEventListener('click', closeAllDrawers);
+
+      mTocTrigger?.addEventListener('click', () => openDrawer(tocDrawer));
+
+      mSearchTrigger?.addEventListener('click', () => {
+        closeAllDrawers();
+        searchModal.classList.add('active');
+        liveSearchInput.focus();
+      });
+
+      mZenAudioTrigger?.addEventListener('click', openAudioModal);
+
+      mBookmarkTrigger?.addEventListener('click', () => {
+        toggleBookmark(currentPage);
+      });
+
+      document.querySelectorAll('#mThemeButtons .m-theme-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          applyTheme(btn.getAttribute('data-theme'));
+        });
+      });
+
+      // Populate TOC List (241 Pages grouped by chapters)
+      const tocSearchInput = document.getElementById('tocSearchInput');
+
+      function buildTocList(filterQuery = '') {
+        if (!tocListContainer) return;
+        const chaptersNav = window.BOOK_CHAPTERS_NAV || [];
+        const q = (filterQuery || '').trim().toLowerCase();
+
+        let html = '';
+        chaptersNav.forEach((group) => {
+          const matchingSections = (group.sections || []).filter(s => 
+            !q || s.title.toLowerCase().includes(q) || group.title.toLowerCase().includes(q) || group.num.toLowerCase().includes(q)
+          );
+
+          if (q && matchingSections.length === 0 && !group.title.toLowerCase().includes(q)) {
+            return;
+          }
+
+          html += `
+            <div class="toc-group" style="margin-bottom: 0.65rem;">
+              <div class="toc-group-header" data-jump-page="${group.startPage}" style="display: flex; align-items: center; justify-content: space-between; padding: 0.45rem 0.65rem; background: var(--sub-surface); border-radius: 0.5rem; cursor: pointer; border-right: 3px solid var(--accent-gold); margin-bottom: 0.25rem;">
+                <div style="font-weight: 700; font-size: 0.781rem; color: var(--accent-gold); display: flex; align-items: center; gap: 0.35rem;">
+                  <span>${group.num}:</span> <span>${group.title}</span>
+                  ${AUDIO_AVAILABLE_PAGES.has(group.startPage) ? `<span class="toc-audio-badge">${ICONS.sparkleAudio}صوت AI</span>` : ''}
+                </div>
+                <span style="font-size: 0.7rem; font-family: monospace; color: var(--ink-muted);">ص ${group.startPage}</span>
+              </div>
+              <div class="toc-group-sections" style="padding-right: 0.5rem; display: flex; flex-direction: column; gap: 0.15rem;">
+                ${matchingSections.map(s => `
+                  <a href="#" class="toc-item-link" data-jump-page="${s.page}" style="padding: 0.35rem 0.5rem; font-size: 0.75rem; border-radius: 0.4rem; display: flex; align-items: center; justify-content: space-between;">
+                    <span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">${s.title}</span>
+                    <span style="display: inline-flex; align-items: center; gap: 0.35rem; flex-shrink: 0;">
+                      ${AUDIO_AVAILABLE_PAGES.has(s.page) ? `<span class="toc-audio-badge">${ICONS.sparkleAudio}صوت AI</span>` : ''}
+                      <span style="font-family: monospace; color: var(--ink-muted); font-size: 0.68rem;">ص ${s.page}</span>
+                    </span>
+                  </a>
+                `).join('')}
+              </div>
+            </div>
+          `;
+        });
+
+        if (!html) {
+          html = `<div style="text-align: center; color: var(--ink-muted); font-size: 0.75rem; padding: 1.5rem 0;">موردی برای «${filterQuery}» یافت نشد.</div>`;
+        }
+
+        tocListContainer.innerHTML = html;
+
+        tocListContainer.querySelectorAll('[data-jump-page]').forEach(el => {
+          el.addEventListener('click', (e) => {
+            e.preventDefault();
+            const targetPage = parseInt(el.getAttribute('data-jump-page'), 10);
+            if (targetPage) {
+              scrollToPage(targetPage);
+              closeAllDrawers();
+            }
+          });
+        });
+      }
+
+      buildTocList();
+
+      tocSearchInput?.addEventListener('input', (e) => {
+        buildTocList(e.target.value);
+      });
+
+      // 13. Zen Audio Modal Controls
+      openAudioStudioBtn?.addEventListener('click', openAudioModal);
+      closeAudioModalBtn?.addEventListener('click', closeAllDrawers);
+      mZenAudioTrigger?.addEventListener('click', openAudioModal);
+
+      soundTypeChips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          soundTypeChips.forEach(c => c.classList.remove('active'));
+          chip.classList.add('active');
+          const sType = chip.getAttribute('data-sound');
+          if (audioZen.isPlaying) {
+            audioZen.startAmbient(sType);
+          } else {
+            audioZen.currentSound = sType;
+          }
+        });
+      });
+
+      function toggleAmbientMusic() {
+        if (audioZen.isPlaying) {
+          audioZen.stopAmbient();
+          if (ambientPlayIcon) ambientPlayIcon.innerHTML = ICONS.play;
+          ambientPlayText.innerText = 'پخش موسیقی زمینه';
+          headerAmbientDot.classList.remove('playing');
+          if (quickAudioIcon) quickAudioIcon.innerHTML = ICONS.play;
+          quickAudioStatus.innerText = 'پخش نوای فرکانس ۴۳۲ هرتز';
+        } else {
+          audioZen.startAmbient(audioZen.currentSound || '432hz');
+          if (ambientPlayIcon) ambientPlayIcon.innerHTML = ICONS.pause;
+          ambientPlayText.innerText = 'توقف موسیقی زمینه';
+          headerAmbientDot.classList.add('playing');
+          if (quickAudioIcon) quickAudioIcon.innerHTML = ICONS.pause;
+          quickAudioStatus.innerText = 'در حال نواختن فرکانس ۴۳۲Hz';
+        }
+      }
+
+      toggleAmbientPlayBtn?.addEventListener('click', toggleAmbientMusic);
+      quickAudioToggleBtn?.addEventListener('click', toggleAmbientMusic);
+
+      ambientVolumeSlider?.addEventListener('input', (e) => {
+        const val = parseInt(e.target.value, 10);
+        ambientVolumeVal.innerText = val + '٪';
+        audioZen.setVolume(val / 100);
+      });
+
+      // 13.1 Unified Audiobook Scrubber & Seeking (Modal & Floating Dock with Touch Drag)
+      function attachTrackScrubber(trackEl) {
+        if (!trackEl) return;
+
+        function seekTrack(clientX) {
+          if (!bookAudio.duration || !isFinite(bookAudio.duration)) return;
+          const rect = trackEl.getBoundingClientRect();
+          const clickX = clientX - rect.left;
+          const pct = Math.max(0, Math.min(1, clickX / rect.width));
+          bookAudio.currentTime = pct * bookAudio.duration;
+        }
+
+        trackEl.addEventListener('click', (e) => {
+          seekTrack(e.clientX);
+        });
+
+        let isDraggingTrack = false;
+        trackEl.addEventListener('touchstart', (e) => {
+          if (e.touches && e.touches.length > 0) {
+            isDraggingTrack = true;
+            seekTrack(e.touches[0].clientX);
+          }
+        }, { passive: true });
+
+        trackEl.addEventListener('touchmove', (e) => {
+          if (isDraggingTrack && e.touches && e.touches.length > 0) {
+            e.preventDefault(); // Prevent page wobble while dragging audio scrubbers
+            seekTrack(e.touches[0].clientX);
+          }
+        }, { passive: false });
+
+        const stopTrackDrag = () => { isDraggingTrack = false; };
+        trackEl.addEventListener('touchend', stopTrackDrag, { passive: true });
+        trackEl.addEventListener('touchcancel', stopTrackDrag, { passive: true });
+      }
+
+      attachTrackScrubber(document.getElementById('audioProgressTrack'));
+      attachTrackScrubber(document.getElementById('dockProgressTrack'));
+
+      // 13.2 Variable Audio Playback Speed Chips (Modal, Mobile Sheet & Floating Dock)
+      document.querySelectorAll('#audioSpeedChips .speed-chip, #mAudioSpeedChips .speed-chip, #dockSpeedChips .speed-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          const spd = chip.getAttribute('data-speed');
+          setAudioSpeed(spd);
+        });
+      });
+
+      // 13.3 Modal Transport Controls
+      const modalMainPlayBtn = document.getElementById('modalMainPlayBtn');
+      modalMainPlayBtn?.addEventListener('click', toggleAudioNarration);
+
+      const modalRewind10Btn = document.getElementById('modalRewind10Btn');
+      modalRewind10Btn?.addEventListener('click', () => {
+        if (bookAudio.currentTime !== undefined) {
+          bookAudio.currentTime = Math.max(0, bookAudio.currentTime - 10);
+        }
+      });
+
+      const modalForward10Btn = document.getElementById('modalForward10Btn');
+      modalForward10Btn?.addEventListener('click', () => {
+        if (bookAudio.duration && isFinite(bookAudio.duration)) {
+          bookAudio.currentTime = Math.min(bookAudio.duration, bookAudio.currentTime + 10);
+        }
+      });
+
+      // 13.4 Floating Dock Transport Controls
+      const dockCloseBtn = document.getElementById('dockCloseBtn');
+      dockCloseBtn?.addEventListener('click', () => {
+        document.getElementById('floatingAudioDock')?.classList.remove('active');
+        document.body.classList.remove('audio-dock-active');
+      });
+
+      const dockMainPlayBtn = document.getElementById('dockMainPlayBtn');
+      dockMainPlayBtn?.addEventListener('click', toggleAudioNarration);
+
+      const dockPrevPageBtn = document.getElementById('dockPrevPageBtn');
+      dockPrevPageBtn?.addEventListener('click', () => {
+        const sorted = Array.from(AUDIO_AVAILABLE_PAGES).sort((a,b) => a - b);
+        const prev = sorted.reverse().find(p => p < currentAudioPage);
+        if (prev) {
+          scrollToPage(prev);
+          playPageAudio(prev);
+        } else {
+          showToast('این اولین صفحه صوتی موجود در کتاب است.');
+        }
+      });
+
+      const dockNextPageBtn = document.getElementById('dockNextPageBtn');
+      dockNextPageBtn?.addEventListener('click', () => {
+        const sorted = Array.from(AUDIO_AVAILABLE_PAGES).sort((a,b) => a - b);
+        const next = sorted.find(p => p > currentAudioPage);
+        if (next) {
+          scrollToPage(next);
+          playPageAudio(next);
+        } else {
+          showToast('این آخرین صفحه صوتی موجود در این بخش است.');
+        }
+      });
+
+      const dockRewind10Btn = document.getElementById('dockRewind10Btn');
+      dockRewind10Btn?.addEventListener('click', () => {
+        if (bookAudio.currentTime !== undefined) {
+          bookAudio.currentTime = Math.max(0, bookAudio.currentTime - 10);
+        }
+      });
+
+      const dockForward10Btn = document.getElementById('dockForward10Btn');
+      dockForward10Btn?.addEventListener('click', () => {
+        if (bookAudio.duration && isFinite(bookAudio.duration)) {
+          bookAudio.currentTime = Math.min(bookAudio.duration, bookAudio.currentTime + 10);
+        }
+      });
+
+      // 13.4 Narration Toggle Triggers (Desktop Modal + Mobile Sheet)
+      toggleSpeechBtn?.addEventListener('click', toggleAudioNarration);
+      mNarrationTrigger?.addEventListener('click', () => {
+        closeAllDrawers();
+        toggleAudioNarration();
+      });
+
+      // 14. Search Modal
+      openSearchModalBtn?.addEventListener('click', () => {
+        searchModal.classList.add('active');
+        liveSearchInput.focus();
+      });
+      closeSearchModalBtn?.addEventListener('click', () => {
+        searchModal.classList.remove('active');
+      });
+
+      liveSearchInput?.addEventListener('input', (e) => {
+        const q = e.target.value.trim().toLowerCase();
+        if (!q || q.length < 2) {
+          searchResultsArea.innerHTML = `<div style="text-align: center; color: var(--ink-muted); font-size: 0.75rem; padding: 2rem 0;">برای جستجو تایپ کنید...</div>`;
+          return;
+        }
+
+        const matches = [];
+        pagesData.forEach(p => {
+          const allText = [p.title, p.subtitle, ...(p.paragraphs || []), p.callout].join(' ');
+          if (allText.toLowerCase().includes(q)) {
+            const snippet = allText.replace(/<[^>]*>/g, '').substr(0, 110) + '...';
+            matches.push({ pageIndex: p.pageIndex, title: p.title || p.chapter, snippet });
+          }
+        });
+
+        if (matches.length === 0) {
+          searchResultsArea.innerHTML = `<div style="text-align: center; color: var(--ink-muted); font-size: 0.75rem; padding: 2rem 0;">موردی برای «${q}» یافت نشد.</div>`;
+          return;
+        }
+
+        searchResultsArea.innerHTML = matches.map(m => `
+          <div class="toc-item-link" style="cursor: pointer; flex-direction: column; align-items: flex-start; gap: 4px;" onclick="scrollToPage(${m.pageIndex}); closeAllDrawers();">
+            <div style="display: flex; justify-content: space-between; width: 100%; font-weight: 700; color: var(--accent-teal);">
+              <span>${m.title}</span>
+              <span style="font-family: monospace;">صفحه ${m.pageIndex}</span>
+            </div>
+            <div style="font-size: 0.72rem; color: var(--ink-secondary); line-height: 1.6;">${m.snippet}</div>
+          </div>
+        `).join('');
+      });
+
+      // 15. Intelligent Oracle & Inspiration System (All 241 Pages)
+      const readerOracleChips = document.querySelectorAll('#readerOracleChips .reader-chip');
+      const oracleCardQuote = document.getElementById('oracleCardQuote');
+      const oracleCardRevelation = document.getElementById('oracleCardRevelation');
+      const oracleCardChapter = document.getElementById('oracleCardChapter');
+      const oracleCardPage = document.getElementById('oracleCardPage');
+      const oracleBadgeCat = document.getElementById('oracleBadgeCat');
+      const oracleJumpPageBtn = document.getElementById('oracleJumpPageBtn');
+      const oraclePlayAudioBtn = document.getElementById('oraclePlayAudioBtn');
+      const copyOracleQuoteBtn = document.getElementById('copyOracleQuoteBtn');
+
+      let currentOracleCategory = 'all';
+      let currentActiveOracle = null;
+      let lastDrawnPageIndex = null;
+
+      function getCryptoRandom(max) {
+        if (window.crypto && window.crypto.getRandomValues) {
+          const arr = new Uint32Array(1);
+          window.crypto.getRandomValues(arr);
+          return arr[0] % max;
+        }
+        return Math.floor(Math.random() * max);
+      }
+
+      function drawOracleQuote(category = currentOracleCategory) {
+        const quotesPool = (window.ORACLE_QUOTES || []);
+        if (quotesPool.length === 0) return;
+
+        let filtered = quotesPool;
+        if (category !== 'all') {
+          filtered = quotesPool.filter(q => q.category === category);
+        }
+        if (filtered.length === 0) filtered = quotesPool;
+
+        // Ensure non-repeating draw
+        let pick = null;
+        let attempts = 0;
+        do {
+          const randIdx = getCryptoRandom(filtered.length);
+          pick = filtered[randIdx];
+          attempts++;
+        } while (filtered.length > 1 && pick.page === lastDrawnPageIndex && attempts < 10);
+
+        currentActiveOracle = pick;
+        lastDrawnPageIndex = pick.page;
+
+        // Visual subtle pulse / shuffle effect
+        const cardContainer = document.getElementById('oracleCardContainer');
+        if (cardContainer) {
+          cardContainer.style.transform = 'scale(0.985)';
+          cardContainer.style.filter = 'brightness(1.12)';
+          setTimeout(() => {
+            cardContainer.style.transform = 'none';
+            cardContainer.style.filter = 'none';
+          }, 220);
+        }
+
+        if (oracleCardQuote && pick) {
+          oracleCardQuote.style.opacity = '0';
+          if (oracleCardRevelation) oracleCardRevelation.style.opacity = '0';
+
+          setTimeout(() => {
+            oracleCardQuote.innerText = `«${pick.quote}»`;
+            if (oracleCardRevelation) {
+              oracleCardRevelation.innerText = pick.revelation || "آرام بگیر؛ کائنات در سکوت از تمام نیازها و اشتیاق قلبت آگاه است و تو را به مقصد می‌رساند.";
+              oracleCardRevelation.style.opacity = '1';
+            }
+            if (oracleCardChapter) {
+              oracleCardChapter.innerHTML = `<span style="display:inline-flex; align-items:center; gap:0.35rem;">${ICONS.book}<span>${pick.chapter} • ${pick.title}</span></span>`;
+            }
+            if (oracleCardPage) {
+              oracleCardPage.innerText = `صفحه ${pick.page} از ۲۴۱`;
+            }
+            if (oracleBadgeCat) {
+              oracleBadgeCat.innerText = pick.categoryLabel || pick.theme;
+            }
+            if (oracleJumpPageBtn) {
+              oracleJumpPageBtn.innerHTML = `<span>مطالعه این بخش در کتاب (صفحه ${pick.page})</span>${ICONS.book}`;
+            }
+            if (oraclePlayAudioBtn) {
+              oraclePlayAudioBtn.innerHTML = `
+                <svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                  <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                  <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                </svg>
+                <span>شنیدن خوانش صوتی صفحه ${pick.page}</span>
+              `;
+            }
+            oracleCardQuote.style.opacity = '1';
+          }, 150);
+        }
+      }
+
+      readerOracleChips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          readerOracleChips.forEach(c => c.classList.remove('active'));
+          chip.classList.add('active');
+          currentOracleCategory = chip.getAttribute('data-cat') || 'all';
+          drawOracleQuote(currentOracleCategory);
+        });
+      });
+
+      triggerRandomOracleBtn?.addEventListener('click', () => {
+        drawOracleQuote(currentOracleCategory);
+      });
+
+      oraclePlayAudioBtn?.addEventListener('click', () => {
+        if (currentActiveOracle && currentActiveOracle.page) {
+          playPageAudio(currentActiveOracle.page);
+        }
+      });
+
+      oracleJumpPageBtn?.addEventListener('click', () => {
+        if (currentActiveOracle && currentActiveOracle.page) {
+          scrollToPage(currentActiveOracle.page);
+          closeAllDrawers();
+        }
+      });
+
+      copyOracleQuoteBtn?.addEventListener('click', () => {
+        if (currentActiveOracle) {
+          const revPart = currentActiveOracle.revelation ? `\n\n👁️ پیام کائنات برای اکنون شما:\n${currentActiveOracle.revelation}` : '';
+          const txt = `«${currentActiveOracle.quote}»${revPart}\n\n— کتاب معجزه‌گر خاموش (${currentActiveOracle.chapter}، صفحه ${currentActiveOracle.page})`;
+          navigator.clipboard.writeText(txt).then(() => {
+            alert('متن الهام و پیام شهودی در حافظه کپی شد ✨');
+          });
+        }
+      });
+
+      // Initial oracle draw
+      drawOracleQuote('all');
+
+      // 16. Keyboard Navigation & Audio Controls
+      window.addEventListener('keydown', (e) => {
+        const activeTag = document.activeElement ? document.activeElement.tagName : '';
+        if (activeTag === 'INPUT' || activeTag === 'TEXTAREA' || (document.activeElement && document.activeElement.isContentEditable)) return;
+
+        if (e.code === 'Space') {
+          e.preventDefault();
+          toggleAudioNarration();
+        } else if (e.code === 'ArrowRight') {
+          if (bookAudio.duration && isFinite(bookAudio.duration)) {
+            e.preventDefault();
+            bookAudio.currentTime = Math.min(bookAudio.duration, bookAudio.currentTime + 10);
+          }
+        } else if (e.code === 'ArrowLeft') {
+          if (bookAudio.currentTime !== undefined) {
+            e.preventDefault();
+            bookAudio.currentTime = Math.max(0, bookAudio.currentTime - 10);
+          }
+        } else if (e.key === 'm' || e.key === 'M') {
+          toggleAmbientMusic();
+        } else if (e.key === 'Escape') {
+          closeAllDrawers();
+        } else if (e.key === 'ArrowDown' || e.key === 'j') {
+          window.scrollBy({ top: 300, behavior: 'smooth' });
+        } else if (e.key === 'ArrowUp' || e.key === 'k') {
+          window.scrollBy({ top: -300, behavior: 'smooth' });
+        }
+      });
+
+      // 17. Initial Boot
+      applyTheme(currentTheme);
+      applyWidth(currentWidth);
+      setFontSize(currentFontSize);
+      setAudioSpeed(currentPlaybackRate);
+      renderScrollPages();
+
+      // Scroll to previously visited page if > 1
+      if (currentPage > 1) {
+        setTimeout(() => {
+          scrollToPage(currentPage);
+        }, 150);
+      }
+    })();
+  </script>
+</body>
+</html>
