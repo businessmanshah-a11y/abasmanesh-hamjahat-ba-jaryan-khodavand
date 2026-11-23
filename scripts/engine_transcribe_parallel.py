@@ -19,6 +19,7 @@ import sys
 import json
 import time
 import re
+import random
 import socket
 import subprocess
 import argparse
@@ -57,7 +58,7 @@ TEMP_AUDIO_DIR.mkdir(parents=True, exist_ok=True)
 
 MODEL_NAME = "gemini-3.5-flash"
 DEFAULT_CHUNK_DURATION_SEC = 360  # ۶ دقیقه به ازای هر قطعه برای تعادل ایده‌آل سرعت و دقت
-MAX_CHUNK_ATTEMPTS = 4             # سقف تلاش مجدد به ازای هر قطعه (Circuit Breaker)
+MAX_CHUNK_ATTEMPTS = 6             # سقف تلاش مجدد به ازای هر قطعه (افزایش به ۶ جهت تضمین تاب‌آوری بالا)
 
 
 def get_audio_duration(file_path: Path) -> float:
@@ -219,7 +220,19 @@ def transcribe_single_chunk(task: ChunkTask) -> Dict[str, Any]:
             except Exception:
                 pass
 
-            raw_text = response.text.strip()
+            # استخراج ایمن متن خروجی مدل (جلوگیری از خطای NoneType.strip)
+            raw_text = getattr(response, "text", None)
+            if not raw_text:
+                if hasattr(response, "candidates") and response.candidates:
+                    cand = response.candidates[0]
+                    if hasattr(cand, "content") and cand.content and hasattr(cand.content, "parts") and cand.content.parts:
+                        raw_text = "".join(p.text for p in cand.content.parts if hasattr(p, "text") and p.text)
+            
+            if not raw_text:
+                finish_reason = getattr(response.candidates[0], "finish_reason", "unknown") if hasattr(response, "candidates") and response.candidates else "no_candidates"
+                raise ValueError(f"خروجی متن مدل خالی است (finish_reason: {finish_reason})")
+
+            raw_text = raw_text.strip()
             # فیلتر فنس‌های مارک‌داون در صورت وجود
             if raw_text.startswith("```"):
                 raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text)
@@ -283,19 +296,24 @@ def transcribe_single_chunk(task: ChunkTask) -> Dict[str, Any]:
                 except Exception: pass
             
             if "RESOURCE_EXHAUSTED" in err_str or "429" in err_str:
-                key_manager.mark_exhausted(api_key)
-                last_error_msg = f"سقف سهمیه کلید {masked_key}"
+                if "per minute" in err_str.lower() or "rpm" in err_str.lower():
+                    key_manager.mark_rate_limited(api_key, cooldown_sec=25)
+                    last_error_msg = f"سقف در دقیقه (RPM) کلید {masked_key}"
+                else:
+                    key_manager.mark_exhausted(api_key)
+                    last_error_msg = f"سقف سهمیه روزانه کلید {masked_key}"
             else:
                 last_error_msg = f"خطای کلاینت {masked_key}: {e}"
-            time.sleep(1 + attempt)
+            time.sleep(2 + attempt)
 
         except Exception as e:
             if uploaded_file:
                 try: client.files.delete(name=uploaded_file.name)
                 except Exception: pass
             last_error_msg = f"خطای غیرمنتظره {masked_key}: {e}"
-            # تاخیر نمایی (Exponential Backoff)
-            time.sleep(2 ** attempt)
+            # تأخیر نمایی همراه با جیتر (Exponential Backoff with Jitter)
+            delay = min(20.0, (2.0 ** attempt) + random.uniform(0.5, 2.0))
+            time.sleep(delay)
 
     # فعال‌سازی Circuit Breaker در صورت ناکامی پس از سقف مجاز تلاش‌ها
     return {

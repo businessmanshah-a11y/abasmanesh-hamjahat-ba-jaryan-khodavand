@@ -96,6 +96,7 @@ class GeminiKeyManager:
     def _sync_status(self):
         """Clean expired exhaustion blocks and ensure all keys are tracked."""
         now = time.time()
+        today_utc_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         for k in self.keys:
             kid = self.mask_key(k)
             if k not in self.status:
@@ -104,12 +105,17 @@ class GeminiKeyManager:
                     "exhausted_until": 0,
                     "success_count": 0,
                     "last_used": None,
+                    "last_date": today_utc_date,
                     "last_error": None
                 }
             else:
                 # If exhausted time has passed, reset
                 if self.status[k].get("exhausted_until", 0) <= now:
                     self.status[k]["exhausted_until"] = 0
+                # Reset daily success count if date rolled over
+                if self.status[k].get("last_date") != today_utc_date:
+                    self.status[k]["success_count"] = 0
+                    self.status[k]["last_date"] = today_utc_date
 
     @staticmethod
     def mask_key(key):
@@ -127,6 +133,16 @@ class GeminiKeyManager:
             if self.status.get(k, {}).get("exhausted_until", 0) <= now:
                 active.append(k)
         return active
+
+    def mark_rate_limited(self, key, cooldown_sec=25):
+        """Marks a key as temporarily RPM limited for a short cooldown."""
+        exhausted_until = time.time() + cooldown_sec
+        kid = self.mask_key(key)
+        if key not in self.status:
+            self.status[key] = {"key_id": kid, "success_count": 0}
+        self.status[key]["exhausted_until"] = exhausted_until
+        self.status[key]["last_error"] = f"RPM limited, cooling down for {cooldown_sec}s"
+        self._save_status()
 
     def mark_exhausted(self, key, retry_after_sec=None):
         """Marks a key as exhausted until next reset."""
