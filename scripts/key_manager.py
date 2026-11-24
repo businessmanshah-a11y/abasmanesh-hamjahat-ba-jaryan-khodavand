@@ -41,7 +41,7 @@ def get_seconds_until_midnight_pt():
         target_utc += timedelta(days=1)
     
     diff = (target_utc - now_utc).total_seconds()
-    return max(int(diff), 3600)
+    return max(int(diff), 60)
 
 
 class GeminiKeyManager:
