@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>کتابخوان اختصاصی معجزه‌گر خاموش | مطالعه اسکرولی پیوسته با فونت ایران‌سنس</title>
-  <meta name="description" content="کتابخوان پیشرفته و نفیس کتاب معجزه‌گر خاموش اثر سید رضا حیات‌الغیب. مطالعه اسکرولی پیوسته، تنظیم عرض صفحه، کنترل قلم و نشانک‌گذاری با فونت اصیل ایران‌سنس.">
+  <title>کتاب صوتی و دیجیتال هم‌جهت با جریان خداوند | مطالعه اسکرولی با صدای اصل استاد عباس‌منش</title>
+  <meta name="description" content="کتابخوان پیشرفته و تعاملی دوره «هم‌جهت با جریان خداوند» اثر سید مرتضی (حسین) عباس‌منش. مطالعه پیوسته با صدای اصل و همگام‌سازی‌شده، سنتز صوتی ۴۳۲ هرتز و تایپوگرافی اصیل ایران‌سنس.">
   <meta name="theme-color" content="#F5F1E8">
 
   <!-- ================= استایل و بارگذاری مستقیم فونت رسمی ایران‌سنس ================= -->
@@ -145,7 +145,7 @@
       </a>
 
       <div class="book-meta-info">
-        <span class="book-title-heading">معجزه‌گر خاموش</span>
+        <span class="book-title-heading">هم‌جهت با جریان خداوند</span>
         <span class="book-chapter-indicator" id="headerChapterIndicator">۲۴۱ صفحه کامل • پاراگراف‌های زندگی‌ساز</span>
       </div>
     </div>
@@ -688,7 +688,7 @@
     </div>
 
     <div style="padding-top: 0.75rem; border-top: 1px solid var(--border-color); text-align: center; font-size: 0.72rem; color: var(--ink-muted);">
-      نسخه پژوهشی و دیجیتال «معجزه‌گر خاموش» • ۲۴۱ صفحه کامل
+      نسخه پژوهشی و دیجیتال «هم‌جهت با جریان خداوند» • ۱۰ جلسه کامل (۳۴۷ صفحه)
     </div>
   </aside>
 
@@ -723,7 +723,7 @@
               <svg class="premium-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
               </svg>
-              <span>تَفَأُل به معجزه‌گر خاموش (الهام روز)</span>
+              <span>تَفَأُل به کلام هدایت (الهام روز)</span>
             </span>
             <span id="oracleBadgeCat" style="font-size: 0.68rem; padding: 0.15rem 0.55rem; background: var(--accent-gold-subtle); color: var(--accent-gold); border-radius: 1rem; font-weight: 600;">پرواز و رهایی</span>
           </div>
@@ -861,7 +861,7 @@
             <span class="dock-bar bar-3"></span>
           </div>
           <div class="dock-title-group">
-            <div class="dock-title-text" id="dockTitleText">معجزه‌گر خاموش • صفحه ۱: روی جلد و شناسنامه</div>
+            <div class="dock-title-text" id="dockTitleText">هم‌جهت با جریان خداوند • صفحه ۱: روی جلد</div>
             <div class="dock-subtitle-text" id="dockSubtitleText">خوانش اختصاصی با هوش مصنوعی Gemini 3.8 Flash • صدای Bodi</div>
           </div>
         </div>
@@ -1544,7 +1544,7 @@
           }
         }
         if (dockPlayIcon) dockPlayIcon.innerHTML = playing ? ICONS.pause : ICONS.play;
-        if (dockTitleText) dockTitleText.innerText = `معجزه‌گر خاموش • صفحه ${currentAudioPage}${pageTitle}`;
+        if (dockTitleText) dockTitleText.innerText = `هم‌جهت با جریان خداوند • صفحه ${currentAudioPage}${pageTitle}`;
         if (dockSubtitleText) {
           if (playing) {
             dockSubtitleText.innerText = isSpeechFallback
@@ -2131,12 +2131,12 @@
           `;
 
           return `
-            <article class="scroll-page-leaf" id="page-leaf-${pNum}" data-page="${pNum}" data-chapter="${pData.chapter || 'معجزه‌گر خاموش'}">
+            <article class="scroll-page-leaf" id="page-leaf-${pNum}" data-page="${pNum}" data-chapter="${pData.chapter || 'هم‌جهت با جریان خداوند'}">
               <!-- Leaf Top Meta Row -->
               <div class="leaf-top-meta-row">
                 <div class="leaf-chapter-tag" style="display: flex; align-items: center; gap: 0.35rem;">
                   ${ICONS.book}
-                  <span>${pData.chapter || 'معجزه‌گر خاموش'}</span>
+                  <span>${pData.chapter || 'هم‌جهت با جریان خداوند'}</span>
                   <span style="color: var(--ink-muted); font-weight: normal;">• صفحه ${pNum}</span>
                 </div>
 
@@ -2214,7 +2214,7 @@
 
       function updateMetaHeaders(pNum) {
         const pData = pagesData[pNum - 1];
-        const chapter = pData?.chapter || 'معجزه‌گر خاموش';
+        const chapter = pData?.chapter || 'هم‌جهت با جریان خداوند';
         
         if (headerChapterIndicator) headerChapterIndicator.innerText = `${chapter} • صفحه ${pNum}`;
         if (statusCurrentChapter) statusCurrentChapter.innerText = chapter;
@@ -2234,7 +2234,7 @@
         if (pData) {
           if (pNum < 8) {
             if (oraclePageEssence) {
-              oraclePageEssence.innerHTML = `«معجزه‌گر خاموش؛ راهنمای رهایی از قید باورهای شرطی‌شده و اوج گرفتن در آسمان آگاهی ناب.»`;
+              oraclePageEssence.innerHTML = `«هم‌جهت با جریان خداوند؛ راهنمای تسلیم به هدایت الهی، رهایی از مقاومت ذهن و هم‌مدار شدن با ثروت و آرامش.»`;
             }
           } else {
             const callout = pData.callout || (pData.paragraphs && pData.paragraphs[0]) || 'در خاموشی معجزه رخ می‌دهد...';
@@ -2800,7 +2800,7 @@
       copyOracleQuoteBtn?.addEventListener('click', () => {
         if (currentActiveOracle) {
           const revPart = currentActiveOracle.revelation ? `\n\n👁️ پیام کائنات برای اکنون شما:\n${currentActiveOracle.revelation}` : '';
-          const txt = `«${currentActiveOracle.quote}»${revPart}\n\n— کتاب معجزه‌گر خاموش (${currentActiveOracle.chapter}، صفحه ${currentActiveOracle.page})`;
+          const txt = `«${currentActiveOracle.quote}»${revPart}\n\n— کتاب هم‌جهت با جریان خداوند (${currentActiveOracle.chapter}، صفحه ${currentActiveOracle.page})`;
           navigator.clipboard.writeText(txt).then(() => {
             alert('متن الهام و پیام شهودی در حافظه کپی شد ✨');
           });

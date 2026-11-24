@@ -44,6 +44,8 @@ index.backup.html
 sources/audio/
 data/temp_audio/
 data/temp_chunks/
+assets/audio/pages/*.mp3
+!assets/audio/pages/manifest.json
 
 
 

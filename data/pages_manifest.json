@@ -1,0 +1,3302 @@
+{
+  "4": {
+    "page": 4,
+    "session": 1,
+    "start_sec": 136.0,
+    "end_sec": 294.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-004.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "5": {
+    "page": 5,
+    "session": 1,
+    "start_sec": 294.0,
+    "end_sec": 457.0,
+    "duration": 163.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-005.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "6": {
+    "page": 6,
+    "session": 1,
+    "start_sec": 457.0,
+    "end_sec": 613.0,
+    "duration": 156.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-006.mp3",
+    "title": "آگاهی‌های بخش 3 جلسه 1"
+  },
+  "7": {
+    "page": 7,
+    "session": 1,
+    "start_sec": 613.0,
+    "end_sec": 777.0,
+    "duration": 164.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-007.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "8": {
+    "page": 8,
+    "session": 1,
+    "start_sec": 777.0,
+    "end_sec": 960.0,
+    "duration": 183.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-008.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "9": {
+    "page": 9,
+    "session": 1,
+    "start_sec": 960.0,
+    "end_sec": 1117.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-009.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "10": {
+    "page": 10,
+    "session": 1,
+    "start_sec": 1117.0,
+    "end_sec": 1270.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-010.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "11": {
+    "page": 11,
+    "session": 1,
+    "start_sec": 1270.0,
+    "end_sec": 1428.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-011.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "12": {
+    "page": 12,
+    "session": 1,
+    "start_sec": 1428.0,
+    "end_sec": 1587.0,
+    "duration": 159.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-012.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "13": {
+    "page": 13,
+    "session": 1,
+    "start_sec": 1587.0,
+    "end_sec": 1741.0,
+    "duration": 154.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-013.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "14": {
+    "page": 14,
+    "session": 1,
+    "start_sec": 1741.0,
+    "end_sec": 1906.0,
+    "duration": 165.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-014.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "15": {
+    "page": 15,
+    "session": 1,
+    "start_sec": 1906.0,
+    "end_sec": 2070.0,
+    "duration": 164.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-015.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "16": {
+    "page": 16,
+    "session": 1,
+    "start_sec": 2070.0,
+    "end_sec": 2222.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-016.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "17": {
+    "page": 17,
+    "session": 1,
+    "start_sec": 2222.0,
+    "end_sec": 2379.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-017.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "18": {
+    "page": 18,
+    "session": 1,
+    "start_sec": 2379.0,
+    "end_sec": 2538.0,
+    "duration": 159.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-018.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "19": {
+    "page": 19,
+    "session": 1,
+    "start_sec": 2538.0,
+    "end_sec": 2700.0,
+    "duration": 162.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-019.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "20": {
+    "page": 20,
+    "session": 1,
+    "start_sec": 2700.0,
+    "end_sec": 2880.0,
+    "duration": 180.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-020.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "21": {
+    "page": 21,
+    "session": 1,
+    "start_sec": 2880.0,
+    "end_sec": 3030.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-021.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "22": {
+    "page": 22,
+    "session": 1,
+    "start_sec": 3030.0,
+    "end_sec": 3181.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-022.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "23": {
+    "page": 23,
+    "session": 1,
+    "start_sec": 3181.0,
+    "end_sec": 3332.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-023.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "24": {
+    "page": 24,
+    "session": 1,
+    "start_sec": 3332.0,
+    "end_sec": 3489.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-024.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "25": {
+    "page": 25,
+    "session": 1,
+    "start_sec": 3489.0,
+    "end_sec": 3654.0,
+    "duration": 165.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-025.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "26": {
+    "page": 26,
+    "session": 1,
+    "start_sec": 3654.0,
+    "end_sec": 3804.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-026.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "27": {
+    "page": 27,
+    "session": 1,
+    "start_sec": 3804.0,
+    "end_sec": 3960.0,
+    "duration": 156.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-027.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "28": {
+    "page": 28,
+    "session": 1,
+    "start_sec": 3960.0,
+    "end_sec": 4124.0,
+    "duration": 164.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-028.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "29": {
+    "page": 29,
+    "session": 1,
+    "start_sec": 4124.0,
+    "end_sec": 4285.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-029.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "30": {
+    "page": 30,
+    "session": 1,
+    "start_sec": 4320.0,
+    "end_sec": 4483.0,
+    "duration": 163.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-030.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "31": {
+    "page": 31,
+    "session": 1,
+    "start_sec": 4483.0,
+    "end_sec": 4656.0,
+    "duration": 173.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-031.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "32": {
+    "page": 32,
+    "session": 1,
+    "start_sec": 4656.0,
+    "end_sec": 4817.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-032.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "33": {
+    "page": 33,
+    "session": 1,
+    "start_sec": 4817.0,
+    "end_sec": 4982.0,
+    "duration": 165.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-033.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "34": {
+    "page": 34,
+    "session": 1,
+    "start_sec": 4982.0,
+    "end_sec": 5143.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-034.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "35": {
+    "page": 35,
+    "session": 1,
+    "start_sec": 5143.0,
+    "end_sec": 5298.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-035.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "36": {
+    "page": 36,
+    "session": 1,
+    "start_sec": 5298.0,
+    "end_sec": 5448.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-036.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "37": {
+    "page": 37,
+    "session": 1,
+    "start_sec": 5448.0,
+    "end_sec": 5602.0,
+    "duration": 154.0,
+    "source_audio": "sources/audio/session_01.mp3",
+    "output_audio": "assets/audio/pages/page-037.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "40": {
+    "page": 40,
+    "session": 2,
+    "start_sec": 136.0,
+    "end_sec": 297.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-040.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "41": {
+    "page": 41,
+    "session": 2,
+    "start_sec": 297.0,
+    "end_sec": 468.0,
+    "duration": 171.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-041.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "42": {
+    "page": 42,
+    "session": 2,
+    "start_sec": 468.0,
+    "end_sec": 626.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-042.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "43": {
+    "page": 43,
+    "session": 2,
+    "start_sec": 626.0,
+    "end_sec": 778.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-043.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "44": {
+    "page": 44,
+    "session": 2,
+    "start_sec": 778.0,
+    "end_sec": 928.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-044.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "45": {
+    "page": 45,
+    "session": 2,
+    "start_sec": 928.0,
+    "end_sec": 1080.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-045.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "46": {
+    "page": 46,
+    "session": 2,
+    "start_sec": 1080.0,
+    "end_sec": 1234.0,
+    "duration": 154.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-046.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "47": {
+    "page": 47,
+    "session": 2,
+    "start_sec": 1234.0,
+    "end_sec": 1440.0,
+    "duration": 206.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-047.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "48": {
+    "page": 48,
+    "session": 2,
+    "start_sec": 1440.0,
+    "end_sec": 1590.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-048.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "49": {
+    "page": 49,
+    "session": 2,
+    "start_sec": 1590.0,
+    "end_sec": 1753.0,
+    "duration": 163.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-049.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "50": {
+    "page": 50,
+    "session": 2,
+    "start_sec": 1753.0,
+    "end_sec": 1903.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-050.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "51": {
+    "page": 51,
+    "session": 2,
+    "start_sec": 1903.0,
+    "end_sec": 2066.0,
+    "duration": 163.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-051.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "52": {
+    "page": 52,
+    "session": 2,
+    "start_sec": 2066.0,
+    "end_sec": 2219.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-052.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "53": {
+    "page": 53,
+    "session": 2,
+    "start_sec": 2219.0,
+    "end_sec": 2372.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-053.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "54": {
+    "page": 54,
+    "session": 2,
+    "start_sec": 2372.0,
+    "end_sec": 2524.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-054.mp3",
+    "title": "آگاهی‌های بخش 15 جلسه 2"
+  },
+  "55": {
+    "page": 55,
+    "session": 2,
+    "start_sec": 2524.0,
+    "end_sec": 2684.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-055.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "56": {
+    "page": 56,
+    "session": 2,
+    "start_sec": 2684.0,
+    "end_sec": 2853.0,
+    "duration": 169.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-056.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "57": {
+    "page": 57,
+    "session": 2,
+    "start_sec": 2853.0,
+    "end_sec": 3003.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-057.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "58": {
+    "page": 58,
+    "session": 2,
+    "start_sec": 3003.0,
+    "end_sec": 3162.0,
+    "duration": 159.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-058.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "59": {
+    "page": 59,
+    "session": 2,
+    "start_sec": 3162.0,
+    "end_sec": 3314.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-059.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "60": {
+    "page": 60,
+    "session": 2,
+    "start_sec": 3314.0,
+    "end_sec": 3467.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-060.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "61": {
+    "page": 61,
+    "session": 2,
+    "start_sec": 3467.0,
+    "end_sec": 3620.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-061.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "62": {
+    "page": 62,
+    "session": 2,
+    "start_sec": 3620.0,
+    "end_sec": 3772.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-062.mp3",
+    "title": "تمرکز مطلق بر خود و رهایی از دیگران"
+  },
+  "63": {
+    "page": 63,
+    "session": 2,
+    "start_sec": 3772.0,
+    "end_sec": 3927.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-063.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "64": {
+    "page": 64,
+    "session": 2,
+    "start_sec": 3927.0,
+    "end_sec": 4089.0,
+    "duration": 162.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-064.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "65": {
+    "page": 65,
+    "session": 2,
+    "start_sec": 4089.0,
+    "end_sec": 4250.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-065.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "66": {
+    "page": 66,
+    "session": 2,
+    "start_sec": 4250.0,
+    "end_sec": 4400.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-066.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "67": {
+    "page": 67,
+    "session": 2,
+    "start_sec": 4400.0,
+    "end_sec": 4553.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-067.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "68": {
+    "page": 68,
+    "session": 2,
+    "start_sec": 4553.0,
+    "end_sec": 4703.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-068.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "69": {
+    "page": 69,
+    "session": 2,
+    "start_sec": 4703.0,
+    "end_sec": 4856.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-069.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "70": {
+    "page": 70,
+    "session": 2,
+    "start_sec": 4856.0,
+    "end_sec": 5040.0,
+    "duration": 184.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-070.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "71": {
+    "page": 71,
+    "session": 2,
+    "start_sec": 5040.0,
+    "end_sec": 5190.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-071.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "72": {
+    "page": 72,
+    "session": 2,
+    "start_sec": 5190.0,
+    "end_sec": 5340.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-072.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "73": {
+    "page": 73,
+    "session": 2,
+    "start_sec": 5340.0,
+    "end_sec": 5494.0,
+    "duration": 154.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-073.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "74": {
+    "page": 74,
+    "session": 2,
+    "start_sec": 5494.0,
+    "end_sec": 5644.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-074.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "75": {
+    "page": 75,
+    "session": 2,
+    "start_sec": 5644.0,
+    "end_sec": 5798.0,
+    "duration": 154.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-075.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "76": {
+    "page": 76,
+    "session": 2,
+    "start_sec": 5798.0,
+    "end_sec": 5957.0,
+    "duration": 159.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-076.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "77": {
+    "page": 77,
+    "session": 2,
+    "start_sec": 5957.0,
+    "end_sec": 6121.0,
+    "duration": 164.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-077.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "78": {
+    "page": 78,
+    "session": 2,
+    "start_sec": 6127.0,
+    "end_sec": 6280.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-078.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "79": {
+    "page": 79,
+    "session": 2,
+    "start_sec": 6287.0,
+    "end_sec": 6481.0,
+    "duration": 194.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-079.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "80": {
+    "page": 80,
+    "session": 2,
+    "start_sec": 6480.0,
+    "end_sec": 6631.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-080.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "81": {
+    "page": 81,
+    "session": 2,
+    "start_sec": 6631.0,
+    "end_sec": 6840.0,
+    "duration": 209.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-081.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "82": {
+    "page": 82,
+    "session": 2,
+    "start_sec": 6840.0,
+    "end_sec": 7005.0,
+    "duration": 165.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-082.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "83": {
+    "page": 83,
+    "session": 2,
+    "start_sec": 7005.0,
+    "end_sec": 7158.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-083.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "84": {
+    "page": 84,
+    "session": 2,
+    "start_sec": 7158.0,
+    "end_sec": 7277.0,
+    "duration": 119.0,
+    "source_audio": "sources/audio/session_02.mp3",
+    "output_audio": "assets/audio/pages/page-084.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "87": {
+    "page": 87,
+    "session": 3,
+    "start_sec": 0.0,
+    "end_sec": 150.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-087.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "88": {
+    "page": 88,
+    "session": 3,
+    "start_sec": 150.0,
+    "end_sec": 301.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-088.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "89": {
+    "page": 89,
+    "session": 3,
+    "start_sec": 301.0,
+    "end_sec": 472.0,
+    "duration": 171.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-089.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "90": {
+    "page": 90,
+    "session": 3,
+    "start_sec": 472.0,
+    "end_sec": 637.0,
+    "duration": 165.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-090.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "91": {
+    "page": 91,
+    "session": 3,
+    "start_sec": 637.0,
+    "end_sec": 797.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-091.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "92": {
+    "page": 92,
+    "session": 3,
+    "start_sec": 797.0,
+    "end_sec": 970.0,
+    "duration": 173.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-092.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "93": {
+    "page": 93,
+    "session": 3,
+    "start_sec": 970.0,
+    "end_sec": 1130.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-093.mp3",
+    "title": "آگاهی‌های بخش 7 جلسه 3"
+  },
+  "94": {
+    "page": 94,
+    "session": 3,
+    "start_sec": 1130.0,
+    "end_sec": 1299.0,
+    "duration": 169.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-094.mp3",
+    "title": "آگاهی‌های بخش 8 جلسه 3"
+  },
+  "95": {
+    "page": 95,
+    "session": 3,
+    "start_sec": 1299.0,
+    "end_sec": 1460.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-095.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "96": {
+    "page": 96,
+    "session": 3,
+    "start_sec": 1460.0,
+    "end_sec": 1629.0,
+    "duration": 169.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-096.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "97": {
+    "page": 97,
+    "session": 3,
+    "start_sec": 1629.0,
+    "end_sec": 1800.0,
+    "duration": 171.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-097.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "98": {
+    "page": 98,
+    "session": 3,
+    "start_sec": 1800.0,
+    "end_sec": 1955.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-098.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "99": {
+    "page": 99,
+    "session": 3,
+    "start_sec": 1955.0,
+    "end_sec": 2107.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-099.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "100": {
+    "page": 100,
+    "session": 3,
+    "start_sec": 2107.0,
+    "end_sec": 2271.0,
+    "duration": 164.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-100.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "101": {
+    "page": 101,
+    "session": 3,
+    "start_sec": 2271.0,
+    "end_sec": 2435.0,
+    "duration": 164.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-101.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "102": {
+    "page": 102,
+    "session": 3,
+    "start_sec": 2435.0,
+    "end_sec": 2585.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-102.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "103": {
+    "page": 103,
+    "session": 3,
+    "start_sec": 2585.0,
+    "end_sec": 2745.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-103.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "104": {
+    "page": 104,
+    "session": 3,
+    "start_sec": 2745.0,
+    "end_sec": 2913.0,
+    "duration": 168.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-104.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "105": {
+    "page": 105,
+    "session": 3,
+    "start_sec": 2913.0,
+    "end_sec": 3084.0,
+    "duration": 171.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-105.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "106": {
+    "page": 106,
+    "session": 3,
+    "start_sec": 3084.0,
+    "end_sec": 3240.0,
+    "duration": 156.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-106.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "107": {
+    "page": 107,
+    "session": 3,
+    "start_sec": 3240.0,
+    "end_sec": 3613.0,
+    "duration": 373.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-107.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "108": {
+    "page": 108,
+    "session": 3,
+    "start_sec": 3613.0,
+    "end_sec": 3764.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-108.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "109": {
+    "page": 109,
+    "session": 3,
+    "start_sec": 3764.0,
+    "end_sec": 3915.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-109.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "110": {
+    "page": 110,
+    "session": 3,
+    "start_sec": 3915.0,
+    "end_sec": 4101.0,
+    "duration": 186.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-110.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "111": {
+    "page": 111,
+    "session": 3,
+    "start_sec": 4101.0,
+    "end_sec": 4251.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-111.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "112": {
+    "page": 112,
+    "session": 3,
+    "start_sec": 4251.0,
+    "end_sec": 4404.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-112.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "113": {
+    "page": 113,
+    "session": 3,
+    "start_sec": 4404.0,
+    "end_sec": 4586.0,
+    "duration": 182.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-113.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "114": {
+    "page": 114,
+    "session": 3,
+    "start_sec": 4586.0,
+    "end_sec": 4738.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-114.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "115": {
+    "page": 115,
+    "session": 3,
+    "start_sec": 4738.0,
+    "end_sec": 4890.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-115.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "116": {
+    "page": 116,
+    "session": 3,
+    "start_sec": 4890.0,
+    "end_sec": 5040.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-116.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "117": {
+    "page": 117,
+    "session": 3,
+    "start_sec": 5040.0,
+    "end_sec": 5200.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-117.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "118": {
+    "page": 118,
+    "session": 3,
+    "start_sec": 5200.0,
+    "end_sec": 5354.0,
+    "duration": 154.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-118.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "119": {
+    "page": 119,
+    "session": 3,
+    "start_sec": 5354.0,
+    "end_sec": 5514.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-119.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "120": {
+    "page": 120,
+    "session": 3,
+    "start_sec": 5514.0,
+    "end_sec": 5666.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-120.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "121": {
+    "page": 121,
+    "session": 3,
+    "start_sec": 5666.0,
+    "end_sec": 5823.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-121.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "122": {
+    "page": 122,
+    "session": 3,
+    "start_sec": 5823.0,
+    "end_sec": 5984.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-122.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "123": {
+    "page": 123,
+    "session": 3,
+    "start_sec": 5984.0,
+    "end_sec": 6142.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-123.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "124": {
+    "page": 124,
+    "session": 3,
+    "start_sec": 6142.0,
+    "end_sec": 6225.0,
+    "duration": 83.0,
+    "source_audio": "sources/audio/session_03.mp3",
+    "output_audio": "assets/audio/pages/page-124.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "127": {
+    "page": 127,
+    "session": 4,
+    "start_sec": 136.0,
+    "end_sec": 293.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-127.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "128": {
+    "page": 128,
+    "session": 4,
+    "start_sec": 293.0,
+    "end_sec": 446.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-128.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "129": {
+    "page": 129,
+    "session": 4,
+    "start_sec": 446.0,
+    "end_sec": 603.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-129.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "130": {
+    "page": 130,
+    "session": 4,
+    "start_sec": 603.0,
+    "end_sec": 758.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-130.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "131": {
+    "page": 131,
+    "session": 4,
+    "start_sec": 758.0,
+    "end_sec": 915.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-131.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "132": {
+    "page": 132,
+    "session": 4,
+    "start_sec": 915.0,
+    "end_sec": 1066.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-132.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "133": {
+    "page": 133,
+    "session": 4,
+    "start_sec": 1066.0,
+    "end_sec": 1227.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-133.mp3",
+    "title": "قطب‌نمای احساس و هدایت لحظه‌ای"
+  },
+  "134": {
+    "page": 134,
+    "session": 4,
+    "start_sec": 1227.0,
+    "end_sec": 1383.0,
+    "duration": 156.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-134.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "135": {
+    "page": 135,
+    "session": 4,
+    "start_sec": 1383.0,
+    "end_sec": 1533.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-135.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "136": {
+    "page": 136,
+    "session": 4,
+    "start_sec": 1533.0,
+    "end_sec": 1696.0,
+    "duration": 163.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-136.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "137": {
+    "page": 137,
+    "session": 4,
+    "start_sec": 1696.0,
+    "end_sec": 1848.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-137.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "138": {
+    "page": 138,
+    "session": 4,
+    "start_sec": 1848.0,
+    "end_sec": 2008.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-138.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "139": {
+    "page": 139,
+    "session": 4,
+    "start_sec": 2008.0,
+    "end_sec": 2161.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-139.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "140": {
+    "page": 140,
+    "session": 4,
+    "start_sec": 2160.0,
+    "end_sec": 2315.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-140.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "141": {
+    "page": 141,
+    "session": 4,
+    "start_sec": 2315.0,
+    "end_sec": 2475.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-141.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "142": {
+    "page": 142,
+    "session": 4,
+    "start_sec": 2475.0,
+    "end_sec": 2634.0,
+    "duration": 159.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-142.mp3",
+    "title": "آگاهی‌های بخش 16 جلسه 4"
+  },
+  "143": {
+    "page": 143,
+    "session": 4,
+    "start_sec": 2634.0,
+    "end_sec": 2799.0,
+    "duration": 165.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-143.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "144": {
+    "page": 144,
+    "session": 4,
+    "start_sec": 2799.0,
+    "end_sec": 2955.0,
+    "duration": 156.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-144.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "145": {
+    "page": 145,
+    "session": 4,
+    "start_sec": 2955.0,
+    "end_sec": 3137.0,
+    "duration": 182.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-145.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "146": {
+    "page": 146,
+    "session": 4,
+    "start_sec": 3137.0,
+    "end_sec": 3308.0,
+    "duration": 171.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-146.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "147": {
+    "page": 147,
+    "session": 4,
+    "start_sec": 3308.0,
+    "end_sec": 3479.0,
+    "duration": 171.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-147.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "148": {
+    "page": 148,
+    "session": 4,
+    "start_sec": 3479.0,
+    "end_sec": 3653.0,
+    "duration": 174.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-148.mp3",
+    "title": "آگاهی‌های بخش 22 جلسه 4"
+  },
+  "149": {
+    "page": 149,
+    "session": 4,
+    "start_sec": 3653.0,
+    "end_sec": 3807.0,
+    "duration": 154.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-149.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "150": {
+    "page": 150,
+    "session": 4,
+    "start_sec": 3807.0,
+    "end_sec": 3960.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-150.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "151": {
+    "page": 151,
+    "session": 4,
+    "start_sec": 3960.0,
+    "end_sec": 4110.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-151.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "152": {
+    "page": 152,
+    "session": 4,
+    "start_sec": 4110.0,
+    "end_sec": 4268.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-152.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "153": {
+    "page": 153,
+    "session": 4,
+    "start_sec": 4268.0,
+    "end_sec": 4450.0,
+    "duration": 182.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-153.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "154": {
+    "page": 154,
+    "session": 4,
+    "start_sec": 4450.0,
+    "end_sec": 4618.0,
+    "duration": 168.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-154.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "155": {
+    "page": 155,
+    "session": 4,
+    "start_sec": 4618.0,
+    "end_sec": 4783.0,
+    "duration": 165.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-155.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "156": {
+    "page": 156,
+    "session": 4,
+    "start_sec": 4783.0,
+    "end_sec": 4934.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-156.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "157": {
+    "page": 157,
+    "session": 4,
+    "start_sec": 4934.0,
+    "end_sec": 5094.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-157.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "158": {
+    "page": 158,
+    "session": 4,
+    "start_sec": 5094.0,
+    "end_sec": 5245.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-158.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "159": {
+    "page": 159,
+    "session": 4,
+    "start_sec": 5245.0,
+    "end_sec": 5401.0,
+    "duration": 156.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-159.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "160": {
+    "page": 160,
+    "session": 4,
+    "start_sec": 5400.0,
+    "end_sec": 5552.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-160.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "161": {
+    "page": 161,
+    "session": 4,
+    "start_sec": 5552.0,
+    "end_sec": 5761.0,
+    "duration": 209.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-161.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "162": {
+    "page": 162,
+    "session": 4,
+    "start_sec": 5760.0,
+    "end_sec": 5913.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-162.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "163": {
+    "page": 163,
+    "session": 4,
+    "start_sec": 5913.0,
+    "end_sec": 6063.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-163.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "164": {
+    "page": 164,
+    "session": 4,
+    "start_sec": 6063.0,
+    "end_sec": 6213.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-164.mp3",
+    "title": "آگاهی‌های بخش 38 جلسه 4"
+  },
+  "165": {
+    "page": 165,
+    "session": 4,
+    "start_sec": 6213.0,
+    "end_sec": 6390.0,
+    "duration": 177.0,
+    "source_audio": "sources/audio/session_04.mp3",
+    "output_audio": "assets/audio/pages/page-165.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "168": {
+    "page": 168,
+    "session": 5,
+    "start_sec": 0.0,
+    "end_sec": 156.0,
+    "duration": 156.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-168.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "169": {
+    "page": 169,
+    "session": 5,
+    "start_sec": 156.0,
+    "end_sec": 307.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-169.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "170": {
+    "page": 170,
+    "session": 5,
+    "start_sec": 307.0,
+    "end_sec": 462.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-170.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "171": {
+    "page": 171,
+    "session": 5,
+    "start_sec": 462.0,
+    "end_sec": 633.0,
+    "duration": 171.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-171.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "172": {
+    "page": 172,
+    "session": 5,
+    "start_sec": 633.0,
+    "end_sec": 797.0,
+    "duration": 164.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-172.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "173": {
+    "page": 173,
+    "session": 5,
+    "start_sec": 797.0,
+    "end_sec": 952.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-173.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "174": {
+    "page": 174,
+    "session": 5,
+    "start_sec": 952.0,
+    "end_sec": 1115.0,
+    "duration": 163.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-174.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "175": {
+    "page": 175,
+    "session": 5,
+    "start_sec": 1115.0,
+    "end_sec": 1455.0,
+    "duration": 340.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-175.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "176": {
+    "page": 176,
+    "session": 5,
+    "start_sec": 1455.0,
+    "end_sec": 1815.0,
+    "duration": 360.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-176.mp3",
+    "title": "قطب‌نمای احساس و هدایت لحظه‌ای"
+  },
+  "177": {
+    "page": 177,
+    "session": 5,
+    "start_sec": 1815.0,
+    "end_sec": 1978.0,
+    "duration": 163.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-177.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "178": {
+    "page": 178,
+    "session": 5,
+    "start_sec": 1978.0,
+    "end_sec": 2161.0,
+    "duration": 183.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-178.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "179": {
+    "page": 179,
+    "session": 5,
+    "start_sec": 2160.0,
+    "end_sec": 2334.0,
+    "duration": 174.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-179.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "180": {
+    "page": 180,
+    "session": 5,
+    "start_sec": 2334.0,
+    "end_sec": 2521.0,
+    "duration": 187.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-180.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "181": {
+    "page": 181,
+    "session": 5,
+    "start_sec": 2520.0,
+    "end_sec": 2681.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-181.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "182": {
+    "page": 182,
+    "session": 5,
+    "start_sec": 2681.0,
+    "end_sec": 2839.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-182.mp3",
+    "title": "آگاهی‌های بخش 15 جلسه 5"
+  },
+  "183": {
+    "page": 183,
+    "session": 5,
+    "start_sec": 2839.0,
+    "end_sec": 2990.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-183.mp3",
+    "title": "آگاهی‌های بخش 16 جلسه 5"
+  },
+  "184": {
+    "page": 184,
+    "session": 5,
+    "start_sec": 2990.0,
+    "end_sec": 3163.0,
+    "duration": 173.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-184.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "185": {
+    "page": 185,
+    "session": 5,
+    "start_sec": 3163.0,
+    "end_sec": 3330.0,
+    "duration": 167.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-185.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "186": {
+    "page": 186,
+    "session": 5,
+    "start_sec": 3330.0,
+    "end_sec": 3511.0,
+    "duration": 181.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-186.mp3",
+    "title": "آگاهی‌های بخش 19 جلسه 5"
+  },
+  "187": {
+    "page": 187,
+    "session": 5,
+    "start_sec": 3511.0,
+    "end_sec": 3677.0,
+    "duration": 166.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-187.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "188": {
+    "page": 188,
+    "session": 5,
+    "start_sec": 3677.0,
+    "end_sec": 3843.0,
+    "duration": 166.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-188.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "189": {
+    "page": 189,
+    "session": 5,
+    "start_sec": 3843.0,
+    "end_sec": 4003.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-189.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "190": {
+    "page": 190,
+    "session": 5,
+    "start_sec": 4003.0,
+    "end_sec": 4160.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-190.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "191": {
+    "page": 191,
+    "session": 5,
+    "start_sec": 4160.0,
+    "end_sec": 4321.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-191.mp3",
+    "title": "آگاهی‌های بخش 24 جلسه 5"
+  },
+  "192": {
+    "page": 192,
+    "session": 5,
+    "start_sec": 4320.0,
+    "end_sec": 4473.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-192.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "193": {
+    "page": 193,
+    "session": 5,
+    "start_sec": 4473.0,
+    "end_sec": 4628.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-193.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "194": {
+    "page": 194,
+    "session": 5,
+    "start_sec": 4628.0,
+    "end_sec": 5053.0,
+    "duration": 425.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-194.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "195": {
+    "page": 195,
+    "session": 5,
+    "start_sec": 5053.0,
+    "end_sec": 5217.0,
+    "duration": 164.0,
+    "source_audio": "sources/audio/session_05.mp3",
+    "output_audio": "assets/audio/pages/page-195.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "197": {
+    "page": 197,
+    "session": 6,
+    "start_sec": 7.0,
+    "end_sec": 165.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-197.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "198": {
+    "page": 198,
+    "session": 6,
+    "start_sec": 165.0,
+    "end_sec": 361.0,
+    "duration": 196.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-198.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "199": {
+    "page": 199,
+    "session": 6,
+    "start_sec": 360.0,
+    "end_sec": 520.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-199.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "200": {
+    "page": 200,
+    "session": 6,
+    "start_sec": 520.0,
+    "end_sec": 687.0,
+    "duration": 167.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-200.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "201": {
+    "page": 201,
+    "session": 6,
+    "start_sec": 687.0,
+    "end_sec": 847.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-201.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "202": {
+    "page": 202,
+    "session": 6,
+    "start_sec": 847.0,
+    "end_sec": 1007.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-202.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "203": {
+    "page": 203,
+    "session": 6,
+    "start_sec": 1007.0,
+    "end_sec": 1163.0,
+    "duration": 156.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-203.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "204": {
+    "page": 204,
+    "session": 6,
+    "start_sec": 1163.0,
+    "end_sec": 1323.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-204.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "205": {
+    "page": 205,
+    "session": 6,
+    "start_sec": 1323.0,
+    "end_sec": 1483.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-205.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "206": {
+    "page": 206,
+    "session": 6,
+    "start_sec": 1483.0,
+    "end_sec": 1815.0,
+    "duration": 332.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-206.mp3",
+    "title": "آگاهی‌های بخش 10 جلسه 6"
+  },
+  "207": {
+    "page": 207,
+    "session": 6,
+    "start_sec": 1815.0,
+    "end_sec": 1982.0,
+    "duration": 167.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-207.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "208": {
+    "page": 208,
+    "session": 6,
+    "start_sec": 1982.0,
+    "end_sec": 2134.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-208.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "209": {
+    "page": 209,
+    "session": 6,
+    "start_sec": 2134.0,
+    "end_sec": 2294.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-209.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "210": {
+    "page": 210,
+    "session": 6,
+    "start_sec": 2294.0,
+    "end_sec": 2535.0,
+    "duration": 241.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-210.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "211": {
+    "page": 211,
+    "session": 6,
+    "start_sec": 2535.0,
+    "end_sec": 2694.0,
+    "duration": 159.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-211.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "212": {
+    "page": 212,
+    "session": 6,
+    "start_sec": 2694.0,
+    "end_sec": 2881.0,
+    "duration": 187.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-212.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "213": {
+    "page": 213,
+    "session": 6,
+    "start_sec": 2880.0,
+    "end_sec": 3044.0,
+    "duration": 164.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-213.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "214": {
+    "page": 214,
+    "session": 6,
+    "start_sec": 3044.0,
+    "end_sec": 3240.0,
+    "duration": 196.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-214.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "215": {
+    "page": 215,
+    "session": 6,
+    "start_sec": 3240.0,
+    "end_sec": 3413.0,
+    "duration": 173.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-215.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "216": {
+    "page": 216,
+    "session": 6,
+    "start_sec": 3413.0,
+    "end_sec": 3626.0,
+    "duration": 213.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-216.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "217": {
+    "page": 217,
+    "session": 6,
+    "start_sec": 3626.0,
+    "end_sec": 3780.0,
+    "duration": 154.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-217.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "218": {
+    "page": 218,
+    "session": 6,
+    "start_sec": 3780.0,
+    "end_sec": 3961.0,
+    "duration": 181.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-218.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "219": {
+    "page": 219,
+    "session": 6,
+    "start_sec": 3960.0,
+    "end_sec": 4128.0,
+    "duration": 168.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-219.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "220": {
+    "page": 220,
+    "session": 6,
+    "start_sec": 4128.0,
+    "end_sec": 4284.0,
+    "duration": 156.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-220.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "221": {
+    "page": 221,
+    "session": 6,
+    "start_sec": 4284.0,
+    "end_sec": 4442.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-221.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "222": {
+    "page": 222,
+    "session": 6,
+    "start_sec": 4442.0,
+    "end_sec": 4621.0,
+    "duration": 179.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-222.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "223": {
+    "page": 223,
+    "session": 6,
+    "start_sec": 4621.0,
+    "end_sec": 4779.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-223.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "224": {
+    "page": 224,
+    "session": 6,
+    "start_sec": 4779.0,
+    "end_sec": 4946.0,
+    "duration": 167.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-224.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "225": {
+    "page": 225,
+    "session": 6,
+    "start_sec": 4946.0,
+    "end_sec": 5105.0,
+    "duration": 159.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-225.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "226": {
+    "page": 226,
+    "session": 6,
+    "start_sec": 5105.0,
+    "end_sec": 5260.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-226.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "227": {
+    "page": 227,
+    "session": 6,
+    "start_sec": 5260.0,
+    "end_sec": 5418.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-227.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "228": {
+    "page": 228,
+    "session": 6,
+    "start_sec": 5418.0,
+    "end_sec": 5592.0,
+    "duration": 174.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-228.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "229": {
+    "page": 229,
+    "session": 6,
+    "start_sec": 5592.0,
+    "end_sec": 5766.0,
+    "duration": 174.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-229.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "230": {
+    "page": 230,
+    "session": 6,
+    "start_sec": 5760.0,
+    "end_sec": 5918.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-230.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "231": {
+    "page": 231,
+    "session": 6,
+    "start_sec": 5918.0,
+    "end_sec": 6086.0,
+    "duration": 168.0,
+    "source_audio": "sources/audio/session_06.mp3",
+    "output_audio": "assets/audio/pages/page-231.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "233": {
+    "page": 233,
+    "session": 7,
+    "start_sec": 0.0,
+    "end_sec": 150.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-233.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "234": {
+    "page": 234,
+    "session": 7,
+    "start_sec": 150.0,
+    "end_sec": 300.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-234.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "235": {
+    "page": 235,
+    "session": 7,
+    "start_sec": 300.0,
+    "end_sec": 461.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-235.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "236": {
+    "page": 236,
+    "session": 7,
+    "start_sec": 461.0,
+    "end_sec": 619.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-236.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "237": {
+    "page": 237,
+    "session": 7,
+    "start_sec": 619.0,
+    "end_sec": 779.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-237.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "238": {
+    "page": 238,
+    "session": 7,
+    "start_sec": 779.0,
+    "end_sec": 937.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-238.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "239": {
+    "page": 239,
+    "session": 7,
+    "start_sec": 937.0,
+    "end_sec": 1093.0,
+    "duration": 156.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-239.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "240": {
+    "page": 240,
+    "session": 7,
+    "start_sec": 1093.0,
+    "end_sec": 1253.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-240.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "241": {
+    "page": 241,
+    "session": 7,
+    "start_sec": 1253.0,
+    "end_sec": 1445.0,
+    "duration": 192.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-241.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "242": {
+    "page": 242,
+    "session": 7,
+    "start_sec": 1445.0,
+    "end_sec": 1607.0,
+    "duration": 162.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-242.mp3",
+    "title": "آگاهی‌های بخش 10 جلسه 7"
+  },
+  "243": {
+    "page": 243,
+    "session": 7,
+    "start_sec": 1607.0,
+    "end_sec": 1765.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-243.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "244": {
+    "page": 244,
+    "session": 7,
+    "start_sec": 1765.0,
+    "end_sec": 1928.0,
+    "duration": 163.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-244.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "245": {
+    "page": 245,
+    "session": 7,
+    "start_sec": 1928.0,
+    "end_sec": 2086.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-245.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "246": {
+    "page": 246,
+    "session": 7,
+    "start_sec": 2086.0,
+    "end_sec": 2254.0,
+    "duration": 168.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-246.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "247": {
+    "page": 247,
+    "session": 7,
+    "start_sec": 2254.0,
+    "end_sec": 2414.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-247.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "248": {
+    "page": 248,
+    "session": 7,
+    "start_sec": 2414.0,
+    "end_sec": 2583.0,
+    "duration": 169.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-248.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "249": {
+    "page": 249,
+    "session": 7,
+    "start_sec": 2583.0,
+    "end_sec": 2743.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-249.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "250": {
+    "page": 250,
+    "session": 7,
+    "start_sec": 2743.0,
+    "end_sec": 2902.0,
+    "duration": 159.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-250.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "251": {
+    "page": 251,
+    "session": 7,
+    "start_sec": 2902.0,
+    "end_sec": 3060.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-251.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "252": {
+    "page": 252,
+    "session": 7,
+    "start_sec": 3060.0,
+    "end_sec": 3211.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-252.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "253": {
+    "page": 253,
+    "session": 7,
+    "start_sec": 3211.0,
+    "end_sec": 3373.0,
+    "duration": 162.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-253.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "254": {
+    "page": 254,
+    "session": 7,
+    "start_sec": 3373.0,
+    "end_sec": 3534.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-254.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "255": {
+    "page": 255,
+    "session": 7,
+    "start_sec": 3534.0,
+    "end_sec": 3684.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-255.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "256": {
+    "page": 256,
+    "session": 7,
+    "start_sec": 3684.0,
+    "end_sec": 3854.0,
+    "duration": 170.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-256.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "257": {
+    "page": 257,
+    "session": 7,
+    "start_sec": 3854.0,
+    "end_sec": 4011.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-257.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "258": {
+    "page": 258,
+    "session": 7,
+    "start_sec": 4011.0,
+    "end_sec": 4166.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-258.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "259": {
+    "page": 259,
+    "session": 7,
+    "start_sec": 4166.0,
+    "end_sec": 4321.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-259.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "260": {
+    "page": 260,
+    "session": 7,
+    "start_sec": 4320.0,
+    "end_sec": 4475.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-260.mp3",
+    "title": "تمرکز مطلق بر خود و رهایی از دیگران"
+  },
+  "261": {
+    "page": 261,
+    "session": 7,
+    "start_sec": 4475.0,
+    "end_sec": 4635.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-261.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "262": {
+    "page": 262,
+    "session": 7,
+    "start_sec": 4635.0,
+    "end_sec": 4811.0,
+    "duration": 176.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-262.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "263": {
+    "page": 263,
+    "session": 7,
+    "start_sec": 4811.0,
+    "end_sec": 4968.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-263.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "264": {
+    "page": 264,
+    "session": 7,
+    "start_sec": 4968.0,
+    "end_sec": 5121.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-264.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "265": {
+    "page": 265,
+    "session": 7,
+    "start_sec": 5121.0,
+    "end_sec": 5290.0,
+    "duration": 169.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-265.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "266": {
+    "page": 266,
+    "session": 7,
+    "start_sec": 5290.0,
+    "end_sec": 5464.0,
+    "duration": 174.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-266.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "267": {
+    "page": 267,
+    "session": 7,
+    "start_sec": 5464.0,
+    "end_sec": 5621.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-267.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "268": {
+    "page": 268,
+    "session": 7,
+    "start_sec": 5621.0,
+    "end_sec": 5792.0,
+    "duration": 171.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-268.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "269": {
+    "page": 269,
+    "session": 7,
+    "start_sec": 5792.0,
+    "end_sec": 5955.0,
+    "duration": 163.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-269.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "270": {
+    "page": 270,
+    "session": 7,
+    "start_sec": 5955.0,
+    "end_sec": 6121.0,
+    "duration": 166.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-270.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "271": {
+    "page": 271,
+    "session": 7,
+    "start_sec": 6120.0,
+    "end_sec": 6266.0,
+    "duration": 146.0,
+    "source_audio": "sources/audio/session_07.mp3",
+    "output_audio": "assets/audio/pages/page-271.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "274": {
+    "page": 274,
+    "session": 9,
+    "start_sec": 0.0,
+    "end_sec": 154.0,
+    "duration": 154.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-274.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "275": {
+    "page": 275,
+    "session": 9,
+    "start_sec": 154.0,
+    "end_sec": 311.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-275.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "276": {
+    "page": 276,
+    "session": 9,
+    "start_sec": 311.0,
+    "end_sec": 466.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-276.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "277": {
+    "page": 277,
+    "session": 9,
+    "start_sec": 466.0,
+    "end_sec": 635.0,
+    "duration": 169.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-277.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "278": {
+    "page": 278,
+    "session": 9,
+    "start_sec": 635.0,
+    "end_sec": 795.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-278.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "279": {
+    "page": 279,
+    "session": 9,
+    "start_sec": 795.0,
+    "end_sec": 973.0,
+    "duration": 178.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-279.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "280": {
+    "page": 280,
+    "session": 9,
+    "start_sec": 973.0,
+    "end_sec": 1123.0,
+    "duration": 150.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-280.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "281": {
+    "page": 281,
+    "session": 9,
+    "start_sec": 1123.0,
+    "end_sec": 1276.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-281.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "282": {
+    "page": 282,
+    "session": 9,
+    "start_sec": 1276.0,
+    "end_sec": 1441.0,
+    "duration": 165.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-282.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "283": {
+    "page": 283,
+    "session": 9,
+    "start_sec": 1440.0,
+    "end_sec": 1610.0,
+    "duration": 170.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-283.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "284": {
+    "page": 284,
+    "session": 9,
+    "start_sec": 1610.0,
+    "end_sec": 1801.0,
+    "duration": 191.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-284.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "285": {
+    "page": 285,
+    "session": 9,
+    "start_sec": 1800.0,
+    "end_sec": 1966.0,
+    "duration": 166.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-285.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "286": {
+    "page": 286,
+    "session": 9,
+    "start_sec": 1966.0,
+    "end_sec": 2128.0,
+    "duration": 162.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-286.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "287": {
+    "page": 287,
+    "session": 9,
+    "start_sec": 2128.0,
+    "end_sec": 2303.0,
+    "duration": 175.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-287.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "288": {
+    "page": 288,
+    "session": 9,
+    "start_sec": 2303.0,
+    "end_sec": 2456.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-288.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "289": {
+    "page": 289,
+    "session": 9,
+    "start_sec": 2456.0,
+    "end_sec": 2626.0,
+    "duration": 170.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-289.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "290": {
+    "page": 290,
+    "session": 9,
+    "start_sec": 2626.0,
+    "end_sec": 2784.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-290.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "291": {
+    "page": 291,
+    "session": 9,
+    "start_sec": 2784.0,
+    "end_sec": 2936.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-291.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "292": {
+    "page": 292,
+    "session": 9,
+    "start_sec": 2936.0,
+    "end_sec": 3089.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-292.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "293": {
+    "page": 293,
+    "session": 9,
+    "start_sec": 3089.0,
+    "end_sec": 3258.0,
+    "duration": 169.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-293.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "294": {
+    "page": 294,
+    "session": 9,
+    "start_sec": 3258.0,
+    "end_sec": 3354.0,
+    "duration": 96.0,
+    "source_audio": "sources/audio/session_09.mp3",
+    "output_audio": "assets/audio/pages/page-294.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "296": {
+    "page": 296,
+    "session": 10,
+    "start_sec": 0.0,
+    "end_sec": 161.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-296.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "297": {
+    "page": 297,
+    "session": 10,
+    "start_sec": 161.0,
+    "end_sec": 369.0,
+    "duration": 208.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-297.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "298": {
+    "page": 298,
+    "session": 10,
+    "start_sec": 360.0,
+    "end_sec": 512.0,
+    "duration": 152.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-298.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "299": {
+    "page": 299,
+    "session": 10,
+    "start_sec": 512.0,
+    "end_sec": 720.0,
+    "duration": 208.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-299.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "300": {
+    "page": 300,
+    "session": 10,
+    "start_sec": 720.0,
+    "end_sec": 884.0,
+    "duration": 164.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-300.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "301": {
+    "page": 301,
+    "session": 10,
+    "start_sec": 884.0,
+    "end_sec": 1087.0,
+    "duration": 203.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-301.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "302": {
+    "page": 302,
+    "session": 10,
+    "start_sec": 1087.0,
+    "end_sec": 1244.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-302.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "303": {
+    "page": 303,
+    "session": 10,
+    "start_sec": 1244.0,
+    "end_sec": 1408.0,
+    "duration": 164.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-303.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "304": {
+    "page": 304,
+    "session": 10,
+    "start_sec": 1408.0,
+    "end_sec": 1563.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-304.mp3",
+    "title": "تمرکز مطلق بر خود و رهایی از دیگران"
+  },
+  "305": {
+    "page": 305,
+    "session": 10,
+    "start_sec": 1563.0,
+    "end_sec": 1725.0,
+    "duration": 162.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-305.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "306": {
+    "page": 306,
+    "session": 10,
+    "start_sec": 1725.0,
+    "end_sec": 1889.0,
+    "duration": 164.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-306.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "307": {
+    "page": 307,
+    "session": 10,
+    "start_sec": 1889.0,
+    "end_sec": 2040.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-307.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "308": {
+    "page": 308,
+    "session": 10,
+    "start_sec": 2040.0,
+    "end_sec": 2206.0,
+    "duration": 166.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-308.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "309": {
+    "page": 309,
+    "session": 10,
+    "start_sec": 2206.0,
+    "end_sec": 2360.0,
+    "duration": 154.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-309.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "310": {
+    "page": 310,
+    "session": 10,
+    "start_sec": 2360.0,
+    "end_sec": 2520.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-310.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "311": {
+    "page": 311,
+    "session": 10,
+    "start_sec": 2520.0,
+    "end_sec": 2709.0,
+    "duration": 189.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-311.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "312": {
+    "page": 312,
+    "session": 10,
+    "start_sec": 2709.0,
+    "end_sec": 2890.0,
+    "duration": 181.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-312.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "313": {
+    "page": 313,
+    "session": 10,
+    "start_sec": 2890.0,
+    "end_sec": 3043.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-313.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "314": {
+    "page": 314,
+    "session": 10,
+    "start_sec": 3043.0,
+    "end_sec": 3229.0,
+    "duration": 186.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-314.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "315": {
+    "page": 315,
+    "session": 10,
+    "start_sec": 3240.0,
+    "end_sec": 3397.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-315.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "316": {
+    "page": 316,
+    "session": 10,
+    "start_sec": 3397.0,
+    "end_sec": 3608.0,
+    "duration": 211.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-316.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "317": {
+    "page": 317,
+    "session": 10,
+    "start_sec": 3615.0,
+    "end_sec": 3770.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-317.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "318": {
+    "page": 318,
+    "session": 10,
+    "start_sec": 3770.0,
+    "end_sec": 3960.0,
+    "duration": 190.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-318.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "319": {
+    "page": 319,
+    "session": 10,
+    "start_sec": 3960.0,
+    "end_sec": 4111.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-319.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "320": {
+    "page": 320,
+    "session": 10,
+    "start_sec": 4111.0,
+    "end_sec": 4279.0,
+    "duration": 168.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-320.mp3",
+    "title": "شناسایی و شکستن مقاومت‌های ذهنی"
+  },
+  "321": {
+    "page": 321,
+    "session": 10,
+    "start_sec": 4279.0,
+    "end_sec": 4440.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-321.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "322": {
+    "page": 322,
+    "session": 10,
+    "start_sec": 4440.0,
+    "end_sec": 4596.0,
+    "duration": 156.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-322.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "323": {
+    "page": 323,
+    "session": 10,
+    "start_sec": 4596.0,
+    "end_sec": 4768.0,
+    "duration": 172.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-323.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "324": {
+    "page": 324,
+    "session": 10,
+    "start_sec": 4768.0,
+    "end_sec": 4923.0,
+    "duration": 155.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-324.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "325": {
+    "page": 325,
+    "session": 10,
+    "start_sec": 4923.0,
+    "end_sec": 5076.0,
+    "duration": 153.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-325.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "326": {
+    "page": 326,
+    "session": 10,
+    "start_sec": 5076.0,
+    "end_sec": 5245.0,
+    "duration": 169.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-326.mp3",
+    "title": "تعهد صددرصدی به مسیر تغییر"
+  },
+  "327": {
+    "page": 327,
+    "session": 10,
+    "start_sec": 5245.0,
+    "end_sec": 5396.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-327.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "328": {
+    "page": 328,
+    "session": 10,
+    "start_sec": 5396.0,
+    "end_sec": 5554.0,
+    "duration": 158.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-328.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "329": {
+    "page": 329,
+    "session": 10,
+    "start_sec": 5554.0,
+    "end_sec": 5708.0,
+    "duration": 154.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-329.mp3",
+    "title": "قطب‌نمای احساس و هدایت لحظه‌ای"
+  },
+  "330": {
+    "page": 330,
+    "session": 10,
+    "start_sec": 5708.0,
+    "end_sec": 5862.0,
+    "duration": 154.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-330.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "331": {
+    "page": 331,
+    "session": 10,
+    "start_sec": 5862.0,
+    "end_sec": 6023.0,
+    "duration": 161.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-331.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "332": {
+    "page": 332,
+    "session": 10,
+    "start_sec": 6023.0,
+    "end_sec": 6188.0,
+    "duration": 165.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-332.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "333": {
+    "page": 333,
+    "session": 10,
+    "start_sec": 6188.0,
+    "end_sec": 6352.0,
+    "duration": 164.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-333.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "334": {
+    "page": 334,
+    "session": 10,
+    "start_sec": 6352.0,
+    "end_sec": 6503.0,
+    "duration": 151.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-334.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "335": {
+    "page": 335,
+    "session": 10,
+    "start_sec": 6503.0,
+    "end_sec": 6660.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-335.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "336": {
+    "page": 336,
+    "session": 10,
+    "start_sec": 6660.0,
+    "end_sec": 6814.0,
+    "duration": 154.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-336.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "337": {
+    "page": 337,
+    "session": 10,
+    "start_sec": 6814.0,
+    "end_sec": 6958.0,
+    "duration": 144.0,
+    "source_audio": "sources/audio/session_10.mp3",
+    "output_audio": "assets/audio/pages/page-337.mp3",
+    "title": "قانون مومنتوم و شتاب فکری"
+  },
+  "339": {
+    "page": 339,
+    "session": 12,
+    "start_sec": 0.0,
+    "end_sec": 372.0,
+    "duration": 372.0,
+    "source_audio": "sources/audio/session_12.mp3",
+    "output_audio": "assets/audio/pages/page-339.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  },
+  "340": {
+    "page": 340,
+    "session": 12,
+    "start_sec": 372.0,
+    "end_sec": 529.0,
+    "duration": 157.0,
+    "source_audio": "sources/audio/session_12.mp3",
+    "output_audio": "assets/audio/pages/page-340.mp3",
+    "title": "آگاهی‌های بخش 2 جلسه 12"
+  },
+  "341": {
+    "page": 341,
+    "session": 12,
+    "start_sec": 529.0,
+    "end_sec": 721.0,
+    "duration": 192.0,
+    "source_audio": "sources/audio/session_12.mp3",
+    "output_audio": "assets/audio/pages/page-341.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "342": {
+    "page": 342,
+    "session": 12,
+    "start_sec": 720.0,
+    "end_sec": 886.0,
+    "duration": 166.0,
+    "source_audio": "sources/audio/session_12.mp3",
+    "output_audio": "assets/audio/pages/page-342.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "343": {
+    "page": 343,
+    "session": 12,
+    "start_sec": 886.0,
+    "end_sec": 1046.0,
+    "duration": 160.0,
+    "source_audio": "sources/audio/session_12.mp3",
+    "output_audio": "assets/audio/pages/page-343.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "344": {
+    "page": 344,
+    "session": 12,
+    "start_sec": 1046.0,
+    "end_sec": 1213.0,
+    "duration": 167.0,
+    "source_audio": "sources/audio/session_12.mp3",
+    "output_audio": "assets/audio/pages/page-344.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "345": {
+    "page": 345,
+    "session": 12,
+    "start_sec": 1213.0,
+    "end_sec": 1380.0,
+    "duration": 167.0,
+    "source_audio": "sources/audio/session_12.mp3",
+    "output_audio": "assets/audio/pages/page-345.mp3",
+    "title": "نقش بنیادین باورها در خلق واقعیت"
+  },
+  "346": {
+    "page": 346,
+    "session": 12,
+    "start_sec": 1380.0,
+    "end_sec": 1563.0,
+    "duration": 183.0,
+    "source_audio": "sources/audio/session_12.mp3",
+    "output_audio": "assets/audio/pages/page-346.mp3",
+    "title": "فرکانس غالب و مدار ارتعاشی"
+  },
+  "347": {
+    "page": 347,
+    "session": 12,
+    "start_sec": 1563.0,
+    "end_sec": 1640.0,
+    "duration": 77.0,
+    "source_audio": "sources/audio/session_12.mp3",
+    "output_audio": "assets/audio/pages/page-347.mp3",
+    "title": "اتصال و تسلیم به جریان الهی"
+  }
+}

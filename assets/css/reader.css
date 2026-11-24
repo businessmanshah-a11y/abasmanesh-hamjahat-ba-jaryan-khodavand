@@ -1,0 +1,2177 @@
+/* ==========================================================================
+   معجزه‌گر خاموش - کتابخوان اختصاصی و فاخر دیجیتال (Deluxe Persian Book Reader)
+   مبتنی بر هویت بصری استیچ (Stitch)، فونت ۱۰۰٪ رسمی ایران‌سنس (IRANSans)
+   بهینه‌سازی کامل نسخه موبایل و دسکتاپ، حذف دراپ‌کپ لاتین، پایداری حروف‌چینی فارسی
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   ۱. بارگذاری فونت رسمی ایران‌سنس (IRANSans WebFonts)
+   -------------------------------------------------------------------------- */
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 200;
+  src: url('../fonts/iransans/woff2/IRANSansWeb_UltraLight.woff2') format('woff2'),
+       url('../fonts/iransans/woff/IRANSansWeb_UltraLight.woff') format('woff'),
+       url('../fonts/iransans/ttf/IRANSansWeb_UltraLight.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/iransans/woff2/IRANSansWeb_Light.woff2') format('woff2'),
+       url('../fonts/iransans/woff/IRANSansWeb_Light.woff') format('woff'),
+       url('../fonts/iransans/ttf/IRANSansWeb_Light.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 400;
+  font-weight: normal;
+  src: url('../fonts/iransans/woff2/IRANSansWeb.woff2') format('woff2'),
+       url('../fonts/iransans/woff/IRANSansWeb.woff') format('woff'),
+       url('../fonts/iransans/ttf/IRANSansWeb.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/iransans/woff2/IRANSansWeb_Medium.woff2') format('woff2'),
+       url('../fonts/iransans/woff/IRANSansWeb_Medium.woff') format('woff'),
+       url('../fonts/iransans/ttf/IRANSansWeb_Medium.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 700;
+  font-weight: bold;
+  src: url('../fonts/iransans/woff2/IRANSansWeb_Bold.woff2') format('woff2'),
+       url('../fonts/iransans/woff/IRANSansWeb_Bold.woff') format('woff'),
+       url('../fonts/iransans/ttf/IRANSansWeb_Bold.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 900;
+  src: url('../fonts/iransans/woff2/IRANSansWeb_Black.woff2') format('woff2'),
+       url('../fonts/iransans/woff/IRANSansWeb_Black.woff') format('woff'),
+       url('../fonts/iransans/ttf/IRANSansWeb_Black.ttf') format('truetype');
+  font-display: swap;
+}
+
+/* --------------------------------------------------------------------------
+   ۲. تم‌ها و متغیرهای طراحی (Design Tokens & Color Systems)
+   -------------------------------------------------------------------------- */
+:root {
+  /* Metrics */
+  --header-height: 56px;
+  --status-bar-height: 40px;
+  --book-content-width: 840px; /* پیش‌فرض دسکتاپ: متناسب */
+  --font-reading-size: 18px;
+  --line-reading-height: 2.25;
+
+  /* Universal Font Family */
+  --font-family-main: var(--font-reading-family, 'PeydaWebFaNum', 'IRANSans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+
+  /* Theme 1: Cream Codex (کاغذ کرم اعلا - پیش‌فرض استیچ) */
+  --app-bg: #F5F1E8;
+  --header-bg: rgba(250, 247, 240, 0.95);
+  --header-border: #E8E0D0;
+  --card-bg: #FAF7F0;
+  --sub-surface: #EFE9DC;
+  --sub-surface-hover: #E5DFC0;
+  --ink-primary: #24201D;
+  --ink-secondary: #6C665D;
+  --ink-muted: #968F83;
+  --accent-teal: #005F50;
+  --accent-teal-subtle: #E5F4F0;
+  --accent-teal-glow: rgba(0, 95, 80, 0.25);
+  --accent-gold: #96660F;
+  --accent-gold-soft: #FBF5E9;
+  --border-color: #E8E0D0;
+  --book-shadow: 0 16px 48px -8px rgba(45, 35, 20, 0.12), 0 4px 16px -2px rgba(45, 35, 20, 0.05);
+  --page-divider: #EAE2D2;
+}
+
+/* Theme 2: Sepia (پوست عتیق و کهن) */
+[data-theme="sepia"] {
+  --app-bg: #ECE4D3;
+  --header-bg: rgba(244, 236, 216, 0.95);
+  --header-border: #DDD1B8;
+  --card-bg: #F4ECD8;
+  --sub-surface: #E3D7BF;
+  --sub-surface-hover: #D8CBB0;
+  --ink-primary: #2C2117;
+  --ink-secondary: #6E5641;
+  --ink-muted: #9C836A;
+  --accent-teal: #1A5E54;
+  --accent-teal-subtle: #DEECE8;
+  --accent-teal-glow: rgba(26, 94, 84, 0.25);
+  --accent-gold: #8C5717;
+  --accent-gold-soft: #EFE6D4;
+  --border-color: #DDD1B8;
+  --book-shadow: 0 16px 45px -8px rgba(35, 25, 15, 0.15);
+  --page-divider: #DED2B6;
+}
+
+/* Theme 3: Dark Cosmic (شب عمیق و آبسیدین) */
+[data-theme="dark"] {
+  --app-bg: #0D1117;
+  --header-bg: rgba(22, 27, 34, 0.95);
+  --header-border: #30363D;
+  --card-bg: #161B26;
+  --sub-surface: #212636;
+  --sub-surface-hover: #2B3347;
+  --ink-primary: #F0F6FC;
+  --ink-secondary: #9AA7BF;
+  --ink-muted: #65738E;
+  --accent-teal: #1DB59B;
+  --accent-teal-subtle: rgba(29, 181, 155, 0.12);
+  --accent-teal-glow: rgba(29, 181, 155, 0.35);
+  --accent-gold: #E5B85A;
+  --accent-gold-soft: rgba(229, 184, 90, 0.1);
+  --border-color: #30363D;
+  --book-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  --page-divider: #262D3D;
+}
+
+/* Theme 4: Light (روز سفید و شفاف) */
+[data-theme="light"] {
+  --app-bg: #F7F8FA;
+  --header-bg: rgba(255, 255, 255, 0.95);
+  --header-border: #E5E7EB;
+  --card-bg: #FFFFFF;
+  --sub-surface: #F3F4F6;
+  --sub-surface-hover: #E5E7EB;
+  --ink-primary: #1F2937;
+  --ink-secondary: #4B5563;
+  --ink-muted: #9CA3AF;
+  --accent-teal: #0D9488;
+  --accent-teal-subtle: #E6FFFA;
+  --accent-teal-glow: rgba(13, 148, 136, 0.25);
+  --accent-gold: #D97706;
+  --accent-gold-soft: #FEF3C7;
+  --border-color: #E5E7EB;
+  --book-shadow: 0 12px 36px -6px rgba(0, 0, 0, 0.08);
+  --page-divider: #E5E7EB;
+}
+
+/* --------------------------------------------------------------------------
+   ۳. تنظیمات پایه و اعمال قطعی فونت رسمی ایران‌سنس
+   -------------------------------------------------------------------------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family-main) !important;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  font-family: var(--font-family-main) !important;
+  background-color: var(--app-bg);
+  color: var(--ink-primary);
+  direction: rtl;
+  text-align: right;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: var(--accent-teal-subtle);
+  color: var(--accent-teal);
+}
+
+button, input, select {
+  font-family: var(--font-family-main) !important;
+}
+
+/* آیکون‌های وکتور پریمیوم (Lucide / Minimalist Standard) */
+.premium-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, stroke 0.2s ease;
+}
+
+/* --------------------------------------------------------------------------
+   ۴. هدر شیشه‌ای و کنترل‌های فوقانی (Fixed Top Header)
+   -------------------------------------------------------------------------- */
+.reader-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 60;
+  width: 100%;
+  height: var(--header-height);
+  background: var(--header-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--header-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.25rem;
+  box-sizing: border-box;
+  transition: transform 0.3s ease;
+}
+
+.reader-header.header-hidden {
+  transform: translateY(-100%);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.back-to-home-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--ink-secondary);
+  border: 1px solid transparent;
+  text-decoration: none;
+  font-size: 0.813rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.back-to-home-btn:hover {
+  background: var(--sub-surface);
+  color: var(--ink-primary);
+  border-color: var(--border-color);
+}
+
+.book-meta-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.book-title-heading {
+  font-size: 0.938rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.book-chapter-indicator {
+  font-size: 0.72rem;
+  color: var(--accent-gold);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Header Center */
+.header-center {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.theme-pill-group {
+  display: flex;
+  align-items: center;
+  background: var(--sub-surface);
+  padding: 3px;
+  border-radius: 9999px;
+  border: 1px solid var(--border-color);
+}
+
+.theme-pill-btn {
+  border: none;
+  background: transparent;
+  padding: 0.3rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.theme-pill-btn:hover {
+  color: var(--ink-primary);
+}
+
+.theme-pill-btn.active {
+  background: var(--card-bg);
+  color: var(--accent-teal);
+  font-weight: 700;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.reading-progress-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 9999px;
+  background: var(--sub-surface);
+  border: 1px solid var(--border-color);
+  font-size: 0.75rem;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.progress-track-mini {
+  width: 50px;
+  height: 5px;
+  background: var(--border-color);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.progress-fill-mini {
+  height: 100%;
+  background: var(--accent-teal);
+  border-radius: 9999px;
+  transition: width 0.3s ease;
+}
+
+/* Header Left */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.header-action-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.42rem 0.75rem;
+  border-radius: 0.6rem;
+  background: var(--sub-surface);
+  border: 1px solid var(--border-color);
+  color: var(--ink-secondary);
+  font-size: 0.813rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.header-action-btn:hover {
+  background: var(--card-bg);
+  color: var(--accent-teal);
+  border-color: var(--accent-teal);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.header-action-btn.active {
+  background: var(--accent-teal-subtle);
+  color: var(--accent-teal);
+  border-color: var(--accent-teal);
+  font-weight: 700;
+}
+
+/* Ambient Studio Button */
+.ambient-pill-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 9999px;
+  background: var(--accent-teal-subtle);
+  border: 1px solid var(--accent-teal);
+  color: var(--accent-teal);
+  font-size: 0.813rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.ambient-pill-btn:hover {
+  box-shadow: 0 0 14px var(--accent-teal-glow);
+  transform: translateY(-1px);
+}
+
+.ambient-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--accent-teal);
+  transition: all 0.3s;
+}
+
+.ambient-dot.playing {
+  animation: pulse-ring 1.6s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 95, 80, 0.7); }
+  70% { transform: scale(1.1); box-shadow: 0 0 0 8px rgba(0, 95, 80, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 95, 80, 0); }
+}
+
+/* --------------------------------------------------------------------------
+   ۵. نوار کنترل تنظیمات زیرین (Fixed Sub-Bar Controls)
+   -------------------------------------------------------------------------- */
+.reader-subbar {
+  position: fixed;
+  top: var(--header-height);
+  left: 0;
+  right: 0;
+  z-index: 55;
+  width: 100%;
+  height: 44px;
+  background: var(--header-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-color);
+  padding: 0.35rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.781rem;
+  color: var(--ink-secondary);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  box-sizing: border-box;
+}
+
+.subbar-right, .subbar-center, .subbar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+/* Width Control Buttons */
+.width-control-group {
+  display: flex;
+  align-items: center;
+  background: var(--sub-surface);
+  padding: 2px;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-color);
+}
+
+.width-btn {
+  background: none;
+  border: none;
+  padding: 0.25rem 0.55rem;
+  border-radius: 0.375rem;
+  font-size: 0.72rem;
+  color: var(--ink-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.width-btn.active {
+  background: var(--card-bg);
+  color: var(--accent-teal);
+  font-weight: 700;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+/* Font Sizer (A- / A+) */
+.font-sizer-control {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: var(--sub-surface);
+  padding: 2px 6px;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-color);
+}
+
+.font-size-step-btn {
+  background: none;
+  border: none;
+  color: var(--ink-primary);
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.2rem 0.45rem;
+  border-radius: 0.3rem;
+  font-size: 0.813rem;
+  transition: background 0.15s ease;
+}
+
+.font-size-step-btn:hover {
+  background: var(--border-color);
+}
+
+.font-size-value-badge {
+  font-size: 0.72rem;
+  color: var(--accent-teal);
+  font-weight: 700;
+  min-width: 38px;
+  text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   ۶. صحنه اصلی خوانش اسکرولی پیوسته (Continuous Scroll Flow)
+   -------------------------------------------------------------------------- */
+.reader-main-stage {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: calc(var(--header-height) + 44px + 1.75rem) 1.25rem 6rem;
+  position: relative;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* The Adaptive Reading Container */
+.book-codex-container {
+  width: 100%;
+  max-width: var(--book-content-width);
+  transition: max-width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+/* Individual Scrollable Page Leaf Card */
+.scroll-page-leaf {
+  width: 100%;
+  background: var(--card-bg);
+  border-radius: 1.25rem;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--book-shadow);
+  padding: 2.75rem 3rem;
+  position: relative;
+  scroll-margin-top: calc(var(--header-height) + 48px + 1rem);
+  transition: box-shadow 0.3s ease;
+}
+
+.scroll-page-leaf:hover {
+  box-shadow: 0 20px 55px -10px rgba(45, 35, 20, 0.16);
+}
+
+/* Leaf Header with Page Indicator & Direct Bookmark Tab */
+.leaf-top-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1.25rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--page-divider);
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+
+.leaf-chapter-tag {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--accent-teal);
+  font-weight: 700;
+}
+
+/* Bookmark Ribbon Button on each page */
+.leaf-bookmark-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  height: 34px;
+  min-height: 34px;
+  padding: 0 0.75rem;
+  border-radius: 9999px;
+  background: var(--sub-surface);
+  border: 1px solid var(--border-color);
+  color: var(--ink-secondary);
+  font-size: 0.72rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.leaf-bookmark-tab:hover {
+  background: var(--accent-gold-soft);
+  color: var(--accent-gold);
+  border-color: var(--accent-gold);
+}
+
+.leaf-bookmark-tab.bookmarked {
+  background: var(--accent-gold);
+  color: #FFFFFF;
+  border-color: var(--accent-gold);
+  font-weight: 700;
+}
+
+/* Chapter Heading Motif */
+.page-chapter-motif {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.page-chapter-badge {
+  font-size: 0.781rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  letter-spacing: 0.05em;
+}
+
+.page-chapter-title {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--ink-primary);
+  margin-top: 0.35rem;
+  line-height: 1.4;
+}
+
+.page-motif-line {
+  width: 54px;
+  height: 2px;
+  background: var(--accent-gold);
+  opacity: 0.45;
+  margin: 0.65rem auto 0;
+  border-radius: 9999px;
+}
+
+/* Paragraphs & Typography with IRANSans (No Drop-Cap Bug!) */
+.book-page-content {
+  font-size: var(--font-reading-size);
+  line-height: var(--line-reading-height);
+  text-align: justify;
+}
+
+.book-page-content p {
+  margin-bottom: 1.35rem;
+  color: var(--ink-primary);
+  opacity: 0.96;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+/* Elegant Responsive TOC Row */
+.toc-dotted-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.4rem 0;
+  font-size: 0.95em;
+  color: var(--ink-primary);
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.04);
+}
+
+.toc-dotted-title {
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-weight: 500;
+}
+
+.toc-dotted-leader {
+  flex: 1;
+  border-bottom: 1px dotted var(--ink-muted);
+  opacity: 0.45;
+  margin: 0 0.65rem;
+  height: 1px;
+}
+
+.toc-dotted-num {
+  white-space: nowrap;
+  font-weight: 700;
+  color: var(--accent-teal);
+  font-size: 0.88em;
+  flex-shrink: 0;
+}
+
+/* Golden Callout Box */
+.book-callout-quote {
+  margin: 1.75rem 0;
+  padding: 1.1rem 1.4rem;
+  background: var(--accent-gold-soft);
+  border-right: 4px solid var(--accent-gold);
+  border-radius: 0.65rem;
+  font-size: 0.95em;
+  color: var(--accent-gold);
+  line-height: 2;
+  font-weight: 600;
+}
+
+/* Footnote & Bottom Page Marker */
+.leaf-bottom-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1.25rem;
+  margin-top: 2rem;
+  border-top: 1px solid var(--page-divider);
+  font-size: 0.75rem;
+  color: var(--ink-secondary);
+}
+
+.leaf-printed-number {
+  font-size: 0.813rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  letter-spacing: 0.08em;
+}
+
+/* Active Highlight for Synced Narration */
+p.active-tts-paragraph {
+  background: var(--accent-teal-subtle);
+  border-right: 3px solid var(--accent-teal);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  transition: all 0.25s ease;
+}
+
+/* --------------------------------------------------------------------------
+   ۷. فوتر وضعیت مطالعه (Subtle Bottom Status Bar)
+   -------------------------------------------------------------------------- */
+.reader-bottom-status {
+  width: 100%;
+  height: var(--status-bar-height);
+  background: var(--card-bg);
+  border-top: 1px solid var(--border-color);
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--ink-secondary);
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  z-index: 40;
+}
+
+.status-left, .status-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.status-dot-sep {
+  color: var(--border-color);
+}
+
+/* --------------------------------------------------------------------------
+   ۸. استودیو شناور صدا و نوای آرامش (Floating Zen Audio Studio)
+   -------------------------------------------------------------------------- */
+.audio-modal-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 90;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.audio-modal-backdrop.active {
+  display: block;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.zen-audio-modal {
+  display: none;
+  position: fixed;
+  top: calc(var(--header-height) + 44px + 1rem);
+  left: 1.5rem;
+  width: 360px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 1.25rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  padding: 1.25rem;
+  z-index: 95;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  opacity: 0;
+  transform: translateY(-10px) scale(0.97);
+  pointer-events: none;
+}
+
+.zen-audio-modal.active {
+  display: block;
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.audio-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.audio-header-title {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--accent-teal);
+}
+
+.audio-close-btn {
+  background: none;
+  border: none;
+  color: var(--ink-muted);
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.ambient-sound-selector {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.sound-type-chip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.55rem;
+  border-radius: 0.65rem;
+  background: var(--sub-surface);
+  border: 1px solid var(--border-color);
+  color: var(--ink-secondary);
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sound-type-chip.active {
+  background: var(--accent-teal);
+  border-color: var(--accent-teal);
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+.audio-control-sliders {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.audio-slider-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.audio-slider-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  color: var(--ink-secondary);
+}
+
+.audio-range-input {
+  width: 100%;
+  accent-color: var(--accent-teal);
+  height: 4px;
+  background: var(--border-color);
+  border-radius: 9999px;
+  cursor: pointer;
+}
+
+.narration-action-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+/* Audiobook Player & Variable Speed Controller */
+.audiobook-player-card {
+  background: var(--sub-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 0.85rem;
+  padding: 0.85rem;
+  margin-top: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.audiobook-status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.72rem;
+}
+
+.audio-now-badge {
+  color: var(--accent-gold);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.audio-progress-track {
+  width: 100%;
+  height: 8px;
+  background: var(--border-color);
+  border-radius: 9999px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  direction: ltr;
+  touch-action: none;
+  user-select: none;
+}
+
+.audio-progress-fill {
+  height: 100%;
+  background: var(--accent-gold);
+  border-radius: 9999px;
+  width: 0%;
+  transition: width 0.1s linear;
+  pointer-events: none;
+}
+
+.audio-time-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  font-family: monospace;
+  font-weight: 600;
+  margin-top: 0.25rem;
+}
+
+/* Modal Audio Transport Toolbar (-10s / Play / +10s) */
+.modal-transport-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  margin: 0.75rem 0 0.5rem;
+}
+
+.modal-seek-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  min-height: 40px;
+  min-width: 44px;
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.5rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  color: var(--ink-secondary);
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.modal-seek-btn:hover, .modal-seek-btn:active {
+  background: var(--accent-gold-subtle);
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+.modal-main-play-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0.5rem 1.15rem;
+  border-radius: 0.5rem;
+  background: var(--accent-gold);
+  color: #FFFFFF;
+  border: none;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(212, 175, 55, 0.35);
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.modal-main-play-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.45);
+}
+
+.modal-main-play-btn:active {
+  transform: scale(0.97);
+}
+
+.speed-controller-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-top: 0.45rem;
+}
+
+.speed-chips-group {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.speed-chip {
+  min-height: 34px;
+  min-width: 38px;
+  padding: 0.25rem 0.6rem;
+  border-radius: 9999px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  color: var(--ink-secondary);
+  font-size: 0.72rem;
+  font-family: monospace;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.speed-chip:hover {
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+.speed-chip.active {
+  background: var(--accent-gold);
+  color: #FFFFFF;
+  border-color: var(--accent-gold);
+  font-weight: 700;
+}
+
+.auto-advance-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  cursor: pointer;
+  user-select: none;
+  margin-top: 0.45rem;
+}
+
+.auto-advance-label input {
+  accent-color: var(--accent-teal);
+  cursor: pointer;
+}
+
+/* Per-Page Leaf Audio Play Button (Active vs Inactive) */
+.leaf-meta-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.leaf-audio-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  height: 34px;
+  min-height: 34px;
+  padding: 0 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  user-select: none;
+  box-sizing: border-box;
+}
+
+.leaf-audio-play-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+}
+
+.leaf-audio-play-icon svg {
+  display: block;
+}
+
+/* Page HAS AI Audio Ready */
+.leaf-audio-btn.has-audio {
+  background: var(--accent-gold-soft);
+  border: 1.5px solid var(--accent-gold);
+  color: var(--accent-gold);
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(212, 175, 55, 0.12);
+}
+
+.leaf-audio-btn.has-audio:hover {
+  background: var(--accent-gold);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(212, 175, 55, 0.35);
+}
+
+.leaf-audio-btn.has-audio .leaf-audio-duration-tag {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.12rem 0.45rem;
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  line-height: 1.2;
+}
+
+.theme-dark .leaf-audio-btn.has-audio .leaf-audio-duration-tag {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.leaf-audio-btn.has-audio:hover .leaf-audio-duration-tag,
+.leaf-audio-btn.has-audio.playing .leaf-audio-duration-tag {
+  background: rgba(255, 255, 255, 0.25);
+  color: #FFFFFF;
+}
+
+.leaf-audio-btn.has-audio.playing {
+  background: var(--accent-gold);
+  color: #FFFFFF;
+  border-color: var(--accent-gold);
+  font-weight: 700;
+  animation: pulse-audio-btn 2s infinite ease-in-out;
+}
+
+/* Page DOES NOT have AI audio yet */
+.leaf-audio-btn.no-audio {
+  background: var(--sub-surface);
+  border: 1px dashed var(--border-color);
+  color: var(--ink-muted);
+  opacity: 0.65;
+  cursor: pointer;
+}
+
+.leaf-audio-btn.no-audio .leaf-audio-duration-tag {
+  font-size: 0.62rem;
+  font-weight: 500;
+  padding: 0.1rem 0.35rem;
+  background: rgba(0, 0, 0, 0.04);
+  border-radius: 9999px;
+}
+
+.leaf-audio-btn.no-audio:hover {
+  opacity: 0.95;
+  border-color: var(--ink-secondary);
+  color: var(--ink-secondary);
+  background: var(--card-bg);
+}
+
+@keyframes pulse-audio-btn {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(212, 175, 55, 0);
+  }
+}
+
+.scroll-page-leaf.audio-active-leaf {
+  border-color: var(--accent-gold) !important;
+  box-shadow: 0 10px 40px rgba(212, 175, 55, 0.16) !important;
+}
+
+/* TOC Audio Badge in Drawer */
+.toc-audio-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.62rem;
+  font-weight: 700;
+  padding: 0.12rem 0.45rem;
+  border-radius: 9999px;
+  background: var(--accent-gold-soft);
+  color: var(--accent-gold);
+  border: 1px solid var(--accent-gold);
+  margin-right: auto;
+  margin-left: 0.4rem;
+}
+
+/* ================= FLOATING AUDIOBOOK PLAYER DOCK ================= */
+.floating-audio-dock {
+  position: fixed;
+  bottom: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(140%);
+  width: calc(100% - 2.5rem);
+  max-width: 760px;
+  background: var(--card-bg);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1.5px solid var(--accent-gold);
+  border-radius: 1.15rem;
+  padding: 0.85rem 1.15rem;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.25), 0 2px 12px rgba(212, 175, 55, 0.18);
+  z-index: 1500;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+}
+
+.floating-audio-dock.active {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.dock-inner-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.dock-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.dock-track-info {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.dock-pulse-indicator {
+  display: flex;
+  align-items: flex-end;
+  gap: 2.5px;
+  height: 18px;
+  width: 18px;
+  padding-bottom: 2px;
+}
+
+.dock-pulse-indicator .dock-bar {
+  width: 3px;
+  height: 5px;
+  background: var(--accent-gold);
+  border-radius: 9999px;
+  transition: height 0.2s ease;
+}
+
+.floating-audio-dock.playing .dock-bar.bar-1 {
+  animation: dockBarPulse 0.75s infinite ease-in-out alternate;
+}
+.floating-audio-dock.playing .dock-bar.bar-2 {
+  animation: dockBarPulse 0.75s infinite ease-in-out alternate 0.25s;
+}
+.floating-audio-dock.playing .dock-bar.bar-3 {
+  animation: dockBarPulse 0.75s infinite ease-in-out alternate 0.5s;
+}
+
+@keyframes dockBarPulse {
+  0% { height: 4px; }
+  100% { height: 16px; }
+}
+
+.dock-title-group {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.dock-title-text {
+  font-size: 0.825rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dock-subtitle-text {
+  font-size: 0.68rem;
+  color: var(--accent-gold);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dock-meta-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.dock-page-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  font-family: monospace;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  background: var(--accent-teal-subtle);
+  color: var(--accent-teal);
+  border: 1px solid var(--accent-teal);
+  white-space: nowrap;
+}
+
+.dock-btn-icon {
+  background: var(--sub-surface);
+  border: 1px solid var(--border-color);
+  color: var(--ink-secondary);
+  border-radius: 0.5rem;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dock-btn-icon:hover {
+  background: var(--card-bg);
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+.dock-scrubber-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  direction: ltr;
+}
+
+.dock-time-label {
+  font-size: 0.68rem;
+  font-family: monospace;
+  color: var(--ink-muted);
+  min-width: 38px;
+  text-align: center;
+}
+
+.dock-progress-track {
+  flex: 1;
+  height: 7px;
+  background: var(--border-color);
+  border-radius: 9999px;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.dock-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-teal), var(--accent-gold));
+  border-radius: 9999px;
+  width: 0%;
+  transition: width 0.1s linear;
+}
+
+.dock-controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.dock-transport-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.dock-main-play-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  color: #FFFFFF;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(212, 175, 55, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dock-main-play-btn:hover {
+  transform: scale(1.06);
+  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.55);
+}
+
+.dock-speed-section {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.dock-speed-label {
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dock-speed-chips {
+  display: flex;
+  gap: 0.3rem;
+  align-items: center;
+}
+
+/* Toast Notification */
+.reader-toast {
+  position: fixed;
+  top: 4.5rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(-20px);
+  background: var(--card-bg);
+  border: 1.5px solid var(--accent-gold);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.15rem;
+  font-size: 0.781rem;
+  color: var(--ink-primary);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.28);
+  z-index: 2500;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  max-width: 90vw;
+}
+
+.reader-toast.active {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.narration-play-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.65rem;
+  border-radius: 0.65rem;
+  background: var(--accent-teal);
+  color: #FFFFFF;
+  border: none;
+  font-size: 0.813rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* --------------------------------------------------------------------------
+   ۹. سایدبارهای کشویی (TOC & AI Drawers)
+   -------------------------------------------------------------------------- */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(13, 17, 23, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 70;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.drawer-backdrop.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.drawer-panel {
+  display: none;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 360px;
+  max-width: 85vw;
+  background: var(--card-bg);
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.25);
+  z-index: 80;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.drawer-panel.right-drawer {
+  right: 0;
+  border-left: 1px solid var(--border-color);
+  transform: translateX(100%);
+}
+
+.drawer-panel.left-drawer {
+  left: 0;
+  border-right: 1px solid var(--border-color);
+  transform: translateX(-100%);
+}
+
+.drawer-panel.active {
+  display: flex !important;
+  transform: translateX(0);
+}
+
+.drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.drawer-title-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.drawer-title-group h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.drawer-close-btn {
+  background: none;
+  border: none;
+  color: var(--ink-muted);
+  cursor: pointer;
+  font-size: 1.25rem;
+}
+
+.drawer-close-btn:hover {
+  color: var(--ink-primary);
+}
+
+.drawer-content-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.toc-item-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 0.85rem;
+  border-radius: 0.65rem;
+  background: transparent;
+  color: var(--ink-secondary);
+  text-decoration: none;
+  font-size: 0.813rem;
+  transition: all 0.2s ease;
+}
+
+.toc-item-link:hover {
+  background: var(--sub-surface);
+  color: var(--ink-primary);
+}
+
+.toc-item-link.active {
+  background: var(--accent-teal-subtle);
+  color: var(--accent-teal);
+  font-weight: 700;
+}
+
+/* --------------------------------------------------------------------------
+   ۱۰. مودال‌ها (Search Modal)
+   -------------------------------------------------------------------------- */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(13, 17, 23, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 90;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.modal-overlay.active {
+  display: flex !important;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 440px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 1.25rem;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  transform: scale(0.95);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.modal-overlay.active .modal-card {
+  transform: scale(1);
+}
+
+/* --------------------------------------------------------------------------
+   ۱۱. جزیره شناور مخصوص موبایل (Mobile Floating Island)
+   -------------------------------------------------------------------------- */
+.mobile-floating-island {
+  display: none;
+  position: fixed;
+  bottom: 0.85rem;
+  left: 0.85rem;
+  right: 0.85rem;
+  background: var(--header-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border-color);
+  border-radius: 1.2rem;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.16);
+  padding: 0.65rem 0.85rem;
+  z-index: 55;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.mobile-scrubber-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.mobile-quick-actions {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.3rem;
+}
+
+.m-action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem 0.2rem;
+  border-radius: 0.5rem;
+  background: var(--sub-surface);
+  border: 1px solid transparent;
+  color: var(--ink-secondary);
+  font-size: 0.65rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.m-action-btn:active {
+  transform: scale(0.94);
+  background: var(--accent-teal-subtle);
+  color: var(--accent-teal);
+}
+
+.m-action-icon {
+  font-size: 1.05rem;
+  margin-bottom: 0.15rem;
+}
+
+/* --------------------------------------------------------------------------
+   ۱۲. بهینه‌سازی دقیق و اختصاصی نسخه موبایل و تبلت (Responsive Engine)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  /* Prevent any horizontal wobble */
+  html, body {
+    overflow-x: hidden !important;
+    width: 100% !important;
+    max-width: 100vw !important;
+  }
+
+  /* Header: 56px standard height, ergonomic >=44px touch targets */
+  .reader-header {
+    height: 56px !important;
+    padding: 0 0.75rem !important;
+    gap: 0.5rem;
+  }
+
+  .header-center {
+    display: none !important;
+  }
+
+  .btn-text {
+    display: none !important;
+  }
+
+  .header-icon-mobile {
+    display: inline-block !important;
+    font-size: 1.05rem;
+  }
+
+  .header-right {
+    gap: 0.5rem;
+    flex-shrink: 1;
+    min-width: 0;
+  }
+
+  .back-to-home-btn {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    border-radius: 0.5rem !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    gap: 0 !important;
+  }
+
+  .book-meta-info {
+    min-width: 0;
+  }
+
+  .book-title-heading {
+    font-size: 0.85rem !important;
+    max-width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .book-chapter-indicator {
+    display: none !important;
+  }
+
+  .header-left {
+    gap: 0.4rem !important;
+    flex-shrink: 0;
+  }
+
+  .ambient-pill-btn {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    padding: 0 !important;
+    gap: 0 !important;
+    border-radius: 0.5rem !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .ambient-dot {
+    display: none !important;
+  }
+
+  .header-action-btn {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    border-radius: 0.5rem !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    gap: 0 !important;
+  }
+
+  .drawer-close-btn, .audio-close-btn {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    border-radius: 0.5rem !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    cursor: pointer !important;
+  }
+
+  /* Subbar is hidden on mobile to maximize reading space; all tools inside FAB sheet */
+  .reader-subbar {
+    display: none !important;
+  }
+
+  /* Main reading stage on mobile with safe-area clearance */
+  .reader-main-stage {
+    padding: calc(var(--header-height) + 1rem) 0.65rem calc(6.5rem + env(safe-area-inset-bottom, 0px)) !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    overflow-x: hidden !important;
+  }
+
+  body.audio-dock-active .reader-main-stage {
+    padding-bottom: calc(10.5rem + env(safe-area-inset-bottom, 0px)) !important;
+  }
+
+  .book-codex-container {
+    max-width: 100% !important;
+    width: 100% !important;
+    gap: 1.25rem !important;
+  }
+
+  .scroll-page-leaf {
+    padding: 1.5rem 1rem 1.25rem !important;
+    border-radius: 1rem !important;
+    box-shadow: 0 4px 18px rgba(45, 35, 20, 0.06) !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    scroll-margin-top: calc(var(--header-height) + 1rem) !important;
+  }
+
+  .leaf-top-meta-row {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: wrap !important;
+    gap: 0.5rem !important;
+    margin-bottom: 1.15rem !important;
+    padding-bottom: 0.65rem !important;
+    font-size: 0.72rem !important;
+  }
+
+  .leaf-chapter-tag {
+    font-size: 0.72rem !important;
+    gap: 0.35rem !important;
+    max-width: 100% !important;
+  }
+
+  .leaf-meta-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.4rem !important;
+    flex-shrink: 0 !important;
+  }
+
+  .leaf-audio-btn,
+  .leaf-bookmark-tab {
+    height: 38px !important;
+    min-height: 38px !important;
+    padding: 0 0.85rem !important;
+    font-size: 0.75rem !important;
+    border-radius: 9999px !important;
+  }
+
+  .page-chapter-motif {
+    margin-bottom: 1.15rem !important;
+  }
+
+  .page-chapter-title {
+    font-size: 1.25rem !important;
+    line-height: 1.45 !important;
+  }
+
+  .book-page-content p {
+    font-size: var(--font-reading-size) !important;
+    line-height: 2.15 !important;
+    margin-bottom: 1.15rem !important;
+    text-align: justify !important;
+    text-justify: inter-word !important;
+  }
+
+  .book-callout-quote {
+    margin: 1.25rem 0 !important;
+    padding: 0.85rem 1rem !important;
+    font-size: 0.92em !important;
+    line-height: 2 !important;
+  }
+
+  .leaf-bottom-row {
+    margin-top: 1.25rem !important;
+    padding-top: 0.65rem !important;
+  }
+
+  /* Bottom status bar is COMPLETELY hidden on mobile */
+  .reader-bottom-status {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    height: 0 !important;
+    overflow: hidden !important;
+  }
+
+  /* Hide old fixed bottom island on mobile */
+  .mobile-floating-island {
+    display: none !important;
+  }
+
+  /* Fixed Mobile Tools Floating Action Button (FAB) with safe-area */
+  .mobile-tools-fab {
+    display: flex !important;
+    position: fixed !important;
+    bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px)) !important;
+    left: 1.25rem !important;
+    z-index: 70 !important;
+    width: 52px !important;
+    height: 52px !important;
+    border-radius: 50% !important;
+    background: var(--accent-gold) !important;
+    color: #fff !important;
+    border: none !important;
+    box-shadow: 0 8px 24px rgba(212, 175, 55, 0.45) !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 1.35rem !important;
+    cursor: pointer !important;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  }
+
+  .mobile-tools-fab:hover {
+    transform: scale(1.06) !important;
+  }
+
+  .mobile-tools-fab:active {
+    transform: scale(0.92) !important;
+  }
+
+  .mobile-tools-fab.active {
+    background: var(--ink-primary) !important;
+    color: #fff !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3) !important;
+    transform: rotate(90deg) !important;
+  }
+
+  /* When floating audio dock is active on mobile, lift FAB comfortably above it */
+  body.audio-dock-active .mobile-tools-fab {
+    bottom: calc(8.5rem + env(safe-area-inset-bottom, 0px)) !important;
+  }
+
+  /* Mobile floating audio dock with safe-area-inset */
+  .floating-audio-dock {
+    bottom: calc(0.65rem + env(safe-area-inset-bottom, 0px)) !important;
+    left: 0.5rem !important;
+    right: 0.5rem !important;
+    width: auto !important;
+    max-width: none !important;
+    transform: translateY(140%) !important;
+    padding: 0.75rem 0.85rem !important;
+    border-radius: 1rem !important;
+  }
+
+  .floating-audio-dock.active {
+    transform: translateY(0) !important;
+  }
+
+  .dock-controls-row {
+    justify-content: center !important;
+    gap: 0.5rem !important;
+  }
+
+  .dock-btn-icon {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    border-radius: 0.5rem !important;
+  }
+
+  .dock-main-play-btn {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px !important;
+  }
+
+  .dock-speed-section {
+    width: 100% !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.4rem !important;
+    border-top: 1px dashed var(--border-color) !important;
+    padding-top: 0.5rem !important;
+    margin-top: 0.25rem !important;
+  }
+
+  .dock-speed-label {
+    width: 100% !important;
+    text-align: center !important;
+    font-size: 0.68rem !important;
+    margin-bottom: 0.15rem !important;
+  }
+
+  .dock-speed-chips,
+  .speed-chips-group {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 0.35rem !important;
+    width: 100% !important;
+  }
+
+  .dock-speed-chips .speed-chip,
+  .speed-chip {
+    min-height: 36px !important;
+    min-width: 40px !important;
+    padding: 0.25rem 0.55rem !important;
+    font-size: 0.74rem !important;
+    border-radius: 0.45rem !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .m-action-btn {
+    min-height: 54px !important;
+    padding: 0.55rem 0.35rem !important;
+    border-radius: 0.65rem !important;
+    background: var(--sub-surface) !important;
+    border: 1px solid var(--border-color) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .m-action-btn:active {
+    background: var(--accent-teal-subtle) !important;
+    border-color: var(--accent-teal) !important;
+    transform: scale(0.96) !important;
+  }
+
+  /* Mobile Tools Bottom Sheet Drawer using dvh */
+  .mobile-tools-sheet {
+    display: flex !important;
+    position: fixed !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    background: var(--card-bg) !important;
+    border-top: 1px solid var(--border-color) !important;
+    border-radius: 1.5rem 1.5rem 0 0 !important;
+    box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.25) !important;
+    padding: 1.1rem 1.2rem calc(1.75rem + env(safe-area-inset-bottom, 0px)) !important;
+    z-index: 75 !important;
+    flex-direction: column !important;
+    gap: 0.85rem !important;
+    transform: translateY(115%) !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease !important;
+    max-height: 85dvh !important;
+    overflow-y: auto !important;
+  }
+
+  .mobile-tools-sheet.active {
+    transform: translateY(0) !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+  }
+
+  .zen-audio-modal {
+    position: fixed !important;
+    top: auto !important;
+    bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px)) !important;
+    left: 0.75rem !important;
+    right: 0.75rem !important;
+    width: auto !important;
+    max-width: 440px !important;
+    margin: 0 auto !important;
+    max-height: 90dvh !important;
+    overflow-y: auto !important;
+    z-index: 100 !important;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 1.25rem !important;
+    transform: translateY(20px) scale(0.95) !important;
+  }
+
+  .zen-audio-modal.active {
+    display: block !important;
+    opacity: 1 !important;
+    transform: translateY(0) scale(1) !important;
+    pointer-events: auto !important;
+  }
+}
+
+/* Base definitions for desktop */
+.mobile-tools-fab {
+  display: none;
+}
+
+.mobile-tools-sheet {
+  display: none;
+}
+
+/* --------------------------------------------------------------------------
+   Enhanced TOC & Oracle Components
+   -------------------------------------------------------------------------- */
+.reader-chip {
+  padding: 0.28rem 0.65rem;
+  font-size: 0.7rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-color);
+  background: var(--sub-surface);
+  color: var(--ink-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+  font-family: inherit;
+}
+
+.reader-chip:hover {
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+.reader-chip.active {
+  background: var(--accent-gold);
+  border-color: var(--accent-gold);
+  color: #fff;
+  font-weight: 700;
+}
+
+.toc-group-header:hover {
+  background: var(--accent-gold-subtle) !important;
+}
+
+.toc-item-link.current-active-page {
+  background: var(--accent-teal-subtle);
+  color: var(--accent-teal);
+  font-weight: 700;
+  border-right: 2px solid var(--accent-teal);
+}
+
