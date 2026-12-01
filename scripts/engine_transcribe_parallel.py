@@ -56,7 +56,8 @@ TRANSCRIPTIONS_DIR.mkdir(parents=True, exist_ok=True)
 CHUNKS_DIR.mkdir(parents=True, exist_ok=True)
 TEMP_AUDIO_DIR.mkdir(parents=True, exist_ok=True)
 
-MODEL_NAME = "gemini-3.5-flash"
+MODEL_NAME = "gemini-3-flash-preview"
+MODEL_CANDIDATES = ["gemini-3-flash-preview", "gemini-3.5-flash", "gemini-3.5-flash-lite"]
 DEFAULT_CHUNK_DURATION_SEC = 360  # ۶ دقیقه به ازای هر قطعه برای تعادل ایده‌آل سرعت و دقت
 MAX_CHUNK_ATTEMPTS = 6             # سقف تلاش مجدد به ازای هر قطعه (افزایش به ۶ جهت تضمین تاب‌آوری بالا)
 
@@ -190,7 +191,9 @@ def transcribe_single_chunk(task: ChunkTask) -> Dict[str, Any]:
 """
 
     last_error_msg = ""
+    model_idx = 0
     for attempt in range(1, MAX_CHUNK_ATTEMPTS + 1):
+        current_model = MODEL_CANDIDATES[model_idx % len(MODEL_CANDIDATES)]
         api_key = key_scheduler.get_next_key()
         if not api_key:
             time.sleep(5)
@@ -210,7 +213,7 @@ def transcribe_single_chunk(task: ChunkTask) -> Dict[str, Any]:
             
             # ۲. دریافت خروجی با مدل پرسرعت
             response = client.models.generate_content(
-                model=MODEL_NAME,
+                model=current_model,
                 contents=[uploaded_file, system_prompt]
             )
 
@@ -302,6 +305,12 @@ def transcribe_single_chunk(task: ChunkTask) -> Dict[str, Any]:
                 else:
                     key_manager.mark_exhausted(api_key)
                     last_error_msg = f"سقف سهمیه روزانه کلید {masked_key}"
+            elif "403" in err_str or "PERMISSION_DENIED" in err_str:
+                key_manager.mark_exhausted(api_key)
+                last_error_msg = f"کلید غیرفعال {masked_key} (403)"
+            elif "503" in err_str or "UNAVAILABLE" in err_str or "404" in err_str:
+                model_idx += 1
+                last_error_msg = f"مدل {current_model} موقتاً شلوغ است، تغییر به مدل جایگزین"
             else:
                 last_error_msg = f"خطای کلاینت {masked_key}: {e}"
             time.sleep(2 + attempt)
@@ -310,6 +319,9 @@ def transcribe_single_chunk(task: ChunkTask) -> Dict[str, Any]:
             if uploaded_file:
                 try: client.files.delete(name=uploaded_file.name)
                 except Exception: pass
+            err_str = str(e)
+            if "503" in err_str or "UNAVAILABLE" in err_str:
+                model_idx += 1
             last_error_msg = f"خطای غیرمنتظره {masked_key}: {e}"
             # تأخیر نمایی همراه با جیتر (Exponential Backoff with Jitter)
             delay = min(20.0, (2.0 ** attempt) + random.uniform(0.5, 2.0))
