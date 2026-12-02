@@ -6,6 +6,7 @@ import { HeroSection } from './components/HeroSection';
 import { AboutSection } from './components/AboutSection';
 import { FeaturedVideoSection } from './components/FeaturedVideoSection';
 import { AudiobookSection } from './components/AudiobookSection';
+import { ExercisesSection } from './components/ExercisesSection';
 import { PhilosophySection } from './components/PhilosophySection';
 import { ServicesSection } from './components/ServicesSection';
 import { Footer } from './components/Footer';
@@ -43,6 +44,7 @@ export const App: React.FC = () => {
         <AboutSection />
         <FeaturedVideoSection />
         <AudiobookSection />
+        <ExercisesSection />
         <PhilosophySection />
         <ServicesSection />
       </main>

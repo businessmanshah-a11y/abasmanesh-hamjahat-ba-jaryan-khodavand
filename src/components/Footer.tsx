@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sparkles, BookOpen, Headphones } from 'lucide-react';
+import { Sparkles, BookOpen, Headphones, PenLine } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (
@@ -17,10 +17,14 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Links */}
-        <div className="flex items-center gap-5 text-xs text-white/60">
-          <a href="#audiobook" className="hover:text-white transition-colors flex items-center gap-1">
+        <div className="flex flex-wrap items-center justify-center gap-5 text-xs text-white/60">
+          <a href="index.html#audiobook" className="hover:text-white transition-colors flex items-center gap-1">
             <Headphones className="w-3.5 h-3.5 text-gold-400" />
             <span>۲۴ جلسه صوتی</span>
+          </a>
+          <a href="exercises.html" className="hover:text-white transition-colors flex items-center gap-1">
+            <PenLine className="w-3.5 h-3.5 text-gold-400" />
+            <span>تمارین دوره</span>
           </a>
           <a href="reader.html" className="hover:text-white transition-colors flex items-center gap-1">
             <BookOpen className="w-3.5 h-3.5 text-gold-400" />

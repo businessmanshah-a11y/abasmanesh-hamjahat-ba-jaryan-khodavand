@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { BookOpen, Headphones, Sparkles, ArrowUpRight, Menu, X } from 'lucide-react';
+import { BookOpen, Headphones, Sparkles, ArrowUpRight, Menu, X, PenLine } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export const Navbar: React.FC = () => {
@@ -25,7 +25,7 @@ export const Navbar: React.FC = () => {
         }`}
       >
         {/* Right: Brand Title */}
-        <a href="#hero" className="flex items-center gap-2.5 group">
+        <a href="index.html#hero" className="flex items-center gap-2.5 group">
           <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white transition-transform duration-300 group-hover:scale-105">
             <Sparkles className="w-4 h-4 text-gold-400" />
           </div>
@@ -35,22 +35,29 @@ export const Navbar: React.FC = () => {
         </a>
 
         {/* Center: Desktop Navigation Links (Clean Persian, No clutter) */}
-        <div className="hidden md:flex items-center gap-7">
+        <div className="hidden md:flex items-center gap-6">
           <a
-            href="#audiobook"
+            href="index.html#audiobook"
             className="text-white/75 hover:text-white text-xs font-medium transition-colors flex items-center gap-1.5"
           >
             <Headphones className="w-3.5 h-3.5 text-gold-400" />
             <span>۲۴ جلسه صوتی</span>
           </a>
           <a
-            href="#about"
-            className="text-white/75 hover:text-white text-xs font-medium transition-colors"
+            href="exercises.html"
+            className="text-white/75 hover:text-white text-xs font-medium transition-colors flex items-center gap-1.5"
           >
-            درباره دوره و کتاب
+            <PenLine className="w-3.5 h-3.5 text-gold-400" />
+            <span>تمارین ۲۴ جلسه</span>
           </a>
           <a
-            href="#philosophy"
+            href="index.html#about"
+            className="text-white/75 hover:text-white text-xs font-medium transition-colors"
+          >
+            درباره دوره
+          </a>
+          <a
+            href="index.html#philosophy"
             className="text-white/75 hover:text-white text-xs font-medium transition-colors"
           >
             قانون جریان خیر
@@ -90,7 +97,7 @@ export const Navbar: React.FC = () => {
             className="md:hidden mt-3 max-w-5xl mx-auto liquid-glass rounded-2xl p-4 flex flex-col gap-3 text-right bg-black/95 backdrop-blur-2xl border border-white/10"
           >
             <a
-              href="#audiobook"
+              href="index.html#audiobook"
               onClick={() => setMobileMenuOpen(false)}
               className="text-white/90 hover:text-white py-2.5 text-sm flex items-center justify-between border-b border-white/5"
             >
@@ -98,14 +105,22 @@ export const Navbar: React.FC = () => {
               <Headphones className="w-4 h-4 text-gold-400" />
             </a>
             <a
-              href="#about"
+              href="exercises.html"
+              onClick={() => setMobileMenuOpen(false)}
+              className="text-white/90 hover:text-white py-2.5 text-sm flex items-center justify-between border-b border-white/5"
+            >
+              <span>تمارین و دفترچه خودآگاهی ۲۴ جلسه</span>
+              <PenLine className="w-4 h-4 text-gold-400" />
+            </a>
+            <a
+              href="index.html#about"
               onClick={() => setMobileMenuOpen(false)}
               className="text-white/90 hover:text-white py-2.5 text-sm border-b border-white/5"
             >
               درباره هم‌جهت با جریان خداوند
             </a>
             <a
-              href="#philosophy"
+              href="index.html#philosophy"
               onClick={() => setMobileMenuOpen(false)}
               className="text-white/90 hover:text-white py-2.5 text-sm border-b border-white/5"
             >

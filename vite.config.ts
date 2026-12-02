@@ -25,6 +25,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: path.resolve(__dirname, 'index.source.html'),
+        exercises: path.resolve(__dirname, 'exercises.source.html'),
       },
     },
   }
