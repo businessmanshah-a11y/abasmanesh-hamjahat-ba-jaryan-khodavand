@@ -45,7 +45,7 @@ class RangeHTTPRequestHandler(BaseHTTPRequestHandler):
         # پاکسازی مسیر
         path = self.path.split("?")[0].lstrip("/")
         if not path or path == "":
-            path = "reader.html"
+            path = "index.html"
 
         file_path = (BASE_DIR / path).resolve()
 

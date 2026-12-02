@@ -21,7 +21,7 @@ export const AboutSection: React.FC = () => {
           transition={{ duration: 0.6 }}
           className="text-gold-400 text-xs font-semibold tracking-wider block mb-3"
         >
-          درباره شاهکار معجزه‌گر خاموش
+          درباره دوره و کتاب هم‌جهت با جریان خداوند
         </motion.span>
 
         {/* Master Heading */}
@@ -31,17 +31,17 @@ export const AboutSection: React.FC = () => {
           transition={{ duration: 0.7, delay: 0.1 }}
           className="text-2xl sm:text-4xl md:text-5xl text-white font-bold tracking-tight mb-6 leading-tight"
         >
-          طنین واژه‌هایی برای بیداری و آرامش درون
+          هماهنگی با جریان خیر، فراوانی و هدایت الهی
         </motion.h2>
 
-        {/* Concise Description (80% text reduction) */}
+        {/* Concise Description */}
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.7, delay: 0.2 }}
           className="text-white/70 text-sm md:text-base leading-relaxed font-normal max-w-2xl mx-auto mb-10"
         >
-          گزیده‌ای از دگرگون‌کننده‌ترین پاراگراف‌های معرفتی؛ دعوتی صمیمانه به خاموش کردن نشخوارهای ذهنی، رهایی از قضاوت‌ها و بازیابی اقتدار حقیقی روح.
+          حاصل پیاده‌سازی کلمه‌به‌کلمه ۲۴ جلسه آموزشی استاد عباس‌منش؛ راهنمای عملی شکستن مقاومت‌های ذهن، مهار مومنتوم منفی و زیستن در مدار توکل و فراوانی بی‌انتها.
         </motion.p>
 
         {/* 4 Feature Badges */}
@@ -52,20 +52,20 @@ export const AboutSection: React.FC = () => {
           className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto"
         >
           <div className="liquid-glass rounded-2xl p-4 text-center">
-            <span className="text-xl md:text-2xl font-bold text-white block mb-0.5">۲۴۱</span>
-            <span className="text-xs text-white/50">صفحه متن پیوسته</span>
+            <span className="text-xl md:text-2xl font-bold text-white block mb-0.5">۷۳۶</span>
+            <span className="text-xs text-white/50">صفحه متن ویراستاری‌شده</span>
           </div>
           <div className="liquid-glass rounded-2xl p-4 text-center">
-            <span className="text-xl md:text-2xl font-bold text-white block mb-0.5">۱۲</span>
-            <span className="text-xs text-white/50">فصل صوتی مستقل</span>
+            <span className="text-xl md:text-2xl font-bold text-white block mb-0.5">۲۴</span>
+            <span className="text-xs text-white/50">جلسه جامع و عملی</span>
           </div>
           <div className="liquid-glass rounded-2xl p-4 text-center">
             <span className="text-xl md:text-2xl font-bold text-gold-400 block mb-0.5">۱۰۰٪</span>
-            <span className="text-xs text-white/50">وفاداری کلمه‌به‌کلمه</span>
+            <span className="text-xs text-white/50">صدای اصل استاد عباس‌منش</span>
           </div>
           <div className="liquid-glass rounded-2xl p-4 text-center">
-            <span className="text-xl md:text-2xl font-bold text-white block mb-0.5">۹ ساعت</span>
-            <span className="text-xs text-white/50">و ۳۶ دقیقه صوت کامل</span>
+            <span className="text-xl md:text-2xl font-bold text-white block mb-0.5">۳۲ ساعت</span>
+            <span className="text-xs text-white/50">۷۰۲ قطعه صوتی همگام</span>
           </div>
         </motion.div>
       </div>

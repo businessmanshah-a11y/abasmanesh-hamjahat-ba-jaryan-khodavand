@@ -17,7 +17,7 @@ export const PhilosophySection: React.FC = () => {
             transition={{ duration: 0.6 }}
             className="text-gold-400 text-xs font-semibold tracking-wider block mb-2"
           >
-            حکمت بنیادین کتاب
+            حکمت بنیادین دوره
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 25 }}
@@ -25,7 +25,7 @@ export const PhilosophySection: React.FC = () => {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="text-2xl sm:text-4xl md:text-5xl text-white font-bold tracking-tight"
           >
-            سکوت و حقیقت حضور
+            قانون مومنتوم و جریان خیر
           </motion.h2>
         </div>
 
@@ -54,19 +54,19 @@ export const PhilosophySection: React.FC = () => {
           >
             <div className="liquid-glass rounded-2xl p-5 border border-white/5">
               <h3 className="text-white text-base md:text-lg font-bold mb-2 text-gold-400">
-                گذر از توهم ذهن به ژرفای حقیقت
+                تنها یک جریان خیر در هستی جاری است
               </h3>
               <p className="text-white/70 text-xs sm:text-sm leading-relaxed font-light">
-                هنگامی که آرام می‌گیرید و هیاهوی ذهن قضاوت‌گر خاموش می‌شود، ندای اصیل روح به گوش می‌رسد؛ جایی که ترس‌ها رنگ می‌بازند و شفافیت پدیدار می‌گردد.
+                جریان خداوند شامل آرامش، فراوانی، سلامتی و هدایت است؛ هر رنج و کمبودی ناشی از بستن دریچه قلب به روی این جریان طبیعی با مقاومت‌های ذهنی است.
               </p>
             </div>
 
             <div className="liquid-glass rounded-2xl p-5 border border-white/5">
               <h3 className="text-white text-base md:text-lg font-bold mb-2 text-gold-400">
-                هم‌راستایی قلب با کائنات
+                هدایت گام‌به‌گام با قطب‌نمای احساس
               </h3>
               <p className="text-white/70 text-xs sm:text-sm leading-relaxed font-light">
-                معجزات با انتخاب متولد می‌شوند؛ وقتی مقاومت ذهنی را رها می‌کنید و جریان طبیعی هستی را در آغوش می‌گیرید، درها بی‌صدا گشوده خواهند شد.
+                هنگامی که کنترل‌گری ذهن را رها کرده و مومنتوم افکار خود را به سمت سپاسگزاری و توکل هدایت می‌کنید، درهای فرصت و نعمت خودبه‌خود گشوده می‌شوند.
               </p>
             </div>
           </motion.div>

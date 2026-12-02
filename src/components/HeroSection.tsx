@@ -61,7 +61,7 @@ export const HeroSection: React.FC = () => {
         <motion.div variants={itemVariants} className="liquid-glass rounded-full px-4 py-1.5 mb-6 inline-flex items-center gap-2 shadow-lg shadow-black/40">
           <Sparkles className="w-3.5 h-3.5 text-gold-400" />
           <span className="text-white/90 text-xs tracking-wide">
-            کتاب صوتی کامل ۱۲ فصل • ۹ ساعت و ۳۶ دقیقه
+            دوره کامل ۲۴ جلسه • ۳۲ ساعت آموزش صوتی و متنی همگام
           </span>
         </motion.div>
 
@@ -70,7 +70,7 @@ export const HeroSection: React.FC = () => {
           variants={itemVariants}
           className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl text-white font-extrabold tracking-tight mb-4 leading-tight drop-shadow-[0_4px_30px_rgba(0,0,0,0.85)]"
         >
-          معجزه‌گر خاموش
+          هم‌جهت با جریان خداوند
         </motion.h1>
 
         {/* Short Punchy Sub-headline */}
@@ -78,15 +78,15 @@ export const HeroSection: React.FC = () => {
           variants={itemVariants}
           className="text-lg sm:text-xl md:text-2xl text-gold-400 font-semibold mb-5 drop-shadow-[0_2px_15px_rgba(0,0,0,0.85)]"
         >
-          پاراگراف‌های زندگی‌ساز اثر سید رضا حیات‌الغیب
+          کتاب دیجیتال و دوره صوتی اثر سید حسین عباس‌منش
         </motion.p>
 
-        {/* Minimal Single-Sentence Quote (80% less text) */}
+        {/* Minimal Single-Sentence Quote */}
         <motion.p
           variants={itemVariants}
           className="text-white/90 text-xs sm:text-sm max-w-md mx-auto mb-8 font-normal leading-relaxed drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]"
         >
-          «در خاموشی، معجزه رخ می‌دهد.» اثری ماندگار برای بیداری معنوی و کشف آرامش ناب درون.
+          «تنها یک جریان خیر در جهان جاری است؛ رهایی از مقاومت ذهن و تسلیم به هدایت الهی.»
         </motion.p>
 
         {/* CTA Buttons */}
@@ -99,7 +99,7 @@ export const HeroSection: React.FC = () => {
             className="w-full sm:w-auto liquid-glass liquid-glass-interactive rounded-full px-7 py-3 text-white text-sm font-semibold flex items-center justify-center gap-2 group cursor-pointer"
           >
             <Headphones className="w-4 h-4 text-gold-400 group-hover:scale-110 transition-transform" />
-            <span>شنیدن کتاب صوتی ۱۲ فصل</span>
+            <span>شنیدن ۲۴ جلسه صوتی</span>
           </a>
 
           <a
@@ -122,7 +122,7 @@ export const HeroSection: React.FC = () => {
               type="text"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="شماره یا ایمیل برای دریافت فصل اول رایگان..."
+              placeholder="شماره یا ایمیل برای دریافت راهنمای جلسه اول..."
               className="bg-transparent flex-1 text-white placeholder:text-white/40 text-xs sm:text-sm outline-none px-2 text-right"
               dir="rtl"
             />
@@ -136,7 +136,7 @@ export const HeroSection: React.FC = () => {
           </div>
           {submitted && (
             <p className="text-emerald-400 text-xs mt-2 text-center">
-              درخواست شما ثبت شد؛ لینک فصل اول ارسال می‌گردد.
+              درخواست شما ثبت شد؛ لینک جلسه اول ارسال می‌گردد.
             </p>
           )}
         </motion.form>
@@ -144,11 +144,11 @@ export const HeroSection: React.FC = () => {
 
       {/* Footer Metrics Indicator */}
       <div className="relative z-10 flex items-center justify-center gap-6 text-[11px] text-white/40 font-medium px-4">
-        <span>۲۴۱ صفحه چاپی</span>
+        <span>۷۳۶ صفحه دیجیتال</span>
         <span>•</span>
-        <span>۱۲ فصل صوتی</span>
+        <span>۷۰۲ قطعه صوتی همگام</span>
         <span>•</span>
-        <span>انتشارات سخنوران</span>
+        <span>گروه تحقیقاتی عباس‌منش</span>
       </div>
     </section>
   );

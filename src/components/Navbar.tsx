@@ -30,7 +30,7 @@ export const Navbar: React.FC = () => {
             <Sparkles className="w-4 h-4 text-gold-400" />
           </div>
           <span className="text-white font-semibold text-base tracking-tight">
-            معجزه‌گر خاموش
+            هم‌جهت با جریان خداوند
           </span>
         </a>
 
@@ -41,19 +41,19 @@ export const Navbar: React.FC = () => {
             className="text-white/75 hover:text-white text-xs font-medium transition-colors flex items-center gap-1.5"
           >
             <Headphones className="w-3.5 h-3.5 text-gold-400" />
-            <span>کتاب صوتی ۱۲ فصل</span>
+            <span>۲۴ جلسه صوتی</span>
           </a>
           <a
             href="#about"
             className="text-white/75 hover:text-white text-xs font-medium transition-colors"
           >
-            درباره کتاب
+            درباره دوره و کتاب
           </a>
           <a
             href="#philosophy"
             className="text-white/75 hover:text-white text-xs font-medium transition-colors"
           >
-            حکمت اثر
+            قانون جریان خیر
           </a>
         </div>
 
@@ -94,7 +94,7 @@ export const Navbar: React.FC = () => {
               onClick={() => setMobileMenuOpen(false)}
               className="text-white/90 hover:text-white py-2.5 text-sm flex items-center justify-between border-b border-white/5"
             >
-              <span>کتاب صوتی ۱۲ فصل (کامل)</span>
+              <span>دوره صوتی ۲۴ جلسه (کامل)</span>
               <Headphones className="w-4 h-4 text-gold-400" />
             </a>
             <a
@@ -102,21 +102,21 @@ export const Navbar: React.FC = () => {
               onClick={() => setMobileMenuOpen(false)}
               className="text-white/90 hover:text-white py-2.5 text-sm border-b border-white/5"
             >
-              درباره کتاب معجزه‌گر خاموش
+              درباره هم‌جهت با جریان خداوند
             </a>
             <a
               href="#philosophy"
               onClick={() => setMobileMenuOpen(false)}
               className="text-white/90 hover:text-white py-2.5 text-sm border-b border-white/5"
             >
-              حکمت اثر
+              قانون جریان خیر
             </a>
             <a
               href="reader.html"
               className="liquid-glass rounded-xl py-3 px-4 text-center text-white text-sm font-medium flex items-center justify-center gap-2 mt-1"
             >
               <BookOpen className="w-4 h-4 text-gold-400" />
-              <span>ورود به کتابخوان آنلاین (۲۴۱ صفحه)</span>
+              <span>ورود به کتابخوان آنلاین (۷۳۶ صفحه)</span>
             </a>
           </motion.div>
         )}

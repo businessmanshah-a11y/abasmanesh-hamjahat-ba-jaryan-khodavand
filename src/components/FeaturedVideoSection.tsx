@@ -29,10 +29,10 @@ export const FeaturedVideoSection: React.FC = () => {
           <div className="absolute bottom-0 left-0 right-0 p-5 md:p-8 flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4" dir="rtl">
             <div className="liquid-glass rounded-2xl p-4 md:p-5 max-w-md bg-black/60 backdrop-blur-md">
               <span className="text-gold-400 text-xs font-semibold block mb-1">
-                کیفیت استودیویی روایت
+                صدای اصل و همگام‌سازی میلی‌ثانیه‌ای
               </span>
               <p className="text-white text-xs sm:text-sm leading-relaxed font-light">
-                تولید شده با گویندگی شیوا و تنظیم اختصاصی؛ طنین واژه‌ها در گوش شما تجربه حضوری ژرف در لحظه حال را رقم می‌زند.
+                هر صفحه از کتاب دیجیتال دقیقاً با بخش متناظر خود از صدای ضبط‌شده استاد عباس‌منش همگام است؛ همراه با سنتز صوتی ۴۳۲ هرتز برای تمرکز عمیق.
               </p>
             </div>
 
@@ -43,7 +43,7 @@ export const FeaturedVideoSection: React.FC = () => {
               className="liquid-glass liquid-glass-interactive rounded-full px-5 py-2.5 text-white text-xs font-semibold flex items-center gap-2 whitespace-nowrap self-stretch sm:self-auto justify-center cursor-pointer"
             >
               <Headphones className="w-3.5 h-3.5 text-gold-400" />
-              <span>فهرست فصول صوتی</span>
+              <span>فهرست ۲۴ جلسه دوره</span>
               <ArrowDown className="w-3.5 h-3.5 text-white/50" />
             </motion.a>
           </div>

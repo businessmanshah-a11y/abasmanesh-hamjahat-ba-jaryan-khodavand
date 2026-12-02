@@ -1,7 +1,7 @@
 {
-  "name": "mojezegarkhamoosh",
+  "name": "hamjahat-ba-jaryan-khodavand",
   "version": "2.0.0",
-  "description": "وب‌سایت رسمی و مدرن کتاب و کتاب صوتی «معجزه‌گر خاموش» اثر سید رضا حیات‌الغیب",
+  "description": "وب‌سایت رسمی، کتاب دیجیتال و دوره صوتی «هم‌جهت با جریان خداوند» اثر سید حسین عباس‌منش",
   "type": "module",
   "scripts": {
     "dev": "vite index.source.html",

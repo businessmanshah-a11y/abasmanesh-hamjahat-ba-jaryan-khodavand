@@ -50,13 +50,13 @@ export const ServicesSection: React.FC = () => {
             <div className="p-5 md:p-6 text-right">
               <div className="flex items-center gap-2 mb-2 text-gold-400">
                 <Compass className="w-4 h-4" />
-                <span className="text-xs font-bold">بینش و آگاهی باطنی</span>
+                <span className="text-xs font-bold">توحید عملی و ایمان</span>
               </div>
               <h3 className="text-lg md:text-xl text-white font-bold mb-2">
-                شهود و کشف حقیقت درون
+                شناخت قطب‌نمای درونی و شهود
               </h3>
               <p className="text-white/60 text-xs sm:text-sm leading-relaxed font-light">
-                شنیدن صدای قلب فراتر از هیاهوی جامعه؛ بازیابی اعتماد به هدایت کیهانی و رهایی از تردیدها.
+                شنیدن الهامات الهی فراتر از نجواهای ترس‌آلود ذهن؛ گام برداشتن با شجاعت و توکل در مسیر هدایت پروردگار.
               </p>
             </div>
           </motion.div>
@@ -79,13 +79,13 @@ export const ServicesSection: React.FC = () => {
             <div className="p-5 md:p-6 text-right">
               <div className="flex items-center gap-2 mb-2 text-gold-400">
                 <Sparkles className="w-4 h-4" />
-                <span className="text-xs font-bold">تجلی و رهایی</span>
+                <span className="text-xs font-bold">فراوانی و آرامش</span>
               </div>
               <h3 className="text-lg md:text-xl text-white font-bold mb-2">
-                زیستن در آتش اکنون
+                هم‌مدار شدن با رزق و ثروت بی‌نهایت
               </h3>
               <p className="text-white/60 text-xs sm:text-sm leading-relaxed font-light">
-                رها کردن بارهای سنگین گذشته و اضطراب فردا؛ تجربه بیداری و صلح کامل در تاروپود همین لحظه.
+                زدودن ریشه‌های باور کمبود و تجربه لذت آفرینش آگاهانه خواسته‌ها در صلح درونی و شکرگزاری عمیق.
               </p>
             </div>
           </motion.div>

@@ -111,7 +111,7 @@ export const AudiobookSection: React.FC = () => {
             transition={{ duration: 0.6 }}
             className="inline-flex items-center gap-2 rounded-full px-4 py-1.5 mb-3 bg-gold-500/10 border border-gold-500/30 text-gold-400 text-xs font-bold"
           >
-            <span>مدت کل اثر: ۹ ساعت و ۳۶ دقیقه (کلمه‌به‌کلمه و پیوسته)</span>
+            <span>مدت کل دوره: ۳۲ ساعت و ۵ دقیقه (۲۴ جلسه کامل و همگام)</span>
           </motion.div>
 
           <motion.h2
@@ -120,7 +120,7 @@ export const AudiobookSection: React.FC = () => {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="text-2xl sm:text-4xl md:text-5xl text-white font-extrabold tracking-tight mb-3"
           >
-            کتاب صوتی کامل در ۱۲ فصل
+            آرشیو کامل ۲۴ جلسه صوتی
           </motion.h2>
 
           <motion.p
@@ -129,7 +129,7 @@ export const AudiobookSection: React.FC = () => {
             transition={{ duration: 0.7, delay: 0.2 }}
             className="text-white/70 text-xs sm:text-sm max-w-xl mx-auto font-light leading-relaxed"
           >
-            تمامی ۲۴۱ صفحه کتاب چاپی با کیفیت استودیویی و وفاداری ۱۰۰٪ به متن کتاب ضبط شده است.
+            تمامی ۷۳۶ صفحه کتاب دیجیتال همراه با ۷۰۲ قطعه صوتی اصل استاد عباس‌منش با دقت میلی‌ثانیه‌ای همگام‌سازی شده‌اند.
           </motion.p>
         </div>
 
@@ -148,7 +148,7 @@ export const AudiobookSection: React.FC = () => {
               </div>
               <div className="text-right">
                 <span className="text-[11px] text-gold-400 font-medium block">
-                  در حال پخش • ترک {activeChapter.track} از ۱۲
+                  پخش نمونه آغازین • جلسه {activeChapter.track} از ۲۴
                 </span>
                 <h3 className="text-lg md:text-xl text-white font-bold">
                   {activeChapter.title}
@@ -256,11 +256,11 @@ export const AudiobookSection: React.FC = () => {
             مطالعه همگام متن صفحه به صفحه با صوت در کتابخوان آنلاین
           </p>
           <a
-            href="reader.html"
+            href={`reader.html?page=${activeChapter.start_page}`}
             className="inline-flex items-center gap-2 rounded-full px-6 py-2.5 bg-white text-black text-xs font-bold hover:bg-white/90 transition-all hover:scale-105"
           >
             <BookOpen className="w-4 h-4" />
-            <span>ورود به کتابخوان آنلاین (۲۴۱ صفحه)</span>
+            <span>مطالعه و شنیدن کامل جلسه {activeChapter.track} در کتابخوان (۷۳۶ صفحه)</span>
           </a>
         </div>
       </div>

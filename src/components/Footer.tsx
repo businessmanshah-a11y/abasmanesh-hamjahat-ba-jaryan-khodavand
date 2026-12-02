@@ -11,8 +11,8 @@ export const Footer: React.FC = () => {
             <Sparkles className="w-3.5 h-3.5 text-gold-400" />
           </div>
           <div>
-            <span className="font-bold text-sm text-white block">معجزه‌گر خاموش</span>
-            <span className="text-[11px] text-white/50">اثر سید رضا حیات‌الغیب • انتشارات سخنوران</span>
+            <span className="font-bold text-sm text-white block">هم‌جهت با جریان خداوند</span>
+            <span className="text-[11px] text-white/50">اثر سید مرتضی (حسین) عباس‌منش • دوره جامع ۲۴ جلسه‌ای</span>
           </div>
         </div>
 
@@ -20,17 +20,17 @@ export const Footer: React.FC = () => {
         <div className="flex items-center gap-5 text-xs text-white/60">
           <a href="#audiobook" className="hover:text-white transition-colors flex items-center gap-1">
             <Headphones className="w-3.5 h-3.5 text-gold-400" />
-            <span>کتاب صوتی ۱۲ فصل</span>
+            <span>۲۴ جلسه صوتی</span>
           </a>
           <a href="reader.html" className="hover:text-white transition-colors flex items-center gap-1">
             <BookOpen className="w-3.5 h-3.5 text-gold-400" />
-            <span>کتابخوان آنلاین (۲۴۱ صفحه)</span>
+            <span>کتابخوان آنلاین (۷۳۶ صفحه)</span>
           </a>
         </div>
 
         {/* Copyright */}
         <div className="text-[11px] text-white/40">
-          <span>© ۲۰۲۶ معجزه‌گر خاموش</span>
+          <span>© ۲۰۲۶ هم‌جهت با جریان خداوند</span>
         </div>
       </div>
     </footer>
