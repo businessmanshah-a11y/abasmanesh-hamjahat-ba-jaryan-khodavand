@@ -114,7 +114,7 @@ export const ExercisesApp: React.FC = () => {
             <span>کارگاه عملی ۲۴ جلسه • شخصی‌سازی‌شده برای رشد فردی شما</span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-3">
+          <h1 className="text-3xl sm:text-5xl font-bold text-white tracking-normal mb-3">
             تمارین و دفترچه خودآگاهی دوره
           </h1>
           <p className="text-white/65 text-xs sm:text-sm max-w-2xl mx-auto font-light leading-relaxed">
@@ -194,7 +194,7 @@ export const ExercisesApp: React.FC = () => {
                     </span>
                   )}
                 </div>
-                <h2 className="text-xl sm:text-2xl font-extrabold text-white">
+                <h2 className="text-xl sm:text-2xl font-bold text-white">
                   {currentExercise.title}
                 </h2>
               </div>

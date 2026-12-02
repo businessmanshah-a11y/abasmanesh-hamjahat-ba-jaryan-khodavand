@@ -23,7 +23,7 @@ export const PhilosophySection: React.FC = () => {
             initial={{ opacity: 0, y: 25 }}
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 25 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="text-2xl sm:text-4xl md:text-5xl text-white font-bold tracking-tight"
+            className="text-2xl sm:text-4xl md:text-5xl text-white font-bold tracking-normal"
           >
             قانون مومنتوم و جریان خیر
           </motion.h2>

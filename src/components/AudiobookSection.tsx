@@ -118,7 +118,7 @@ export const AudiobookSection: React.FC = () => {
             initial={{ opacity: 0, y: 25 }}
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 25 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="text-2xl sm:text-4xl md:text-5xl text-white font-extrabold tracking-tight mb-3"
+            className="text-2xl sm:text-4xl md:text-5xl text-white font-bold tracking-normal mb-3"
           >
             آرشیو کامل ۲۴ جلسه صوتی
           </motion.h2>

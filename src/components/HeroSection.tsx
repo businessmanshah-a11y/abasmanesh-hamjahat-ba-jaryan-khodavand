@@ -68,9 +68,10 @@ export const HeroSection: React.FC = () => {
         {/* Master Headline (Persian Minimalist Power) */}
         <motion.h1
           variants={itemVariants}
-          className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl text-white font-extrabold tracking-tight mb-4 leading-tight drop-shadow-[0_4px_30px_rgba(0,0,0,0.85)]"
+          className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white font-bold tracking-normal mb-5 leading-[1.35] drop-shadow-[0_4px_30px_rgba(0,0,0,0.85)]"
         >
-          هم‌جهت با جریان خداوند
+          <span className="block">هم‌جهت</span>
+          <span className="block">با جریان خداوند</span>
         </motion.h1>
 
         {/* Short Punchy Sub-headline */}

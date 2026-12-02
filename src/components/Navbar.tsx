@@ -20,16 +20,16 @@ export const Navbar: React.FC = () => {
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-        className={`liquid-glass max-w-5xl mx-auto px-5 md:px-6 py-3 rounded-full flex items-center justify-between transition-all duration-500 ${
+        className={`liquid-glass max-w-5xl mx-auto px-3.5 sm:px-5 md:px-6 py-2.5 sm:py-3 rounded-full flex items-center justify-between gap-2 transition-all duration-500 ${
           scrolled ? 'bg-black/85 backdrop-blur-xl shadow-2xl shadow-black/90' : 'bg-black/40 backdrop-blur-md'
         }`}
       >
         {/* Right: Brand Title */}
-        <a href="index.html#hero" className="flex items-center gap-2.5 group">
-          <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white transition-transform duration-300 group-hover:scale-105">
-            <Sparkles className="w-4 h-4 text-gold-400" />
+        <a href="index.html#hero" className="flex items-center gap-2 sm:gap-2.5 group min-w-0">
+          <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-white/10 flex items-center justify-center text-white transition-transform duration-300 group-hover:scale-105 shrink-0">
+            <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-gold-400" />
           </div>
-          <span className="text-white font-semibold text-base tracking-tight">
+          <span className="text-white font-semibold text-xs sm:text-base tracking-normal whitespace-nowrap truncate">
             هم‌جهت با جریان خداوند
           </span>
         </a>
@@ -65,20 +65,20 @@ export const Navbar: React.FC = () => {
         </div>
 
         {/* Left: Direct Reader Link */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
           <a
             href="reader.html"
-            className="liquid-glass liquid-glass-interactive rounded-full px-4 md:px-5 py-2 text-white text-xs font-medium flex items-center gap-1.5 group"
+            className="liquid-glass liquid-glass-interactive rounded-full px-3 sm:px-4 md:px-5 py-1.5 sm:py-2 text-white text-[11px] sm:text-xs font-medium flex items-center gap-1.5 group whitespace-nowrap"
           >
-            <BookOpen className="w-3.5 h-3.5 text-gold-400" />
+            <BookOpen className="w-3.5 h-3.5 text-gold-400 shrink-0" />
             <span>کتابخوان آنلاین</span>
-            <ArrowUpRight className="w-3 h-3 text-white/50 group-hover:text-white transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            <ArrowUpRight className="hidden sm:block w-3 h-3 text-white/50 group-hover:text-white transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
 
           {/* Mobile hamburger */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="md:hidden p-2 text-white/80 hover:text-white transition-colors"
+            className="md:hidden p-1.5 sm:p-2 text-white/80 hover:text-white transition-colors shrink-0"
             aria-label="منو"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
