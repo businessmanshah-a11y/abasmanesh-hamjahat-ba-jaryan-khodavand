@@ -341,7 +341,7 @@ export const SESSION_EXERCISES: SessionExercise[] = [
   {
     session: 11,
     title: "جلسه یازدهم: تثبیت ایمان عملی و عبور از آزمون‌های مدار جدید",
-    startPage: 383,
+    startPage: 382,
     hasOfficialPdf: false,
     corePrinciple: "هر مدار جدید آزمون‌های پایداری خود را دارد؛ حفظ آرامش در میان تلاطم‌ها نشان‌دهنده ریشه‌دار شدن ایمان است.",
     quiz: [
@@ -369,7 +369,7 @@ export const SESSION_EXERCISES: SessionExercise[] = [
   {
     session: 12,
     title: "جلسه دوازدهم: مناجات قلبی، شکرگزاری عمیق و تثبیت اتصال با ذات لایتناهی",
-    startPage: 429,
+    startPage: 428,
     hasOfficialPdf: true,
     corePrinciple: "شکرگزاری برای اصل وجود و حضور خداوند، خالص‌ترین فرکانس هم‌نوازی با ارکستر کائنات است.",
     quiz: [
@@ -397,7 +397,7 @@ export const SESSION_EXERCISES: SessionExercise[] = [
   {
     session: 13,
     title: "جلسه سیزدهم: رهایی از کنترل‌گری ذهن و اعتماد به زمان‌بندی الهی",
-    startPage: 440,
+    startPage: 438,
     hasOfficialPdf: true,
     corePrinciple: "وظیفه ما تعیین «چه می‌خواهم» و حفظ فرکانس خوب است؛ تعیین «چگونه و چه زمانی» در حیطه تدبیر هوشمندانه خداوند است.",
     quiz: [
@@ -425,7 +425,7 @@ export const SESSION_EXERCISES: SessionExercise[] = [
   {
     session: 14,
     title: "جلسه چهاردهم: شهود، الهامات درونی و شنیدن صدای هدایت پروردگار",
-    startPage: 472,
+    startPage: 470,
     hasOfficialPdf: false,
     corePrinciple: "الهامات الهی همواره آرام، روشن و همراه با حس اطمینان‌اند؛ در حالی که نجواهای ذهن با اضطراب، عجله و ترس همراه‌اند.",
     quiz: [
@@ -453,7 +453,7 @@ export const SESSION_EXERCISES: SessionExercise[] = [
   {
     session: 15,
     title: "جلسه پانزدهم: تمرینات عملی هم‌جهت شدن در موقعیت‌های روزمره",
-    startPage: 500,
+    startPage: 501,
     hasOfficialPdf: true,
     corePrinciple: "معنویت واقعی در دل زندگی روزمره، ترافیک، محل کار و برخوردهای عادی محک می‌خورد نه فقط در خلوت.",
     quiz: [
@@ -481,7 +481,7 @@ export const SESSION_EXERCISES: SessionExercise[] = [
   {
     session: 16,
     title: "جلسه شانزدهم: تحلیل تجربیات دانشجویان و تعمیق آگاهی از جریان خیر",
-    startPage: 512,
+    startPage: 514,
     hasOfficialPdf: true,
     corePrinciple: "تحولات بزرگ حاصل گام‌های کوچک، مستمر و صادقانه در اصلاح باورهای روزانه هستند.",
     quiz: [
@@ -509,7 +509,7 @@ export const SESSION_EXERCISES: SessionExercise[] = [
   {
     session: 17,
     title: "جلسه هفدهم: رهایی از قضاوت، مقاومت و جنگ با واقعیت موجود",
-    startPage: 539,
+    startPage: 542,
     hasOfficialPdf: true,
     corePrinciple: "آنچه با آن می‌جنگید و مقاومتی که می‌کنید، قدرت می‌گیرد؛ پذیرش هوشمندانه اکنون، اولین شرط عبور به مدار جدید است.",
     quiz: [
@@ -537,7 +537,7 @@ export const SESSION_EXERCISES: SessionExercise[] = [
   {
     session: 18,
     title: "جلسه هجدهم: هم‌جهت شدن در روابط انسانی و رهایی از وابستگی",
-    startPage: 562,
+    startPage: 563,
     hasOfficialPdf: true,
     corePrinciple: "کیفیت تمام روابط بیرونی شما، انعکاس دقیق رابطه درونی شما با خودتان و با خداوند است.",
     quiz: [
@@ -593,7 +593,7 @@ export const SESSION_EXERCISES: SessionExercise[] = [
   {
     session: 20,
     title: "جلسه بیستم: جمع‌بندی اصول کلیدی و یکپارچه‌سازی قوانین آفرینش",
-    startPage: 610,
+    startPage: 609,
     hasOfficialPdf: false,
     corePrinciple: "شخصیت سپاسگزار و متوکل، نه یک تکنیک موقتی، بلکه سبک همیشگی زیستن ماست.",
     quiz: [
@@ -621,7 +621,7 @@ export const SESSION_EXERCISES: SessionExercise[] = [
   {
     session: 21,
     title: "جلسه بیست‌ویکم: ورود به لایه‌های عمیق‌تر توحید عملی و شهود ناب",
-    startPage: 634,
+    startPage: 633,
     hasOfficialPdf: false,
     corePrinciple: "توحید عملی یعنی در لحظه تصمیم‌گیری و نگرانی، تمام قدرت را فقط از آنِ خداوند بدانیم نه اسباب ظاهری.",
     quiz: [
@@ -649,7 +649,7 @@ export const SESSION_EXERCISES: SessionExercise[] = [
   {
     session: 22,
     title: "جلسه بیست‌ودوم: پایداری در مسیر تکامل و غلبه بر افت‌های فرکانسی",
-    startPage: 660,
+    startPage: 659,
     hasOfficialPdf: false,
     corePrinciple: "افت فرکانسی طبیعی است؛ هنر انسان آگاه، بخشش سریع خود و بازگشت ملایم به مدار اتصال است.",
     quiz: [
@@ -705,7 +705,7 @@ export const SESSION_EXERCISES: SessionExercise[] = [
   {
     session: 24,
     title: "جلسه بیست‌وچهارم: حسن ختام دوره، عهد همیشگی و زیستن در جریان خداوند",
-    startPage: 707,
+    startPage: 706,
     hasOfficialPdf: false,
     corePrinciple: "پایان این دوره، آغاز واقعی زیستن هم‌جهت با جریان خداوند است؛ ثبت دستاوردها مومنتوم حرکت بعدی را تضمین می‌کند.",
     quiz: [
